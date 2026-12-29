@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:57:55",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "868a1ee0b412e53c77a53f4185f58509"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:57:56",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "539ec7ce3ff1e51359a028e1a3e93201"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:57:57",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "6fa87217cf19f4111aef882275b5db96"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:57:58",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9d676ea606e2a0f3bf415a45ef2c1124"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:57:59",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0243304bc2b03ee92751b41b1364214d"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:00",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "911471f092923d83d34299c99c388886"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:01",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "bc9ca2066fa018bdaff18b4aa39d67ee"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:02",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "2af5e380b70a72e8852ba33f4f756afe"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:03",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9a15264cd40bd65f84011868f9e7d5c0"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:04",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "afb2216c6d4ae04ebc7aa29bff9c005a"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:05",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "fc2be1740a811cfb8db9d53b0b13acf0"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:06",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e840e4b0f9cb6045425ac1bd9ba98151"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:07",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "97cb9855a212ddf420a1aee3d63dd487"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:08",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "b6d19ba32906699b6ab95d416f86d499"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:09",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8f38c77fbd059ae4f8210d864e4df2aa"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:10",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "4e7fd162eb7d06693fdd9cd10fe23f64"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:11",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "cdad28ca57c2bc15052e65da5dfd775a"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:12",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0cd5acda15dafc54942e38789f8fdff8"
     },
     {
       "id": "TC-RV-019",
@@ -520,11 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "AC-UC-SYS-04-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:13",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5b60f85ed78df886f10b7dd439265628"
     },
     {
       "id": "TC-RV-020",
@@ -548,11 +605,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "AC-UC-SYS-04-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:14",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e8f0e8923c24226fe317ba2e5ed518bf"
     },
     {
       "id": "TC-RV-021",
@@ -576,11 +636,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "AC-UC-SYS-04-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:15",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "dc701ea63cdf6613787cee9e6716c5f5"
     },
     {
       "id": "TC-RV-022",
@@ -604,11 +667,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "AC-UC-SYS-04-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:16",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "09fd1696453a561c6937c26110ba91d3"
     },
     {
       "id": "TC-RV-023",
@@ -631,11 +697,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "AC-UC-SYS-04-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:17",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "715e0a7b393dcefe847aa4c350162dc6"
     },
     {
       "id": "TC-RV-024",
@@ -658,11 +727,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "AC-UC-SYS-04-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:18",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "928d819337feb25ad93f8c3d3f6b4438"
     },
     {
       "id": "TC-RV-025",
@@ -686,11 +758,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "AC-UC-SYS-04-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:19",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "dece7074a8d65d4c2f3240b28655ce31"
     },
     {
       "id": "TC-RV-026",
@@ -713,11 +788,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:20",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "51f655114df22afb3fd58bb23bd19e6b"
     },
     {
       "id": "TC-RV-027",
@@ -740,11 +818,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:21",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8f07cc3c43de5242286c88d9ff040d94"
     },
     {
       "id": "TC-RV-028",
@@ -767,11 +848,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:22",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "4acb28f342b1d9e12dce545713f0b959"
     },
     {
       "id": "TC-RV-029",
@@ -794,11 +878,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:23",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "314579cc7aee40c3dcf4188f2dc03b61"
     },
     {
       "id": "TC-RV-030",
@@ -821,11 +908,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:24",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "04a33efb77831891d759bd684b195363"
     },
     {
       "id": "TC-RV-031",
@@ -848,11 +938,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:25",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a6ee0e115436d28c58742d4b83b5b226"
     },
     {
       "id": "TC-RV-032",
@@ -874,11 +967,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:26",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ab1f0b1626be061c72687dc28719619e"
     },
     {
       "id": "TC-RV-033",
@@ -900,11 +996,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:27",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "392635ae6b7899c743cb3eea6b020f29"
     },
     {
       "id": "TC-RV-034",
@@ -925,11 +1024,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:28",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d5002a9f8caa3920058d0f26b34df70b"
     },
     {
       "id": "TC-RV-035",
@@ -950,11 +1052,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:29",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "752e6a7c54fb4dda020910e847271174"
     },
     {
       "id": "TC-RV-036",
@@ -975,11 +1080,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:30",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0f8eedc885aea6919f3dd5d032376712"
     },
     {
       "id": "TC-RV-037",
@@ -999,11 +1107,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:31",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "6063209613e10b0ba208f5f4d41d35c4"
     },
     {
       "id": "TC-RV-038",
@@ -1023,11 +1134,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:32",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "893a11e5958ee7d6c391fa0aa526566b"
     },
     {
       "id": "TC-RV-039",
@@ -1047,11 +1161,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:33",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9b2050573eb1d78a867f9ca872eb5102"
     },
     {
       "id": "TC-RV-040",
@@ -1071,11 +1188,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:34",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "360c7d9788646acdb4849b7bccb0cb89"
     },
     {
       "id": "TC-RV-041",
@@ -1095,11 +1215,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:35",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d1c6a06453c25614d7f5bfb8fec965ef"
     },
     {
       "id": "TC-RV-042",
@@ -1120,11 +1243,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:36",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0da399e643059beadb4622aab3cc0f50"
     },
     {
       "id": "TC-RV-043",
@@ -1145,11 +1271,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:37",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c1c123963450d2fa36a734bb016bdd9e"
     },
     {
       "id": "TC-RV-044",
@@ -1170,11 +1299,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:38",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "681bbda8ff0a3fd58098415d893b4a82"
     },
     {
       "id": "TC-RV-045",
@@ -1195,11 +1327,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:39",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d0157c09ca434a2bf110b5db1e5e9e36"
     },
     {
       "id": "TC-RV-046",
@@ -1220,11 +1355,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
+      "status": "跳过",
       "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "executor": "罗津生",
+      "executedAt": "2026-12-29 10:58:40",
+      "bugId": "",
+      "studentId": "249970420",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d7ae072f67be88ac13e736636da07e51"
     }
   ],
   "qualityGate": [
