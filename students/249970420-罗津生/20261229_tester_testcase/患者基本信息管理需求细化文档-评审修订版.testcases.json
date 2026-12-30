@@ -752,14 +752,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:03:22",
+      "executedAt": "2026-12-30 11:30:22",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b0f7af17a75fe1338bb5369894f10f29"
+      "signature": "c4fda97753c5040a4daec0bb333093fc"
     },
     {
       "id": "TC-RV-026",

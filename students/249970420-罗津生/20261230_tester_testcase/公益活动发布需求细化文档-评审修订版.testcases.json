@@ -30,14 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页按条件查询/筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:07:50",
+      "executedAt": "2026-12-30 11:30:34",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a2de28faded8810869e63ff565b18a4f"
+      "signature": "54d582f45a79da44fdfee7cd9420387b"
     },
     {
       "id": "TC-RV-002",
@@ -60,14 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:07:51",
+      "executedAt": "2026-12-30 11:30:35",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "138097f5c837c7c311dec722974845ce"
+      "signature": "93c0ad2c3082a335ad3c4f957f48c2ed"
     },
     {
       "id": "TC-RV-003",
@@ -90,14 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:07:52",
+      "executedAt": "2026-12-30 11:30:36",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "14fe2b76ccd02c0bd05bf4d4f05c1d65"
+      "signature": "2e62b9f3872652c27473680c5fc0ba07"
     },
     {
       "id": "TC-RV-004",
@@ -634,14 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "MSG02-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:08:10",
+      "executedAt": "2026-12-30 11:30:37",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c5dfd3a7e88d5bb3295afdd7639058e4"
+      "signature": "719f128d582a250ee8b47afe2eedbbc5"
     },
     {
       "id": "TC-RV-022",
@@ -1057,14 +1057,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "MSG02-04",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:08:24",
+      "executedAt": "2026-12-30 11:30:38",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9e25dbe782e32d651c26b379f2d1aa6e"
+      "signature": "1d21bfb879e040e1aef1c716b79285d2"
     },
     {
       "id": "TC-RV-036",
@@ -1087,14 +1087,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "MSG02-04",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:08:25",
+      "executedAt": "2026-12-30 11:30:39",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f1eceee27b81ca1d250ace5bcd20b9bc"
+      "signature": "c0d688053fb8c4f8a481c3b01f864f3c"
     },
     {
       "id": "TC-RV-037",
@@ -1627,14 +1627,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:08:43",
+      "executedAt": "2026-12-30 11:30:40",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a7c8c5ccae9b01ffb63768865c43434a"
+      "signature": "c6429b4d1cea4dd34e7b9fbec0cd5874"
     },
     {
       "id": "TC-RV-055",

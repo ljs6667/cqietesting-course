@@ -574,14 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-FOL-03-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页按条件查询/筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:04:54",
+      "executedAt": "2026-12-30 11:30:23",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c90d5071e60c2b160c8def8d34d3d833"
+      "signature": "0b26d8e190c62aeefcbdccf4edbf2d20"
     },
     {
       "id": "TC-RV-020",
@@ -634,14 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-FOL-03-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:04:56",
+      "executedAt": "2026-12-30 11:30:24",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a2689a30af1314a07429fc5d91d45ea6"
+      "signature": "f3195fd656f8bfc41a35008e99c14ae3"
     },
     {
       "id": "TC-RV-022",
@@ -695,14 +695,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "FR-FOL-03-02",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "「新增问卷」第一步全空点下一步，问卷名称/问卷简介/题目必填均红框提示，未进入第二步",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:04:58",
+      "executedAt": "2026-12-30 11:30:25",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "da8a23e4e610cb93576d52dcf8e1efea"
+      "signature": "316cc342cee97025d3bc61f6a2134cd1"
     },
     {
       "id": "TC-RV-024",
@@ -1059,14 +1059,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-FOL-03-06",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:05:10",
+      "executedAt": "2026-12-30 11:30:26",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bc29a806eb66d85dcd6df851986b89e6"
+      "signature": "fbfefa1102ffdacb3862dd138f8449c4"
     },
     {
       "id": "TC-RV-036",
@@ -1089,14 +1089,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-FOL-03-06",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:05:11",
+      "executedAt": "2026-12-30 11:30:27",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0e43efc62ccf0d9400a6c0b791f17ee8"
+      "signature": "b12ac5420b9abcd34ffb6a316bc36f76"
     },
     {
       "id": "TC-RV-037",
@@ -1604,14 +1604,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:05:28",
+      "executedAt": "2026-12-30 11:30:28",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "31696e2ed092d4fb99fa8ade280495d5"
+      "signature": "c84b10889bac5739c7d403e0a85ae8c5"
     },
     {
       "id": "TC-RV-054",

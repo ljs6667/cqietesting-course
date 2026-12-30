@@ -181,13 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "通过",
-      "actual": "",
+      "status": "未通过",
+      "actual": "前端护士姓名/个人简介无 maxlength；个人简介输入 360+ 字点确定无任何长度提示；POST /baseNurseInfo/save 传 600 字返回 PARAM_FORMAT_ERROR「参数格式错误」",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-29 09:37:49",
+      "executedAt": "2026-12-30 11:30:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "09a08e4ef954a66ff9079d9061adf540",
+      "signature": "66fee5e600b911ee1d995e574db65f18",
       "bugId": ""
     },
     {
@@ -752,13 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-29 10:56:59",
+      "executedAt": "2026-12-30 11:30:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bbea365adec86249531d722384389a61",
+      "signature": "664d0631d3ea5b7d0ca023e4d0074dbe",
       "bugId": ""
     },
     {

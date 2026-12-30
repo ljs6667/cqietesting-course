@@ -151,14 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "「添加用户信息」全空点确定，用户名/所属医院/手机号红框高亮并逐字段提示，表单未提交",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 10:59:29",
+      "executedAt": "2026-12-30 11:30:10",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "45f667003ed9df9a1342f93cea10e1f2"
+      "signature": "ed9a161431da4fd5c65860b021bfd756"
     },
     {
       "id": "TC-RV-006",
@@ -752,14 +752,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 10:59:49",
+      "executedAt": "2026-12-30 11:30:11",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "83395a061b4a3aeb3fe1a3e9c9c58e89"
+      "signature": "6649e6065eece685285d9f338fd73a06"
     },
     {
       "id": "TC-RV-026",

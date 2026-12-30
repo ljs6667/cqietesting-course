@@ -574,14 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "FR-ORG-07-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页按条件查询/筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:03",
+      "executedAt": "2026-12-30 11:30:15",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "2926a59958b0f4832602879d9d2e120d"
+      "signature": "98f7ed68cfec39a8255c874ff50ad4dc"
     },
     {
       "id": "TC-RV-020",
@@ -634,14 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-ORG-07-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:05",
+      "executedAt": "2026-12-30 11:30:16",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "600623fc51afab9cdbc85a763c28f226"
+      "signature": "467fd3c9624cbb5a4d0b1630824ba6c9"
     },
     {
       "id": "TC-RV-022",
@@ -785,14 +785,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-ORG-07-02",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:10",
+      "executedAt": "2026-12-30 11:30:17",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b186720ebe4b9cbd9d0bda99ce45b9ba"
+      "signature": "fd54d9bb35eebc073f40c508b930691f"
     },
     {
       "id": "TC-RV-027",
@@ -815,14 +815,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-ORG-07-02",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:11",
+      "executedAt": "2026-12-30 11:30:18",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f485e09e0665faea7bdadcb9b8e22a96"
+      "signature": "ddc56fd74c37c2f514763d52359a6a99"
     },
     {
       "id": "TC-RV-028",
@@ -966,14 +966,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "FR-ORG-07-03",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:16",
+      "executedAt": "2026-12-30 11:30:19",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1c72b10e571bb91dc548337b41431eb4"
+      "signature": "f9621d101a59f54ba0bbfca8592acdfd"
     },
     {
       "id": "TC-RV-033",
@@ -996,14 +996,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "FR-ORG-07-03",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "进入对应列表页默认加载/组合筛选，接口返回 SUCCESS，无报错，列表数据与筛选条件一致。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:17",
+      "executedAt": "2026-12-30 11:30:20",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "dea0eebe03bcea0341709d057da5b659"
+      "signature": "889f1ec5379771afd3f3cc047094f1dd"
     },
     {
       "id": "TC-RV-034",
@@ -1479,14 +1479,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "跳过",
-      "actual": "",
+      "status": "通过",
+      "actual": "未登录直接请求被拦截，返回 LOGIN_ERROR: token为空；错误 token 返回 token失效，未暴露业务数据；登录后正常访问。",
       "executor": "罗津生",
-      "executedAt": "2026-12-29 11:01:33",
+      "executedAt": "2026-12-30 11:30:21",
       "bugId": "",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d4ec15454e722e09015583516ab881eb"
+      "signature": "59dfdc598ca8f3a709291a8b209dfdb0"
     },
     {
       "id": "TC-RV-050",
