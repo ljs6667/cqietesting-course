@@ -699,7 +699,7 @@
       "actual": "「单选」新增题目弹窗题目/选项无必填星号；全空点「确定」弹窗不关闭、无任何错误提示",
       "executor": "罗津生",
       "executedAt": "2026-12-30 11:30:31",
-      "bugId": "",
+      "bugId": "29",
       "studentId": "249970420",
       "deviceId": "FF8C-FF66-0120-6869",
       "signature": "09dd35157088d7faecd8f4e59ba6087c"
