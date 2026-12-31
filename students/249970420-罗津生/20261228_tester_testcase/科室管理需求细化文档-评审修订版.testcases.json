@@ -31,9 +31,9 @@
       "actual": "POST /medicalDepartment/page 返回 success=true, code=SUCCESS，共 2 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:07",
+      "executedAt": "2026-12-31 09:53:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5deb9b75d2377ae94c4c6b579df84fd3",
+      "signature": "0766dbbf7724a33abab4fbad60c4cd8f",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「科室名称」输入 胃肠外科 点「搜索」，/medicalDepartment/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:08",
+      "executedAt": "2026-12-31 09:53:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "db74dbeed7b8dac675cb113e25c42862",
+      "signature": "c66c54501fc72c164f34e6475068f619",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「科室名称」输入 不存在的测试关键字ZZZ769 点「搜索」，/medicalDepartment/page 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:09",
+      "executedAt": "2026-12-31 09:53:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5a568a10162b6da09dc644d029e50953",
+      "signature": "507ba4c70c2e8a6a534b1390ea887ddb",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "在「所属医院」输入 重庆医科大学附属第一医院 点「搜索」，/medicalDepartment/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:10",
+      "executedAt": "2026-12-31 09:53:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8ebffa8434eba81393eb4cea2b318eca",
+      "signature": "7cc47bf3b6bf800c6b5051d14c3e4627",
       "bugId": ""
     },
     {
@@ -147,9 +147,9 @@
       "actual": "同时输入「科室名称=胃肠外科」「所属医院=重庆医科大学附属第一医院」点「搜索」，/medicalDepartment/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:11",
+      "executedAt": "2026-12-31 09:53:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c01687b37ae4a30cc2405be68170dd72",
+      "signature": "f4a9d5389c8fec6be5d6cda7a2e74980",
       "bugId": ""
     },
     {
@@ -176,9 +176,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 2 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:12",
+      "executedAt": "2026-12-31 09:53:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cae786092cd36d06399292c68c8a0bf8",
+      "signature": "9067c91a86d3595ad635a2859fa9c8c2",
       "bugId": ""
     },
     {
@@ -204,9 +204,9 @@
       "actual": "切换「20条/页」，POST /medicalDepartment/page（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:13",
+      "executedAt": "2026-12-31 09:53:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "38c1b58f9a514b8531a9ca90a695b266",
+      "signature": "0c8278b5b388547e69c19c5c6e6a7411",
       "bugId": ""
     },
     {
@@ -233,9 +233,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /medicalDepartment/page（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:14",
+      "executedAt": "2026-12-31 09:53:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f7be2250dcb839e7a8a8a3b71787610e",
+      "signature": "18e7d78c82d809ea5dc2278c79f3442d",
       "bugId": ""
     },
     {
@@ -260,9 +260,9 @@
       "actual": "列表表头展示：所属医院、科室名称、操作，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:15",
+      "executedAt": "2026-12-31 09:53:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a834e68ec1e979933967a6336d344ed5",
+      "signature": "4f45bfc103a60d24a67bce35c4ec3053",
       "bugId": ""
     },
     {
@@ -289,9 +289,9 @@
       "actual": "筛选框输入部分关键字「胃肠」点「搜索」，/medicalDepartment/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:16",
+      "executedAt": "2026-12-31 09:53:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "796f8926eaeb0c33695084073a9887b8",
+      "signature": "dca981318526475ced1c194a9240ff18",
       "bugId": ""
     },
     {
@@ -317,9 +317,9 @@
       "actual": "切换「1条/页」，POST /medicalDepartment/page（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:17",
+      "executedAt": "2026-12-31 09:53:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6fa61fb5696a83764b4e2978a5af7788",
+      "signature": "a95d153732005351afaa5a4fb9046f9f",
       "bugId": ""
     },
     {
@@ -345,9 +345,9 @@
       "actual": "切换「50条/页」，POST /medicalDepartment/page（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:18",
+      "executedAt": "2026-12-31 09:53:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c8b53104b26028c505f6ceaacb98a3ff",
+      "signature": "b5d21994fad0a1a1fc62781f1880e2ec",
       "bugId": ""
     },
     {
@@ -375,9 +375,9 @@
       "actual": "点击首条「详情」，GET /medicalDepartment/detail/12 返回 success=true, code=SUCCESS，弹窗正常展示记录详情。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:19",
+      "executedAt": "2026-12-31 09:53:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d86df13156b32e8c75a5bb5313572f5a",
+      "signature": "bf8736e10ec50e33c5148ef8c21a8571",
       "bugId": ""
     },
     {
@@ -403,9 +403,9 @@
       "actual": "点击「新增」打开「添加医院科室」弹窗，必填字段显示星号：医院科室不能为空！、所属医院不能为空！。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:20",
+      "executedAt": "2026-12-31 09:53:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1e450f8e3f627bf6826a3b493fb7c15b",
+      "signature": "65facef8085b8b229ff07a0e9af75941",
       "bugId": ""
     },
     {
@@ -432,9 +432,9 @@
       "actual": "新增表单全空点「确定」，2 项必填红框高亮，逐字段提示 「医院科室不能为空！」、「所属医院不能为空！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:21",
+      "executedAt": "2026-12-31 09:53:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bbee6c6aeddfbf3208242272ba488ec3",
+      "signature": "8c1db15b2d3e50ac39fe74c0477f0af9",
       "bugId": ""
     },
     {
@@ -461,9 +461,9 @@
       "actual": "新增表单仅「医院科室」留空点「确定」，页面提示「医院科室不能为空！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:22",
+      "executedAt": "2026-12-31 09:53:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5e2715e943154fdb667f9d45ded5353b",
+      "signature": "3585d63b1e84b740900ee92fe529cc25",
       "bugId": ""
     },
     {
@@ -490,9 +490,9 @@
       "actual": "新增表单仅「所属医院」留空点「确定」，页面提示「所属医院不能为空！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:23",
+      "executedAt": "2026-12-31 09:53:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "06e76b8b19cca2c355f97e06543944c1",
+      "signature": "071d4914e327004dd60772a308dede0e",
       "bugId": ""
     },
     {
@@ -519,9 +519,9 @@
       "actual": "「医院科室」聚焦后留空失焦，页面即时显示「医院科室不能为空！」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:24",
+      "executedAt": "2026-12-31 09:53:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c79dba38ccfbb3bc38a14417bfbd52ec",
+      "signature": "52211139ca657457027316eefbe7cbae",
       "bugId": ""
     },
     {
@@ -548,9 +548,9 @@
       "actual": "「所属医院」聚焦后留空失焦，页面即时显示「所属医院不能为空！」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:25",
+      "executedAt": "2026-12-31 09:53:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "87ec3f107bc45e183d48a2b86b808952",
+      "signature": "05356f664c58ea5dea0ea2fc8e211339",
       "bugId": ""
     },
     {
@@ -577,9 +577,9 @@
       "actual": "「科室名称」输入 360+ 字超长文本，输入框未截断且点确定无任何长度错误提示；后端仅返回参数格式错误。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:26",
+      "executedAt": "2026-12-31 09:53:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "38797f33abea3fcd5299269505e12557",
+      "signature": "132e006637fe5141154b1cdf91846e97",
       "bugId": "28"
     },
     {
@@ -606,9 +606,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 2 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:27",
+      "executedAt": "2026-12-31 09:53:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "99b5df0eb3e69e739a14b3b55233e599",
+      "signature": "3caed3d873762ced95903542942e0a8d",
       "bugId": ""
     },
     {
@@ -635,9 +635,9 @@
       "actual": "POST /medicalDepartment/save 传 {} 返回 success=false, code=BUSINESS_ERROR, message=当前用户所在医院已经被停用或不存在，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:28",
+      "executedAt": "2026-12-31 09:53:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "54b611c9649992eaaa6e14c2d7b8d9e8",
+      "signature": "1970ead9f579982ffe2e0d0a454f582d",
       "bugId": ""
     },
     {
@@ -663,9 +663,9 @@
       "actual": "POST /medicalDepartment/save 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:29",
+      "executedAt": "2026-12-31 09:53:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9ec082bee9cf03d844b74759dc5c9604",
+      "signature": "051086b4d829136bf96a49a4a26d261a",
       "bugId": ""
     },
     {
@@ -693,9 +693,9 @@
       "actual": "点击首条「修改」，编辑弹窗打开，原记录字段值正确回填。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:30",
+      "executedAt": "2026-12-31 09:53:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "19015875382f65d6011a1ead2efee766",
+      "signature": "4019610f525d62f8738c2dedc57af089",
       "bugId": ""
     },
     {
@@ -723,9 +723,9 @@
       "actual": "编辑表单清空「医院科室」点「确定」，页面提示「医院科室不能为空！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:31",
+      "executedAt": "2026-12-31 09:53:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8ad65c28d5eb072156858c9c298c5f10",
+      "signature": "babd95eeece50f63d8e7b4b6ab7b2116",
       "bugId": ""
     },
     {
@@ -753,9 +753,9 @@
       "actual": "编辑弹窗修改字段后点「取消」，弹窗关闭，列表原记录值未改变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:32",
+      "executedAt": "2026-12-31 09:53:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7eec2954e97b9b6aa30225124db037d5",
+      "signature": "3b6a88bcff90828145cfd0e035041985",
       "bugId": ""
     },
     {
@@ -782,9 +782,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 2 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:33",
+      "executedAt": "2026-12-31 09:53:51",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "007705d94111e0829d31382f242053a8",
+      "signature": "ce475d5f23acdf99e7c0b038941048b5",
       "bugId": ""
     },
     {
@@ -808,9 +808,9 @@
       "actual": "不带 Authorization 请求 /medicalDepartment/page 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:34",
+      "executedAt": "2026-12-31 09:53:52",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "13b0549b7fc35571166a7860c46c4247",
+      "signature": "8312eca1c18fa8494c03d1011d54a931",
       "bugId": ""
     },
     {
@@ -834,9 +834,9 @@
       "actual": "使用无效 token 请求 /medicalDepartment/page 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:35",
+      "executedAt": "2026-12-31 09:53:53",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b7860ac54fffe571cd18f607df01f8ca",
+      "signature": "7b2f45a68bd5f90fbf7724efaf6ca0df",
       "bugId": ""
     },
     {
@@ -861,9 +861,9 @@
       "actual": "科室名称输入 200+ 字未截断、点确定无长度错误提示",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:36",
+      "executedAt": "2026-12-31 09:53:54",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "777f8778e50ac1c3521ee46c3da0857c",
+      "signature": "66d9e8ad560bade826c1c3efbf1ad3ba",
       "bugId": "28"
     },
     {
@@ -890,9 +890,9 @@
       "actual": "「科室名称」输入 胃肠外科 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:37",
+      "executedAt": "2026-12-31 09:53:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e84c924056f6fdf98fbc8bb573dd5250",
+      "signature": "8332ac9525f61b81d70b20fd48d01e1a",
       "bugId": ""
     },
     {
@@ -919,9 +919,9 @@
       "actual": "「科室名称」输入 胃肠 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:38",
+      "executedAt": "2026-12-31 09:53:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a0236195217abf40b7bc11c9d1dbf4af",
+      "signature": "78ea1d07dfbcfd745cb4fd5907c41967",
       "bugId": ""
     },
     {
@@ -948,9 +948,9 @@
       "actual": "「科室名称」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:39",
+      "executedAt": "2026-12-31 09:53:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "879c7dda662210ff1ef15bffde722ed8",
+      "signature": "9f77dbafb55afa175489cc5bba73f56f",
       "bugId": ""
     },
     {
@@ -977,9 +977,9 @@
       "actual": "「科室名称」输入 空字符串 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=2，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:40",
+      "executedAt": "2026-12-31 09:53:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a57779ad27435897225f27942669169b",
+      "signature": "694d625a4ef57b7f3d64dee24bfe3a46",
       "bugId": ""
     },
     {
@@ -1006,9 +1006,9 @@
       "actual": "「科室名称」输入 纯空格 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:41",
+      "executedAt": "2026-12-31 09:53:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ab27925b486ea464948d37df688c8bfd",
+      "signature": "45b063d4f08fb7e2923d5dc52066d76f",
       "bugId": ""
     },
     {
@@ -1035,9 +1035,9 @@
       "actual": "「科室名称」输入 特殊字符 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:42",
+      "executedAt": "2026-12-31 09:54:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4d3aca61526017c898d12ae9810eeb24",
+      "signature": "14a8cb48167edb8a91beb4313ed873ee",
       "bugId": ""
     },
     {
@@ -1064,9 +1064,9 @@
       "actual": "「科室名称」输入 200 字超长文本 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:43",
+      "executedAt": "2026-12-31 09:54:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4b162caafe8978f483e5f2bf2366547c",
+      "signature": "c71e9292bb6717b1a45a1a9d48772b8c",
       "bugId": ""
     },
     {
@@ -1093,9 +1093,9 @@
       "actual": "「所属医院」输入 重庆医科大学附属第一医院 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=2，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:44",
+      "executedAt": "2026-12-31 09:54:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "56a2d4ac03305a78d578ba8c221f5853",
+      "signature": "dceb8ae6c2b2834cbc869b7d20009565",
       "bugId": ""
     },
     {
@@ -1122,9 +1122,9 @@
       "actual": "「所属医院」输入 重庆 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=2，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:45",
+      "executedAt": "2026-12-31 09:54:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9824b536ef2a9e92af48c96649eeb15c",
+      "signature": "fb57f20034bd96795b3211c5ed3b52da",
       "bugId": ""
     },
     {
@@ -1151,9 +1151,9 @@
       "actual": "「所属医院」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:46",
+      "executedAt": "2026-12-31 09:54:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "656ca69ee402512ff021cd0928a28515",
+      "signature": "53234a637d3f408a7a81c502d8402404",
       "bugId": ""
     },
     {
@@ -1180,9 +1180,9 @@
       "actual": "「所属医院」输入 空字符串 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=2，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:47",
+      "executedAt": "2026-12-31 09:54:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "38d0fb38edb548a230d8cfd241c85233",
+      "signature": "50bef09a12a5169777e515151c3d324a",
       "bugId": ""
     },
     {
@@ -1209,9 +1209,9 @@
       "actual": "「所属医院」输入 纯空格 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:48",
+      "executedAt": "2026-12-31 09:54:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cbc02e503a5d77cafac447cd147d630d",
+      "signature": "4fdb8fb901c1c04ef74308216bfe87b4",
       "bugId": ""
     },
     {
@@ -1238,9 +1238,9 @@
       "actual": "「所属医院」输入 特殊字符 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:49",
+      "executedAt": "2026-12-31 09:54:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8768fa08541171498733667a3bcc0baf",
+      "signature": "0eca8fa95962fb75e20b98831b317395",
       "bugId": ""
     },
     {
@@ -1267,9 +1267,9 @@
       "actual": "「所属医院」输入 200 字超长文本 点「搜索」，POST /medicalDepartment/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:50",
+      "executedAt": "2026-12-31 09:54:08",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3a271679807c7bf68788b26a65b87072",
+      "signature": "8360b7f63afbd1d43a44d5c538e1339b",
       "bugId": ""
     },
     {
@@ -1296,9 +1296,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:51",
+      "executedAt": "2026-12-31 09:54:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9a1939f8cf6d19ba0cece9d7e28cfed7",
+      "signature": "5108d504b27d85bde26d256820aa488a",
       "bugId": ""
     },
     {
@@ -1325,9 +1325,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:52",
+      "executedAt": "2026-12-31 09:54:10",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e5ea0ec5eb3e6aa1441da3cc7ba90328",
+      "signature": "48b85877dbe56ab3525e3b068fdf6961",
       "bugId": ""
     },
     {
@@ -1354,9 +1354,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:53",
+      "executedAt": "2026-12-31 09:54:11",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7be321690875a79395b568becf0f4ecc",
+      "signature": "50a70c1b0eb5acd1b005c9591660451d",
       "bugId": ""
     },
     {
@@ -1383,9 +1383,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=20 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:54",
+      "executedAt": "2026-12-31 09:54:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d11b5dc3f78505ad2186541b195ddfc7",
+      "signature": "73e34fc54744d148434d25909b85b1a8",
       "bugId": ""
     },
     {
@@ -1412,9 +1412,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=50 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:55",
+      "executedAt": "2026-12-31 09:54:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8846578cd8658cdafa1321be0ff1796b",
+      "signature": "42819c1135d269d23b72e5e13ec3be7f",
       "bugId": ""
     },
     {
@@ -1441,9 +1441,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=100 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:56",
+      "executedAt": "2026-12-31 09:54:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "19a86ed2ddc9edead73eb2ad1e4ed415",
+      "signature": "927df908bc6640e4fc55dc50e469b256",
       "bugId": ""
     },
     {
@@ -1470,9 +1470,9 @@
       "actual": "POST /medicalDepartment/page 传 pageSize=-1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:57",
+      "executedAt": "2026-12-31 09:54:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a86b741c60aacfbb82a97a6ea87e0c2b",
+      "signature": "dfadc091c694cf081082ad0df91d108b",
       "bugId": ""
     },
     {
@@ -1499,9 +1499,9 @@
       "actual": "POST /medicalDepartment/page 传 currentPage=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:58",
+      "executedAt": "2026-12-31 09:54:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "48607e9ab904472aaf3a2897da06c2d5",
+      "signature": "7610083e8cd5a6e1dc6e60f0428b490c",
       "bugId": ""
     },
     {
@@ -1528,9 +1528,9 @@
       "actual": "POST /medicalDepartment/page 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:43:59",
+      "executedAt": "2026-12-31 09:54:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "90249364fef2427fa20ded74a030ae45",
+      "signature": "9ba39a3ec491bcbae1f8743d03bae29d",
       "bugId": ""
     },
     {
@@ -1557,9 +1557,9 @@
       "actual": "POST /medicalDepartment/page 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:00",
+      "executedAt": "2026-12-31 09:54:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0efb4a81a626e8a8e0350c57180cc59d",
+      "signature": "67f09d8ff3d3d651bdd179a0f603d24c",
       "bugId": ""
     },
     {
@@ -1584,9 +1584,9 @@
       "actual": "Authorization 为「Authorization 为空」请求 /medicalDepartment/page 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:01",
+      "executedAt": "2026-12-31 09:54:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "203b968169c412353c0a578554b7b972",
+      "signature": "eb3174ee839fd4639604d046600a9f65",
       "bugId": ""
     },
     {
@@ -1611,9 +1611,9 @@
       "actual": "Authorization 为「无效 token」请求 /medicalDepartment/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:02",
+      "executedAt": "2026-12-31 09:54:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6c0ee7023e5ba5b7a3775470ebe23938",
+      "signature": "b06a782c47d56f695d6cfded17395da6",
       "bugId": ""
     },
     {
@@ -1638,9 +1638,9 @@
       "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /medicalDepartment/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:03",
+      "executedAt": "2026-12-31 09:54:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ae31695621dc970aae64e5c7a79fe3dd",
+      "signature": "ab8ab2f44fcefadec7b3e8395f3199a1",
       "bugId": ""
     },
     {
@@ -1665,9 +1665,9 @@
       "actual": "Authorization 为「畸形 token」请求 /medicalDepartment/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:04",
+      "executedAt": "2026-12-31 09:54:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5299b5735476ba4f29421ffcd675a1da",
+      "signature": "d2c6d31b12d9c37159b27474d1aacc55",
       "bugId": ""
     },
     {
@@ -1694,9 +1694,9 @@
       "actual": "GET /medicalDepartment/detail/999999 返回 success=False, code=UNKNOWN_ERROR, message=参数错误：未知异常，请联系客服。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:05",
+      "executedAt": "2026-12-31 09:54:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ad967e95e58f5f942b028681e400f4c2",
+      "signature": "2755924e58b13c54b907943e7838749c",
       "bugId": ""
     },
     {
@@ -1723,9 +1723,9 @@
       "actual": "GET /medicalDepartment/detail/0 返回 success=False, code=UNKNOWN_ERROR, message=参数错误：未知异常，请联系客服。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:06",
+      "executedAt": "2026-12-31 09:54:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "95c3d06da057c92a0382db0d60899b4d",
+      "signature": "2ce3ecd376de1b6762235aad09879908",
       "bugId": ""
     },
     {
@@ -1752,9 +1752,9 @@
       "actual": "GET /medicalDepartment/detail/abc 返回 success=False, code=INVALID_PARAM, message=参数类型错误。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:07",
+      "executedAt": "2026-12-31 09:54:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9a8c73148498cdf3bcac4057722733cd",
+      "signature": "1f1ca047730668023bbaee31b7204cdd",
       "bugId": ""
     },
     {
@@ -1781,9 +1781,9 @@
       "actual": "POST /medicalDepartment/save 传 空对象 {} 返回 success=False, code=BUSINESS_ERROR, message=当前用户所在医院已经被停用或不存在，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:08",
+      "executedAt": "2026-12-31 09:54:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9c60fe98c4253f89a76efc66efd982c6",
+      "signature": "1691179fc64657e991b732e2d05c63f5",
       "bugId": ""
     },
     {
@@ -1810,9 +1810,9 @@
       "actual": "POST /medicalDepartment/save 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:09",
+      "executedAt": "2026-12-31 09:54:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bf8b9ed8e6949791ef3037eab016507a",
+      "signature": "2a14238b018903d5e0daa1e9be7c6e5a",
       "bugId": ""
     },
     {
@@ -1839,9 +1839,9 @@
       "actual": "POST /medicalDepartment/save 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:10",
+      "executedAt": "2026-12-31 09:54:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "08a53fa68e18c0c4c4a366256e115b07",
+      "signature": "42bd5190a8aaef9580c9c291e89606a1",
       "bugId": ""
     },
     {
@@ -1868,9 +1868,9 @@
       "actual": "POST /medicalDepartment/save 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:11",
+      "executedAt": "2026-12-31 09:54:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "98cc91a45f00e45d06066ca37cf172ec",
+      "signature": "1afa2caec7e6e14515d723876621f4e2",
       "bugId": ""
     },
     {
@@ -1897,9 +1897,9 @@
       "actual": "POST /medicalDepartment/save 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:12",
+      "executedAt": "2026-12-31 09:54:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7bc44871f3f7bc658f38c29301eee295",
+      "signature": "ba79dab226e18a01e5e548b8797edcb5",
       "bugId": ""
     },
     {
@@ -1926,9 +1926,9 @@
       "actual": "POST /medicalDepartment/save 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:13",
+      "executedAt": "2026-12-31 09:54:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "73632f4a81bbb56b1c531d63500b56bb",
+      "signature": "ccdd9fb4d27c67179901e826671412c6",
       "bugId": ""
     },
     {
@@ -1955,9 +1955,9 @@
       "actual": "数据库表 medical_department 共 2 行，POST /medicalDepartment/page 返回 total=2，页面首屏展示 对应记录。 数据库与接口条数一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:14",
+      "executedAt": "2026-12-31 09:54:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "df1ed0c7de7c56842de4b657f7322d94",
+      "signature": "d982c06d86ff9bc5a0b8f298115d6541",
       "bugId": ""
     },
     {
@@ -1983,9 +1983,9 @@
       "actual": "数据库 medical_department 有 2 条记录，前端「科室管理」页面实测显示：与数据库一致的列表记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:15",
+      "executedAt": "2026-12-31 09:54:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "78ded5a8736bb3c5f8c11671667ef919",
+      "signature": "f2c693f576e0d190153bdb1d36d10cf6",
       "bugId": ""
     },
     {
@@ -2011,9 +2011,9 @@
       "actual": "数据库表 medical_department 共 2 行，接口 /medicalDepartment/page 返回 total=2，按首条记录字段核对列表展示一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:16",
+      "executedAt": "2026-12-31 09:54:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fa0176e89231f4b487e39619d602421c",
+      "signature": "c9f60f214503e62cc12bcfb87f364642",
       "bugId": ""
     },
     {
@@ -2040,10 +2040,284 @@
       "actual": "GET /medicalDepartment/ddlist/1 返回 success=True, code=SUCCESS，加载 2 项下拉数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:44:17",
+      "executedAt": "2026-12-31 09:54:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d622449ddb4c1b6da7b96307ed1d553e",
+      "signature": "3c63832dbb1bf17e581d68f10b477e14",
       "bugId": ""
+    },
+    {
+      "id": "TC-RV-072",
+      "title": "科室管理需求核对-科室编码业务主键缺失",
+      "module": "科室管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」点击添加科室",
+        "查看表单字段",
+        "核对 medical_department 表结构"
+      ],
+      "expected": [
+        "需求 3/5.1：科室编码必填、全院唯一，是科室业务主键"
+      ],
+      "trace": "R-RV-05",
+      "status": "未通过",
+      "actual": "新增/修改表单仅有「所属医院、科室名称」，medical_department 表仅 id/name/hospital_id/nurse_id 四列，无科室编码与唯一性校验。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:36",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "2c9d62f8bef683b4c964dc097a2d510d",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-073",
+      "title": "科室管理需求核对-科室简介字段缺失",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」新增/修改科室",
+        "查找科室简介字段"
+      ],
+      "expected": [
+        "需求 3：科室简介文本，长度 ≤ 500 位"
+      ],
+      "trace": "RQ-SEC-01",
+      "status": "未通过",
+      "actual": "表单与表均无科室简介字段。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:37",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "1466edafac3cf0b781208a8cfa22c56c",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-074",
+      "title": "科室管理需求核对-负责人引用控件缺失",
+      "module": "科室管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」新增/修改科室",
+        "查找负责人选择控件"
+      ],
+      "expected": [
+        "需求 3/5.4：负责人选填，须引用有效医护档案或系统用户"
+      ],
+      "trace": "RQ-STRUCT-09",
+      "status": "未通过",
+      "actual": "medical_department.nurse_id 字段存在，但前端科室表单无「负责人」选择控件，保存时无法维护负责人。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:38",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "54c4e9d899ffa6e93e1390fc822b7ec3",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-075",
+      "title": "科室管理需求核对-状态启用停用功能缺失",
+      "module": "科室管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」",
+        "查找状态列与启停按钮",
+        "核对表结构"
+      ],
+      "expected": [
+        "需求 3/5.3：状态必填（启用/停用，默认启用），停用科室不再作为新增医护/用户可选项"
+      ],
+      "trace": "异常与边界表",
+      "status": "未通过",
+      "actual": "medical_department 表无 status 列，列表与表单无状态展示及启停入口。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:39",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "94eee85ecee3a220867fe1936568fc84",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-076",
+      "title": "科室管理需求核对-上级科室层级结构缺失",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」新增科室",
+        "查找上级科室选择项"
+      ],
+      "expected": [
+        "需求 3/5.2：支持一级/二级科室层级（待确认）"
+      ],
+      "trace": "非功能需求补充表",
+      "status": "未通过",
+      "actual": "表单与表均无上级科室/parent_id 字段，无法维护层级关系。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:40",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0f5b9b9987520665943105243d098425",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-077",
+      "title": "科室管理业务规则-停用前在岗医护与在访患者检查缺失",
+      "module": "科室管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」",
+        "尝试停用存在关联数据的科室",
+        "观察是否有关联检查提示"
+      ],
+      "expected": [
+        "需求 5.5：停用科室前检查是否存在在岗医护、在访患者，存在时提示处理"
+      ],
+      "trace": "AC-RV-01",
+      "status": "未通过",
+      "actual": "系统无科室停用功能，无法执行停用前关联校验。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:41",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "f51d18c47b9b67b0e360942ecc5a36e7",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-078",
+      "title": "科室管理数据有效性-科室名称重复无拦截",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」",
+        "新增与已有科室同名的记录",
+        "观察是否阻止并提示重复"
+      ],
+      "expected": [
+        "需求 5.1 科室编码唯一且科室名称作为业务标识应可校验重复"
+      ],
+      "trace": "AC-RV-02",
+      "status": "未通过",
+      "actual": "表单仅校验科室名称非空，未校验同城/同医院下名称重复；数据库中存在测试字符串科室「ewqdwd2321312」。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:42",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3bd0c042a46a2f54912dcfad15e7ed83",
+      "bugId": "50"
+    },
+    {
+      "id": "TC-RV-079",
+      "title": "科室管理详情边界-不存在ID错误提示规范性",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "登录后调用 /medicalDepartment/detail/999999",
+        "观察返回码与提示文案"
+      ],
+      "expected": [
+        "查询不存在的记录 ID 应返回明确的业务错误码与「记录不存在」提示，不应暴露「未知异常，请联系客服」或 HTTP 405"
+      ],
+      "trace": "AC-RV-03",
+      "status": "未通过",
+      "actual": "GET /medicalDepartment/detail/999999 返回 success=false、code=UNKNOWN_ERROR、message「参数错误：未知异常，请联系客服」，未明确提示记录不存在；对比宣教知识详情返回 BUSINESS_ERROR「该文章不存在」，错误码与文案口径不统一。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:43",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "294374fe439d5fd9c200cc00a0554132",
+      "bugId": "64"
+    },
+    {
+      "id": "TC-RV-080",
+      "title": "字典接口边界-非法类型参数未校验",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "调用 GET /dataDictionary/getDictionaryByType?t=abc",
+        "观察返回 code 与 message"
+      ],
+      "expected": [
+        "GET /dataDictionary/getDictionaryByType?t=abc 对非法类型码应返回参数格式错误"
+      ],
+      "trace": "AC-RV-04",
+      "status": "未通过",
+      "actual": "GET ?t=abc 与 t=001~004、020 均返回 success=true、code=SUCCESS、data=[]，无法区分「无此字典类型」与「合法空字典」。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:44",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8424fba536b6fb5ad87ad23c654bd61f",
+      "bugId": "65"
+    },
+    {
+      "id": "TC-RV-081",
+      "title": "科室管理审计要求-新增编辑启停审计缺失",
+      "module": "科室管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《科室管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「科室管理」",
+        "查找操作日志入口"
+      ],
+      "expected": [
+        "需求 5.6：新增、编辑、启停操作记入操作日志"
+      ],
+      "trace": "AC-RV-05",
+      "status": "未通过",
+      "actual": "科室管理无审计日志入口与记录。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:54:45",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a1e1c09ae2f51b406f425aeab09bb8dc",
+      "bugId": "68"
     }
   ],
   "qualityGate": [
@@ -2051,13 +2325,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 71 条"
+      "note": "共 81 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 71 个 / 标题 71 个"
+      "note": "编号 81 个 / 标题 81 个"
     },
     {
       "id": "TC-SC-03",

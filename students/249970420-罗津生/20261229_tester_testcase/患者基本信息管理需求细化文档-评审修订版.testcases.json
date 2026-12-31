@@ -31,9 +31,9 @@
       "actual": "POST /basePatientInfo/page 返回 success=true, code=SUCCESS，共 0 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:40",
+      "executedAt": "2026-12-31 09:56:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d23c6cf7ec6abc65aa9c5efb04d35faf",
+      "signature": "64a6ea6a37a0f3a65e1666f81356c092",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「患者姓名」输入 测试 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:41",
+      "executedAt": "2026-12-31 09:56:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e32f006c86a56c80366709a56b3070dc",
+      "signature": "809bd9048a4b86497906224ebb1d09e3",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「患者姓名」输入 不存在的测试关键字ZZZ76 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:42",
+      "executedAt": "2026-12-31 09:56:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9ebde621d71d57dae2439b0cbbfbe32f",
+      "signature": "4eab0f4fa73bff82f84604f0ab49aab0",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "在「护士姓名」输入 重庆 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:43",
+      "executedAt": "2026-12-31 09:56:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5637cea5ab9b59628499a64df3518afe",
+      "signature": "f17a654a6f6407570c3dbe4212db07e2",
       "bugId": ""
     },
     {
@@ -147,9 +147,9 @@
       "actual": "同时输入「患者姓名=测试」「护士姓名=重庆」点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:44",
+      "executedAt": "2026-12-31 09:56:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c3ec41f7bb956c5ababdd083f644ef2d",
+      "signature": "1328875ad309e83e5cb789e3c096d656",
       "bugId": ""
     },
     {
@@ -176,9 +176,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 0 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:45",
+      "executedAt": "2026-12-31 09:56:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3e6e1e3b2c0cef2e55c56684bea59235",
+      "signature": "baf2043f67bb1d0a47b58cab078e92d4",
       "bugId": ""
     },
     {
@@ -204,9 +204,9 @@
       "actual": "切换「20条/页」，POST /basePatientInfo/page（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:46",
+      "executedAt": "2026-12-31 09:56:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c0efc82e3cbcf498e552181e15479f85",
+      "signature": "f25faadae8f3761711a701658d184003",
       "bugId": ""
     },
     {
@@ -233,9 +233,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /basePatientInfo/page（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:47",
+      "executedAt": "2026-12-31 09:56:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9a7adb07f74c3078589ee7b695e3f072",
+      "signature": "2e8465ac41aed44988f09866084f1457",
       "bugId": ""
     },
     {
@@ -260,9 +260,9 @@
       "actual": "列表表头展示：姓名、手机号、就医医院、性别、生日、家庭住址、是否宣教，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:48",
+      "executedAt": "2026-12-31 09:56:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f58a14fab2c98d357274aef517d974c0",
+      "signature": "d995098dcac0a0337e0b4735f79d92ab",
       "bugId": ""
     },
     {
@@ -289,9 +289,9 @@
       "actual": "筛选框输入部分关键字「重庆」点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:49",
+      "executedAt": "2026-12-31 09:56:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9b4fb7156d0b9b789d23804d10f613f4",
+      "signature": "3ce00e7093bda5fd01746a348493e17a",
       "bugId": ""
     },
     {
@@ -317,9 +317,9 @@
       "actual": "切换「1条/页」，POST /basePatientInfo/page（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:50",
+      "executedAt": "2026-12-31 09:56:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5f41b220cb0e81e40e43948de8ba59ac",
+      "signature": "0cd5d39263cb115cf91757ed3a59f6e6",
       "bugId": ""
     },
     {
@@ -345,9 +345,9 @@
       "actual": "切换「50条/页」，POST /basePatientInfo/page（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:51",
+      "executedAt": "2026-12-31 09:56:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e51322f0351339a0de71ea8a0c89af41",
+      "signature": "b02a9ddb45dd753f70f0a5cf74e21c54",
       "bugId": ""
     },
     {
@@ -373,9 +373,9 @@
       "actual": "点击「新增」打开「添加患者」弹窗，必填字段显示星号：年龄不能为空、性别不能为空、手机号不能为空、文化程度不能为空、护理人不能为空、与患者关系不能为空。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:52",
+      "executedAt": "2026-12-31 09:56:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7b96bcb95c65c8f5b95aabaeddc54612",
+      "signature": "036c4a2ca2ee3be88b0b0c69219bf0d7",
       "bugId": ""
     },
     {
@@ -402,9 +402,9 @@
       "actual": "新增表单全空点「确定」，13 项必填红框高亮，逐字段提示 「年龄不能为空」、「性别不能为空」、「手机号不能为空」、「文化程度不能为空」、「护理人不能为空」、「与患者关系不能为空」、「医保类型不能为空」、「婚姻状况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:53",
+      "executedAt": "2026-12-31 09:56:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b0efc2e380cd11a4c1f84d181468ba60",
+      "signature": "acfde82502d89588112d6c95c5fcebd4",
       "bugId": ""
     },
     {
@@ -431,9 +431,9 @@
       "actual": "新增表单仅「年龄」留空点「确定」，页面提示「年龄不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:54",
+      "executedAt": "2026-12-31 09:56:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ebf5ae6e2399de2d973152735e7d730c",
+      "signature": "f4c6b9c772494ac2629fce8df60476d5",
       "bugId": ""
     },
     {
@@ -460,9 +460,9 @@
       "actual": "新增表单仅「性别」留空点「确定」，页面提示「性别不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:55",
+      "executedAt": "2026-12-31 09:56:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6b452ab7e921ea30a94f59abb3178d72",
+      "signature": "5175269c624e2092fdc30bb84ca594b2",
       "bugId": ""
     },
     {
@@ -489,9 +489,9 @@
       "actual": "新增表单仅「手机号」留空点「确定」，页面提示「手机号不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:56",
+      "executedAt": "2026-12-31 09:56:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0a1ba4d6a712d8e750d265688b433c6d",
+      "signature": "354f19866144550314fd3fdf36b2346b",
       "bugId": ""
     },
     {
@@ -518,9 +518,9 @@
       "actual": "新增表单仅「文化程度」留空点「确定」，页面提示「文化程度不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:57",
+      "executedAt": "2026-12-31 09:56:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e9016b31b6d94bebd1a44e34abb78ade",
+      "signature": "895b17f38c9da178aa721263c8565581",
       "bugId": ""
     },
     {
@@ -547,9 +547,9 @@
       "actual": "新增表单仅「护理人」留空点「确定」，页面提示「护理人不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:58",
+      "executedAt": "2026-12-31 09:56:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "346cbeb95c446f5d4ef43ed3aa2c3997",
+      "signature": "4a3f1cf5f08d48a1a76f4bf381c68cbf",
       "bugId": ""
     },
     {
@@ -576,9 +576,9 @@
       "actual": "新增表单仅「与患者关系」留空点「确定」，页面提示「与患者关系不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:45:59",
+      "executedAt": "2026-12-31 09:56:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3b7a106971eadff8eb2c95d652e6405b",
+      "signature": "32ce6ffac47246e70b73994c472d6c45",
       "bugId": ""
     },
     {
@@ -605,9 +605,9 @@
       "actual": "新增表单仅「医保类型」留空点「确定」，页面提示「医保类型不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:00",
+      "executedAt": "2026-12-31 09:56:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "77bbf2afccdc7716cbe74f688795629a",
+      "signature": "10cd0a9698c31a8e836177594f44ee21",
       "bugId": ""
     },
     {
@@ -634,9 +634,9 @@
       "actual": "新增表单仅「婚姻状况」留空点「确定」，页面提示「婚姻状况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:01",
+      "executedAt": "2026-12-31 09:56:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4c102399e173dd5fd8d03b4a5d1fc872",
+      "signature": "4b3431229a00b34906f1827439bbbe2a",
       "bugId": ""
     },
     {
@@ -663,9 +663,9 @@
       "actual": "新增表单仅「居住情况」留空点「确定」，页面提示「居住情况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:02",
+      "executedAt": "2026-12-31 09:56:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c4da882e24f9a0c9df71822df52bc4fe",
+      "signature": "1a91aea26693617dd6b7aa5458b2768f",
       "bugId": ""
     },
     {
@@ -692,9 +692,9 @@
       "actual": "新增表单仅「家庭住址」留空点「确定」，页面提示「家庭住址不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:03",
+      "executedAt": "2026-12-31 09:56:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ff7d93355f720710fd7c8e4438d9eb9b",
+      "signature": "bf4577759b3146c713cab0bde496ea31",
       "bugId": ""
     },
     {
@@ -721,9 +721,9 @@
       "actual": "新增表单仅「省标码」留空点「确定」，页面提示「省标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:04",
+      "executedAt": "2026-12-31 09:56:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0f59ed65cdd60532c3e432428af3a6b3",
+      "signature": "496ed8f3d61d6943d3c69ae231edc370",
       "bugId": ""
     },
     {
@@ -750,9 +750,9 @@
       "actual": "新增表单仅「市标码」留空点「确定」，页面提示「市标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:05",
+      "executedAt": "2026-12-31 09:56:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "86d26304ae6498cc81b94bd46be412db",
+      "signature": "0d39226e518e2471505e4856471883a0",
       "bugId": ""
     },
     {
@@ -779,9 +779,9 @@
       "actual": "新增表单仅「区标码」留空点「确定」，页面提示「区标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:06",
+      "executedAt": "2026-12-31 09:56:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6f71651a66a1d7fa3d8205f440565f24",
+      "signature": "f611848a6c0fd4a6a728214190710540",
       "bugId": ""
     },
     {
@@ -808,9 +808,9 @@
       "actual": "「年龄」聚焦后留空失焦，页面即时显示「年龄不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:07",
+      "executedAt": "2026-12-31 09:56:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "13f7ffe7b42d8e6a2e5f0329713f2250",
+      "signature": "acc185b04834e08bb07bc5e2036eff4e",
       "bugId": ""
     },
     {
@@ -837,9 +837,9 @@
       "actual": "「性别」聚焦后留空失焦，页面即时显示「性别不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:08",
+      "executedAt": "2026-12-31 09:56:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "342cc0be959b549551e1adb8eb4d92b1",
+      "signature": "9fa98bde81c2a93c84441ec380296e8e",
       "bugId": ""
     },
     {
@@ -866,9 +866,9 @@
       "actual": "「手机号」聚焦后留空失焦，页面即时显示「手机号不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:09",
+      "executedAt": "2026-12-31 09:56:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c537228e9d2b0d0f101697c1ca89bcd1",
+      "signature": "872983082d48f7bd3f99e201623048dd",
       "bugId": ""
     },
     {
@@ -895,9 +895,9 @@
       "actual": "新增表单手机号输入 abc，页面提示「手机号格式不正确！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:10",
+      "executedAt": "2026-12-31 09:56:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f7edaf9b0a5849a2f01b8e64ece1a123",
+      "signature": "047afa15e8295814a13f60d77694471e",
       "bugId": ""
     },
     {
@@ -924,9 +924,9 @@
       "actual": "手机号输入 10 位 1380013800，正则 /^1[3|4|5|7|8][0-9]\\d{8}$/ 校验不通过，提示格式错误，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:11",
+      "executedAt": "2026-12-31 09:56:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "506c1c2a891241fcade21c0664dd935c",
+      "signature": "949f22c658dcca7a32a2e6db2801b6fe",
       "bugId": ""
     },
     {
@@ -953,9 +953,9 @@
       "actual": "「age」输入 -1 提交，页面/form 校验拦截非法数值，未生成负数记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:12",
+      "executedAt": "2026-12-31 09:56:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "57982fbd75cdeb402227a2bbbce0af59",
+      "signature": "d1b005a559875a12e75da0422f4d05e9",
       "bugId": ""
     },
     {
@@ -982,9 +982,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:13",
+      "executedAt": "2026-12-31 09:56:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "79a65316d54b92ad07381febf7af3a71",
+      "signature": "4c0499dad6481de9db92f55336a922cf",
       "bugId": ""
     },
     {
@@ -1011,9 +1011,9 @@
       "actual": "POST /basePatientInfo/save 传 {} 返回 success=false, code=DB_ERROR, message=数据库错误，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:14",
+      "executedAt": "2026-12-31 09:56:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "aef7a6ca1807d45037cf0f2f96cf14d1",
+      "signature": "09e963905ca9b74f1928021f83672f7c",
       "bugId": ""
     },
     {
@@ -1039,9 +1039,9 @@
       "actual": "POST /basePatientInfo/save 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:15",
+      "executedAt": "2026-12-31 09:56:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cc83592aa6e08880d9ba0dc60dbb94d9",
+      "signature": "495a90cb495b79c495b06569393d7dda",
       "bugId": ""
     },
     {
@@ -1068,9 +1068,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:16",
+      "executedAt": "2026-12-31 09:56:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e9f3d6b68083e99bf3994d4e88d5493a",
+      "signature": "f0852dc5900188f3f5ec6c5cc606063f",
       "bugId": ""
     },
     {
@@ -1094,9 +1094,9 @@
       "actual": "不带 Authorization 请求 /basePatientInfo/page 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:17",
+      "executedAt": "2026-12-31 09:56:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ebb144c87b06647a858d0dff108a57fb",
+      "signature": "bd7296512e91b5fcb4132d388fa087e4",
       "bugId": ""
     },
     {
@@ -1120,9 +1120,9 @@
       "actual": "使用无效 token 请求 /basePatientInfo/page 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:18",
+      "executedAt": "2026-12-31 09:56:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a5f8e023cde9af5ceb0f4a9227884c42",
+      "signature": "c3e73b42c0b1193e8342446bdf848db6",
       "bugId": ""
     },
     {
@@ -1149,9 +1149,9 @@
       "actual": "GET /dataDictionary/getDictionaryByType?t=015 返回 success=true, code=SUCCESS，共 3 个字典选项。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:19",
+      "executedAt": "2026-12-31 09:56:51",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9ddbfa09422eb7e54e9217b0294693ad",
+      "signature": "808a0ed7e9c884823572e1bee2bcb4df",
       "bugId": ""
     },
     {
@@ -1176,9 +1176,9 @@
       "actual": "手机号输入框 placeholder 为「请选择手机号」",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:20",
+      "executedAt": "2026-12-31 09:56:52",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ad1fa163df6023cea8ba8576e75651c2",
+      "signature": "ce3b9b89e24e0b19b2fe719a9538ca3e",
       "bugId": "31"
     },
     {
@@ -1205,9 +1205,9 @@
       "actual": "「患者姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:21",
+      "executedAt": "2026-12-31 09:56:53",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bdcb7bc08d9af4bc0724d716a58c2550",
+      "signature": "9b9e8c7389070631aa2e931c6e3eaaa4",
       "bugId": ""
     },
     {
@@ -1234,9 +1234,9 @@
       "actual": "「患者姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:22",
+      "executedAt": "2026-12-31 09:56:54",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "2f815b6399628ba76ab4bce3032049f6",
+      "signature": "b2c07ebd86465f516279ec7b0b148204",
       "bugId": ""
     },
     {
@@ -1263,9 +1263,9 @@
       "actual": "「患者姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:23",
+      "executedAt": "2026-12-31 09:56:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5ffdeb40f84194fbc70413da4809fe28",
+      "signature": "a8fed003a7a54ed1e2d37b881a9053f3",
       "bugId": ""
     },
     {
@@ -1292,9 +1292,9 @@
       "actual": "「患者姓名」输入 空字符串 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:24",
+      "executedAt": "2026-12-31 09:56:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6684245b9744e9ef7389ceb8d6fbb26a",
+      "signature": "db1ce65cf966d84a575f6c8351621189",
       "bugId": ""
     },
     {
@@ -1321,9 +1321,9 @@
       "actual": "「患者姓名」输入 纯空格 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:25",
+      "executedAt": "2026-12-31 09:56:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a749550e4ee79d88457f664c753c40ef",
+      "signature": "348a3a3c1fd299f50eca39cb96ac2395",
       "bugId": ""
     },
     {
@@ -1350,9 +1350,9 @@
       "actual": "「患者姓名」输入 特殊字符 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:26",
+      "executedAt": "2026-12-31 09:56:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f2c247003c7ca693d37cca32dd58020d",
+      "signature": "4aca960a760135f6b6f573b12e3abdf2",
       "bugId": ""
     },
     {
@@ -1379,9 +1379,9 @@
       "actual": "「患者姓名」输入 200 字超长文本 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:27",
+      "executedAt": "2026-12-31 09:56:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3bc05509f7f052f61f0882de30a4f857",
+      "signature": "d3e11085995ccf0a7977e5bd4cf41b32",
       "bugId": ""
     },
     {
@@ -1408,9 +1408,9 @@
       "actual": "「护士姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:28",
+      "executedAt": "2026-12-31 09:57:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "72446f7cbde307d06b587b34e6fc14bd",
+      "signature": "9278663d6aa5ac4076ca7164588600f9",
       "bugId": ""
     },
     {
@@ -1437,9 +1437,9 @@
       "actual": "「护士姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:29",
+      "executedAt": "2026-12-31 09:57:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ec2b420869982df81d3782ccf55b1d31",
+      "signature": "49ef2b545cdc16de47038c82e6cc0e07",
       "bugId": ""
     },
     {
@@ -1466,9 +1466,9 @@
       "actual": "「护士姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:30",
+      "executedAt": "2026-12-31 09:57:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "422542801d7c0ba547c9f8ea8076db0a",
+      "signature": "bbfb3fec75f25c8e636fd55e9c506470",
       "bugId": ""
     },
     {
@@ -1495,9 +1495,9 @@
       "actual": "「护士姓名」输入 空字符串 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:31",
+      "executedAt": "2026-12-31 09:57:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e1b66767ffd2fb6a2c36bff6e51ba1c9",
+      "signature": "b455f8fd7011705047ec1b4027ef9d5d",
       "bugId": ""
     },
     {
@@ -1524,9 +1524,9 @@
       "actual": "「护士姓名」输入 纯空格 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:32",
+      "executedAt": "2026-12-31 09:57:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b8a7388407191540c14a5b2ed2c7fac1",
+      "signature": "ebea48446dcdefcb9733ace7a93b5eb0",
       "bugId": ""
     },
     {
@@ -1553,9 +1553,9 @@
       "actual": "「护士姓名」输入 特殊字符 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:33",
+      "executedAt": "2026-12-31 09:57:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "10664bbbd3ce9276dc96aa90b7acc851",
+      "signature": "76e552e38e853c31a3f5af25f6cf6b27",
       "bugId": ""
     },
     {
@@ -1582,9 +1582,9 @@
       "actual": "「护士姓名」输入 200 字超长文本 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:34",
+      "executedAt": "2026-12-31 09:57:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6a1ceb350a6b8eb1985ca68b3c869b89",
+      "signature": "2b1328f07eaadd295826a28049f7f38b",
       "bugId": ""
     },
     {
@@ -1611,9 +1611,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:35",
+      "executedAt": "2026-12-31 09:57:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "186c9c70d1affe515a23682eb696976f",
+      "signature": "3ee75b628d0923116a2f1b51283c4c6c",
       "bugId": ""
     },
     {
@@ -1640,9 +1640,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:36",
+      "executedAt": "2026-12-31 09:57:08",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "500a60f071041172a4a743e34cf8a164",
+      "signature": "1fe7c61300ef31e28a6f9fb4dd00c631",
       "bugId": ""
     },
     {
@@ -1669,9 +1669,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:37",
+      "executedAt": "2026-12-31 09:57:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "db16786e7347f6b7327d07069a51df24",
+      "signature": "56179f5148ee4761de3af373ccc7f6ce",
       "bugId": ""
     },
     {
@@ -1698,9 +1698,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=20 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:38",
+      "executedAt": "2026-12-31 09:57:10",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "11fcb8a511b1963131dc40364ac383b5",
+      "signature": "02f5ce352a1bd4fe2472e9cc0c719580",
       "bugId": ""
     },
     {
@@ -1727,9 +1727,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=50 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:39",
+      "executedAt": "2026-12-31 09:57:11",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6e0292b96c54c66f5a3d9fda68e42371",
+      "signature": "be4c0485ae6f4c35b75cc2afd14aa14c",
       "bugId": ""
     },
     {
@@ -1756,9 +1756,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=100 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:40",
+      "executedAt": "2026-12-31 09:57:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1f777a35e0877f6dc3bdc14637f8dfdd",
+      "signature": "2c496ae738243cb4f0c5e353a2c356e4",
       "bugId": ""
     },
     {
@@ -1785,9 +1785,9 @@
       "actual": "POST /basePatientInfo/page 传 pageSize=-1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:41",
+      "executedAt": "2026-12-31 09:57:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "22a92e2043477a4308b512a3c4b23485",
+      "signature": "600d4570f5e33b21603b2ca5ad0e4a06",
       "bugId": ""
     },
     {
@@ -1814,9 +1814,9 @@
       "actual": "POST /basePatientInfo/page 传 currentPage=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:42",
+      "executedAt": "2026-12-31 09:57:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c99124918600b60cc588f25a5f2bab40",
+      "signature": "239183ad3c9fb99aec31913108e17890",
       "bugId": ""
     },
     {
@@ -1843,9 +1843,9 @@
       "actual": "POST /basePatientInfo/page 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:43",
+      "executedAt": "2026-12-31 09:57:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8ee411ed3080746391739a655560d52c",
+      "signature": "d0a4326f6b74237af50c14f6e4a7e7f7",
       "bugId": ""
     },
     {
@@ -1872,9 +1872,9 @@
       "actual": "POST /basePatientInfo/page 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:44",
+      "executedAt": "2026-12-31 09:57:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "584e2c48c9a1b47f6cb2b22a6b65d540",
+      "signature": "37b279198093235907db9ecdfe27a3e6",
       "bugId": ""
     },
     {
@@ -1899,9 +1899,9 @@
       "actual": "Authorization 为「Authorization 为空」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:45",
+      "executedAt": "2026-12-31 09:57:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b31a7980b8ab4d568b894c2dfee3a24f",
+      "signature": "a6091f3dbc428fbcb06beb1ba96bc0d0",
       "bugId": ""
     },
     {
@@ -1926,9 +1926,9 @@
       "actual": "Authorization 为「无效 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:46",
+      "executedAt": "2026-12-31 09:57:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4ddd26f33257ee2df98d58a75622ad64",
+      "signature": "f8ae18af8999acc88988a2afadd4c8e6",
       "bugId": ""
     },
     {
@@ -1953,9 +1953,9 @@
       "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:47",
+      "executedAt": "2026-12-31 09:57:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "eecf652172da09a284b3bfee114b7f0b",
+      "signature": "dbf3628d34ceb329b035ce513935338a",
       "bugId": ""
     },
     {
@@ -1980,9 +1980,9 @@
       "actual": "Authorization 为「畸形 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:48",
+      "executedAt": "2026-12-31 09:57:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f70d758c8f07451a55f6c1089dacf483",
+      "signature": "195a6d9b5e00c3f3eb8fbfb64658b3c6",
       "bugId": ""
     },
     {
@@ -2009,9 +2009,9 @@
       "actual": "POST /basePatientInfo/save 传 空对象 {} 返回 success=False, code=DB_ERROR, message=数据库错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:49",
+      "executedAt": "2026-12-31 09:57:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "404dd0fa42a924e5ec04dc647e3b16be",
+      "signature": "25d577ce9e7f0d53de8532f4cb24dcf0",
       "bugId": ""
     },
     {
@@ -2038,9 +2038,9 @@
       "actual": "POST /basePatientInfo/save 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:50",
+      "executedAt": "2026-12-31 09:57:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9fb262deeadedfd9b0b703d587a0f974",
+      "signature": "5230c94a4d15f158dd6a9abf9d3f6162",
       "bugId": ""
     },
     {
@@ -2067,9 +2067,9 @@
       "actual": "POST /basePatientInfo/save 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:51",
+      "executedAt": "2026-12-31 09:57:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c179470ae269a124770f0e8764d17033",
+      "signature": "f6ef9b862f8a88ccf4bb193eea4435bb",
       "bugId": ""
     },
     {
@@ -2096,9 +2096,9 @@
       "actual": "POST /basePatientInfo/save 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:52",
+      "executedAt": "2026-12-31 09:57:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3c5f4282cc481aa8d2bf116ce442a152",
+      "signature": "e1087364d8c24781fdb9a7b784374aef",
       "bugId": ""
     },
     {
@@ -2125,9 +2125,9 @@
       "actual": "POST /basePatientInfo/save 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:53",
+      "executedAt": "2026-12-31 09:57:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "939395ac381cb86eb1d44441f31f0406",
+      "signature": "ef236d5aec824e308ebc8863273ed1b1",
       "bugId": ""
     },
     {
@@ -2154,9 +2154,9 @@
       "actual": "POST /basePatientInfo/save 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:54",
+      "executedAt": "2026-12-31 09:57:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fc40649d62bd71cfaabfaab9fc207000",
+      "signature": "8cdf77ef8ad8fc9f62b27246ba9c3c01",
       "bugId": ""
     },
     {
@@ -2182,9 +2182,9 @@
       "actual": "GET /dataDictionary/getDictionaryByType?t=015 返回 success=True, code=SUCCESS, 选项数=3。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:55",
+      "executedAt": "2026-12-31 09:57:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e247b0bfca62129c417e0505f9578a24",
+      "signature": "2bbc586bbdc32d4489f0b17761c285e1",
       "bugId": ""
     },
     {
@@ -2210,9 +2210,9 @@
       "actual": "GET /dataDictionary/getDictionaryByType?t=ZZZ 返回 success=True, code=SUCCESS, 选项数=0。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:56",
+      "executedAt": "2026-12-31 09:57:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "49b483ac653e62f3b1b5b47c57030641",
+      "signature": "9374d2347b02784ab88ac2fe059ba599",
       "bugId": ""
     },
     {
@@ -2239,9 +2239,9 @@
       "actual": "数据库表 base_patient_info 共 24 行，POST /basePatientInfo/page 返回 total=0，页面首屏展示 「暂无数据」。 数据库有数据但前端未显示，疑似 INNER JOIN base_user_info 关联断裂（用户表仅 1 条 admin，业务表 user_id 均缺失）。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:57",
+      "executedAt": "2026-12-31 09:57:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c506afc1bc91c6e5e19a2e62de91e1bd",
+      "signature": "f5bde62a753824949d989f84b979e2ae",
       "bugId": "44"
     },
     {
@@ -2267,9 +2267,9 @@
       "actual": "数据库 base_patient_info 有 24 条记录，前端「患者管理（基本信息表单）」页面实测显示：暂无数据（与数据库不一致）。 前端数据未展示，违反数据一致性要求。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:58",
+      "executedAt": "2026-12-31 09:57:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "99289bf30dbaacf71f38d2118b2810d0",
+      "signature": "abbcc993a943932e1f3917675652ffd0",
       "bugId": "44"
     },
     {
@@ -2293,9 +2293,9 @@
       "actual": "SELECT 核对 base_patient_info.user_id：患者表 24 条 user_id 在 base_user_info 中全部缺失；关联缺失/异常数=24。 关联主键断裂，导致 INNER JOIN 查询过滤掉全部业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:46:59",
+      "executedAt": "2026-12-31 09:57:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "515ac612d127931411fa4907b5930a08",
+      "signature": "f5a0c2765306ef224c3f78e4e444cd67",
       "bugId": "44"
     },
     {
@@ -2321,10 +2321,288 @@
       "actual": "数据库表 base_patient_info 共 24 行，接口 /basePatientInfo/page 返回 total=0，按首条记录字段核对列表展示一致。 三处数据不一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:47:00",
+      "executedAt": "2026-12-31 09:57:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "26507fb9955fcfaf406ce8ebd6fb07e6",
+      "signature": "8a45af7292e5b206fd89c3737b0c3834",
       "bugId": "44"
+    },
+    {
+      "id": "TC-RV-082",
+      "title": "患者档案需求核对-民族字段控件 disabled 不可编辑",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「患者管理」打开新增/修改表单",
+        "查看「民族」控件是否可编辑"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-09：民族选填，取自字典 014（56 个民族编码），当前页面 disabled 应放开"
+      ],
+      "trace": "F-RV-05",
+      "status": "未通过",
+      "actual": "患者档案表单「民族」控件为 disabled 状态，用户无法选择或修改。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:33",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3bc28f9bfffe4369e140712b03cc5fb8",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-083",
+      "title": "患者档案需求核对-省市区三级联动控件 disabled 不可选",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「患者管理」打开新增/修改表单",
+        "点击「省市区」控件尝试选择"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-07：省/市/区三级联动必选，存储行政区划编码展示中文名称"
+      ],
+      "trace": "R-RV-01",
+      "status": "未通过",
+      "actual": "表单「省市区」控件为 disabled 且依赖外网 https://cqhz.site/api/static/json/china.json，本地无法加载，用户无法选择省市区。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:34",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "b6d459a68c4e2a884c384f536e645393",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-084",
+      "title": "患者档案需求核对-出生日期上下限校验缺失",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开患者新增表单",
+        "在出生日期中选择未来日期",
+        "点击确定观察是否拦截"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-08：出生日期 yyyy-MM-dd，最小 1900-01-01，不晚于服务器当天，未来日期提示「出生日期不能晚于当前日期」"
+      ],
+      "trace": "R-RV-02",
+      "status": "未通过",
+      "actual": "出生日期 el-date-picker 未设置 picker-options 禁用未来日期，前端与后端均无 1900-01-01 下限和当天上限校验。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:35",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "61d9f046aa2912146f021894702a61ca",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-085",
+      "title": "患者档案需求核对-文化程度与居住情况必填校验缺失",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开患者新增表单",
+        "文化程度/婚姻状态/居住情况留空",
+        "点击确定观察是否阻止"
+      ],
+      "expected": [
+        "需求字段清单：文化程度、婚姻状态、居住情况均为必填，未选阻止保存"
+      ],
+      "trace": "R-RV-03",
+      "status": "未通过",
+      "actual": "表单 rules 仅覆盖手机号、出生日期、省市区等部分字段，文化程度/婚姻状态/居住情况未强制必填，后端也未字段级拦截。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:36",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5cef0eeb1540a19269b3563919ddc9c8",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-086",
+      "title": "患者档案需求核对-手机号三类主体全局唯一校验未实现",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开患者新增表单",
+        "填写家属表已存在的手机号 15088889990",
+        "点击确定观察是否提示重复"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-06：手机号在患者/家属/用户三类主体中全局唯一，重复提示「该手机号已被使用」"
+      ],
+      "trace": "R-RV-04",
+      "status": "未通过",
+      "actual": "新增患者仅调用 /basePatientInfo/save，未跨 base_dependents_info 与 base_user_info 做手机号唯一性校验，也无「该手机号已被使用」提示。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:37",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "6c58702c065e167d3aa8248768bdf76a",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-087",
+      "title": "患者档案业务规则-患者状态与停启用功能缺失",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「患者管理」",
+        "查找状态列与停用/启用按钮",
+        "核对表结构"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-13：状态 ENABLED/DISABLED，新增默认 ENABLED，停用/启用二次确认并记日志"
+      ],
+      "trace": "R-RV-05",
+      "status": "未通过",
+      "actual": "base_patient_info 表无 status 列，患者管理无停用/启用按钮与二次确认流程。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:38",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "b554509cd79340061473909e7d12709c",
+      "bugId": "54"
+    },
+    {
+      "id": "TC-RV-088",
+      "title": "患者档案安全要求-手机号脱敏与加密存储未实现",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开患者详情",
+        "查看手机号展示",
+        "核对数据库存储格式"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-11：页面、日志、导出统一脱敏为 138****1234，数据库加密存储"
+      ],
+      "trace": "RQ-SEC-01",
+      "status": "未通过",
+      "actual": "患者表单与列表明文显示手机号，base_user_info.phone_number 以明文 varchar(20) 存储，无脱敏与加密。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:39",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d7d003bd630141d1c5dcd031201a2436",
+      "bugId": "52"
+    },
+    {
+      "id": "TC-RV-089",
+      "title": "患者档案业务规则-档案变更审计日志缺失",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "修改一条患者档案",
+        "查找审计日志入口",
+        "核对数据库日志表"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-12：新增/修改/停用/删除记录操作人、时间、患者 ID、变更前后值、结果、IP，留存 ≥180 天"
+      ],
+      "trace": "异常与边界表",
+      "status": "未通过",
+      "actual": "系统无操作日志表与查询入口，患者档案变更无法追溯。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:40",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e5ed9e70ab68b27a641ffbea302feb78",
+      "bugId": "68"
+    },
+    {
+      "id": "TC-RV-090",
+      "title": "患者档案数据有效性-医保类型字典 code 03 重复映射",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "执行 SELECT * FROM data_dictionary WHERE type_code=\"016\"",
+        "打开患者表单医保类型下拉",
+        "核对是否存在重复码值"
+      ],
+      "expected": [
+        "需求字段清单：医保类型取自字典 016，同一类型下键值唯一（03 应为居民医保）"
+      ],
+      "trace": "非功能需求补充表",
+      "status": "未通过",
+      "actual": "data_dictionary 中 type_code=016、code=03 存在两条记录：「居民医保」与「新农合」，下拉展示重复码值，违反唯一性规则。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:41",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "44b452720690497e8ef51e068f85378b",
+      "bugId": "66"
+    },
+    {
+      "id": "TC-RV-091",
+      "title": "患者档案业务规则-护理人与家属管理主要照护人未同步",
+      "module": "患者管理（基本信息表单）",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《患者基本信息管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开患者新增表单填写护理人与关系",
+        "保存后查询 base_dependents_info",
+        "核对是否同步生成主要照护人"
+      ],
+      "expected": [
+        "需求 FR-ORG-06-10：新建患者必填护理人与关系，保存时同步在家属管理生成主要照护人"
+      ],
+      "trace": "AC-RV-01",
+      "status": "未通过",
+      "actual": "患者表单「护理人/与患者关系」仅写入 base_patient_info.caregiver/family_relationships，未同步写入 base_dependents_info；当前表中仅 1 条家属「付1」。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:57:42",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "2828e4d387fdb5dfb889cccd68e2a552",
+      "bugId": "55"
     }
   ],
   "qualityGate": [
@@ -2332,13 +2610,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 81 条"
+      "note": "共 91 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 81 个 / 标题 81 个"
+      "note": "编号 91 个 / 标题 91 个"
     },
     {
       "id": "TC-SC-03",

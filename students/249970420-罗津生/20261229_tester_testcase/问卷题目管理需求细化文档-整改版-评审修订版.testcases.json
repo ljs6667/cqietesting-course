@@ -31,9 +31,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 返回 success=true, code=SUCCESS，共 91 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:06",
+      "executedAt": "2026-12-31 09:58:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1206a009ea190a8beef414d354447518",
+      "signature": "cde04c7f1dc1bd5344489a1f48b62793",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「问题描述」输入 体重（kg） 点「搜索」，/recordProblem/queryBaseProblemByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:07",
+      "executedAt": "2026-12-31 09:58:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "116a7ed64bd32f2bac9d32cc1b15894a",
+      "signature": "46b172afefd536f7acda391e065b56e6",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「问题描述」输入 不存在的测试关键字ZZZ126 点「搜索」，/recordProblem/queryBaseProblemByPage 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:08",
+      "executedAt": "2026-12-31 09:58:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "dc7b02067ee9f467a184442b7407ad0f",
+      "signature": "d8eff850c33b03612e7b538743ae9e78",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 91 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:09",
+      "executedAt": "2026-12-31 09:58:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a206e40d15b13b0d9feb1282dab7ac50",
+      "signature": "edb0abe1bfd5b6c34bede2f8f8921398",
       "bugId": ""
     },
     {
@@ -146,9 +146,9 @@
       "actual": "切换「20条/页」，POST /recordProblem/queryBaseProblemByPage（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:10",
+      "executedAt": "2026-12-31 09:58:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3c68de2480dbcb6b53734de1311dcdb3",
+      "signature": "c060b251d9a4d039c7b980b8ac4e74e6",
       "bugId": ""
     },
     {
@@ -175,9 +175,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /recordProblem/queryBaseProblemByPage（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:11",
+      "executedAt": "2026-12-31 09:59:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c8cce675d72a940e3daf794798200b3a",
+      "signature": "497cf81b11ed4e7cc289dddfcca02e6c",
       "bugId": ""
     },
     {
@@ -202,9 +202,9 @@
       "actual": "列表表头展示：题目、选项、问题类型、操作，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:12",
+      "executedAt": "2026-12-31 09:59:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "71d214c897c160e72659ca2bf56f4c7c",
+      "signature": "e11b2c557ed9bf82b2b76c79ae100a28",
       "bugId": ""
     },
     {
@@ -231,9 +231,9 @@
       "actual": "筛选框输入部分关键字「重庆」点「搜索」，/recordProblem/queryBaseProblemByPage 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:13",
+      "executedAt": "2026-12-31 09:59:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "55c6a1592757c9e9e26955668855fa78",
+      "signature": "4bd66ac18cf5073e52f5dad9fc98d3f8",
       "bugId": ""
     },
     {
@@ -259,9 +259,9 @@
       "actual": "切换「1条/页」，POST /recordProblem/queryBaseProblemByPage（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:14",
+      "executedAt": "2026-12-31 09:59:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "012710203215054d40a6ca88ff74260b",
+      "signature": "84462135dd22b9d26a60d2a22f685f49",
       "bugId": ""
     },
     {
@@ -287,9 +287,9 @@
       "actual": "切换「50条/页」，POST /recordProblem/queryBaseProblemByPage（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:15",
+      "executedAt": "2026-12-31 09:59:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cc0f12ea2f984952b09448c3c9da1f45",
+      "signature": "847779a971761c9ae4ac48347d4a902c",
       "bugId": ""
     },
     {
@@ -315,9 +315,9 @@
       "actual": "点击「新增」打开「新增问题」弹窗，必填字段显示星号：问题内容不能为空。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:16",
+      "executedAt": "2026-12-31 09:59:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ff947657075f1a63ed8f4caf222a2aab",
+      "signature": "fb5fdcc4b9810dfe6a27e40ee228385a",
       "bugId": ""
     },
     {
@@ -344,9 +344,9 @@
       "actual": "新增表单全空点「确定」，1 项必填红框高亮，逐字段提示 「问题内容不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:17",
+      "executedAt": "2026-12-31 09:59:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b0fde81ad23360436165284834e23966",
+      "signature": "cced6307a4969c99a818280fd6f9102b",
       "bugId": ""
     },
     {
@@ -373,9 +373,9 @@
       "actual": "新增表单仅「问题内容」留空点「确定」，页面提示「问题内容不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:18",
+      "executedAt": "2026-12-31 09:59:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b2eb0d56f17a216fc397423a9587ac40",
+      "signature": "8226fb195f37bbac948d8aa229a43c8a",
       "bugId": ""
     },
     {
@@ -402,9 +402,9 @@
       "actual": "「问题内容」聚焦后留空失焦，页面即时显示「问题内容不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:19",
+      "executedAt": "2026-12-31 09:59:08",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d1ecfc28e1d2b7cdc1bf566796fa1fdf",
+      "signature": "913f61a4fddab69ba6d4af5457d89283",
       "bugId": ""
     },
     {
@@ -431,9 +431,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 91 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:20",
+      "executedAt": "2026-12-31 09:59:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "373242fac2273d140970e7b6f53c7994",
+      "signature": "d29d62d8885bf1cd9b24aec0a393bd1c",
       "bugId": ""
     },
     {
@@ -460,9 +460,9 @@
       "actual": "POST /recordProblem/addProblem 传 {} 返回 success=false, code=INVALID_PARAM, message=问题描述不能为空,问题类型不能为空，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:21",
+      "executedAt": "2026-12-31 09:59:10",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "218d36484c389078995bead13c55d282",
+      "signature": "0b88f98e22abcb5e3be84555019afa53",
       "bugId": ""
     },
     {
@@ -488,9 +488,9 @@
       "actual": "POST /recordProblem/addProblem 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:22",
+      "executedAt": "2026-12-31 09:59:11",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "be1c02e83345b42883bcd71035f0e99a",
+      "signature": "3a7f75bb1a286529c3b0ea02e09a5af1",
       "bugId": ""
     },
     {
@@ -518,9 +518,9 @@
       "actual": "点击首条「修改」，编辑弹窗打开，原记录字段值正确回填。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:23",
+      "executedAt": "2026-12-31 09:59:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cd790aa722020901f66479eb6f821569",
+      "signature": "a45a59a20e36b6897993e8cddc39264d",
       "bugId": ""
     },
     {
@@ -548,9 +548,9 @@
       "actual": "编辑表单清空「问题内容」点「确定」，页面提示「问题内容不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:24",
+      "executedAt": "2026-12-31 09:59:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c0a277ad3751beafbc0314e07e717aab",
+      "signature": "c0b016cba9bac631865a6613af597704",
       "bugId": ""
     },
     {
@@ -578,9 +578,9 @@
       "actual": "编辑弹窗修改字段后点「取消」，弹窗关闭，列表原记录值未改变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:25",
+      "executedAt": "2026-12-31 09:59:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8e4fac6dc8b4123e7f0664865f1fbf10",
+      "signature": "10b73151b9371689bee7fb08e86543ef",
       "bugId": ""
     },
     {
@@ -607,9 +607,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 91 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:26",
+      "executedAt": "2026-12-31 09:59:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "701d4adbeb53a9ec01afa84df1c5f2e4",
+      "signature": "7ab50755a32bd9957578274df6e38c14",
       "bugId": ""
     },
     {
@@ -633,9 +633,9 @@
       "actual": "不带 Authorization 请求 /recordProblem/queryBaseProblemByPage 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:27",
+      "executedAt": "2026-12-31 09:59:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "479b9c6ab8a377198aa11d4f5a721e7a",
+      "signature": "c143086d8684de75e37200242bc62322",
       "bugId": ""
     },
     {
@@ -659,9 +659,9 @@
       "actual": "使用无效 token 请求 /recordProblem/queryBaseProblemByPage 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:28",
+      "executedAt": "2026-12-31 09:59:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "efb46f365763c266b5d17ae9e71bb1c4",
+      "signature": "6176e42249d2b57e581bcaf4edb3ff1d",
       "bugId": ""
     },
     {
@@ -686,9 +686,9 @@
       "actual": "搜索框 placeholder 为「请输入问卷描述」",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:29",
+      "executedAt": "2026-12-31 09:59:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7dbf5164da97f46b65952d37fc4547a0",
+      "signature": "b1fcd6226bcfc14edf78825f21cb9792",
       "bugId": "39"
     },
     {
@@ -713,9 +713,9 @@
       "actual": "题目与选项无必填星号，全空点确定静默无提示",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:30",
+      "executedAt": "2026-12-31 09:59:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "27bd6c9089f8c61fd5b9f0834ccb06dd",
+      "signature": "5843f7c60ee59f5965e088375223acc4",
       "bugId": "29"
     },
     {
@@ -742,9 +742,9 @@
       "actual": "「问题描述」输入 体重（kg） 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:31",
+      "executedAt": "2026-12-31 09:59:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "99cd87789b3b8277ce702d9abf2d7f82",
+      "signature": "1b280024a34ff7f63356e6b668d8ce0c",
       "bugId": ""
     },
     {
@@ -771,9 +771,9 @@
       "actual": "「问题描述」输入 体重 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:32",
+      "executedAt": "2026-12-31 09:59:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1135ed70484cd73696d91062b3eae04f",
+      "signature": "3ee03c31558253f05c89b06a08d23b96",
       "bugId": ""
     },
     {
@@ -800,9 +800,9 @@
       "actual": "「问题描述」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:33",
+      "executedAt": "2026-12-31 09:59:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fc206b0f73a2c5da942ea3187a31af3d",
+      "signature": "211c6d1d64bcf9e2fd54f84b97768493",
       "bugId": ""
     },
     {
@@ -829,9 +829,9 @@
       "actual": "「问题描述」输入 空字符串 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=91，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:34",
+      "executedAt": "2026-12-31 09:59:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "91afbe2819a0fdc0ec82e9ce714a4427",
+      "signature": "eb71349608a491548d4786295eca2ac0",
       "bugId": ""
     },
     {
@@ -858,9 +858,9 @@
       "actual": "「问题描述」输入 纯空格 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:35",
+      "executedAt": "2026-12-31 09:59:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e7fe6e783c18681f6afcb6b7580632fb",
+      "signature": "a7e66e55cbdbef6e7b693fee058a91e7",
       "bugId": ""
     },
     {
@@ -887,9 +887,9 @@
       "actual": "「问题描述」输入 特殊字符 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:36",
+      "executedAt": "2026-12-31 09:59:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "69b3a74ca51e35dc3493fa70687226de",
+      "signature": "e82143a36217916a5bfd725a993efbed",
       "bugId": ""
     },
     {
@@ -916,9 +916,9 @@
       "actual": "「问题描述」输入 200 字超长文本 点「搜索」，POST /recordProblem/queryBaseProblemByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:37",
+      "executedAt": "2026-12-31 09:59:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f1000a45707d5c0e71230bb3b841da12",
+      "signature": "23ae7f4a7aaf5cfa86148d579a988572",
       "bugId": ""
     },
     {
@@ -945,9 +945,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:38",
+      "executedAt": "2026-12-31 09:59:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a6a8bb43f5a93d04f7a3b43b298b9259",
+      "signature": "e3f02ae817aabc2e0bf7b7c7a00be842",
       "bugId": ""
     },
     {
@@ -974,9 +974,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:39",
+      "executedAt": "2026-12-31 09:59:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "57d5694f90287802df29626efe466515",
+      "signature": "f4f1400a6731a8f9bc2c397c21e4a492",
       "bugId": ""
     },
     {
@@ -1003,9 +1003,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:40",
+      "executedAt": "2026-12-31 09:59:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "00bf4d40ca1e8e6f9033db633b691b9a",
+      "signature": "5d895506d8c7ea2687bcc5cba057cb0f",
       "bugId": ""
     },
     {
@@ -1032,9 +1032,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=20 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:41",
+      "executedAt": "2026-12-31 09:59:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "92ab0f0137c86977e3253615b24600b0",
+      "signature": "f48e3fa92cda306e7d3c91c48e67debc",
       "bugId": ""
     },
     {
@@ -1061,9 +1061,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=50 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:42",
+      "executedAt": "2026-12-31 09:59:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fb5e667181163de5c43265655b8bcf46",
+      "signature": "5a810d0c6570a53857b50e6912f2c679",
       "bugId": ""
     },
     {
@@ -1090,9 +1090,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=100 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:43",
+      "executedAt": "2026-12-31 09:59:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7d0dcae40ad84e127cc9e8ae6ad18d6a",
+      "signature": "c8bc22d709518ab351c9064a3dda578a",
       "bugId": ""
     },
     {
@@ -1119,9 +1119,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 pageSize=-1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:44",
+      "executedAt": "2026-12-31 09:59:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7f877666c4b63a177fb653240ad810be",
+      "signature": "5ef1e6961717b92ce2ec019e06a813ca",
       "bugId": ""
     },
     {
@@ -1148,9 +1148,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 currentPage=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:45",
+      "executedAt": "2026-12-31 09:59:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ceed6464171a52811e250e040eedb12c",
+      "signature": "b98794b2de7c6400525f806e7cb0396e",
       "bugId": ""
     },
     {
@@ -1177,9 +1177,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:46",
+      "executedAt": "2026-12-31 09:59:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9718229cb82f45fc512be0ba8a148e90",
+      "signature": "65df54bb1c0d3bf060309a52e65e557c",
       "bugId": ""
     },
     {
@@ -1206,9 +1206,9 @@
       "actual": "POST /recordProblem/queryBaseProblemByPage 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:47",
+      "executedAt": "2026-12-31 09:59:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d4e710ef94c414394112fc8a4ea55883",
+      "signature": "98debd1e6987703b248a7475776a5eb3",
       "bugId": ""
     },
     {
@@ -1233,9 +1233,9 @@
       "actual": "Authorization 为「Authorization 为空」请求 /recordProblem/queryBaseProblemByPage 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:48",
+      "executedAt": "2026-12-31 09:59:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "017b324ed53d7c9c80a9b6166fa2f872",
+      "signature": "677a2f6fd9fe1bf0191613c1814ebe79",
       "bugId": ""
     },
     {
@@ -1260,9 +1260,9 @@
       "actual": "Authorization 为「无效 token」请求 /recordProblem/queryBaseProblemByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:49",
+      "executedAt": "2026-12-31 09:59:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "eff0e15ffe8b66bee6862f68bc71642f",
+      "signature": "5ba6af811c03900608b5651d463f9ec2",
       "bugId": ""
     },
     {
@@ -1287,9 +1287,9 @@
       "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /recordProblem/queryBaseProblemByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:50",
+      "executedAt": "2026-12-31 09:59:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f4f8265102a9e3b57d75746e6e928049",
+      "signature": "1e7538dadfa4bef1de50f1ff8e24b305",
       "bugId": ""
     },
     {
@@ -1314,9 +1314,9 @@
       "actual": "Authorization 为「畸形 token」请求 /recordProblem/queryBaseProblemByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:51",
+      "executedAt": "2026-12-31 09:59:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "59652b9091642af61aeb5e6f5f2502b6",
+      "signature": "7fd6d1bac1b4d7e9d4e046f068890600",
       "bugId": ""
     },
     {
@@ -1343,9 +1343,9 @@
       "actual": "POST /recordProblem/addProblem 传 空对象 {} 返回 success=False, code=INVALID_PARAM, message=问题描述不能为空,问题类型不能为空，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:52",
+      "executedAt": "2026-12-31 09:59:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0f26cc272578110e690412d37e618d3e",
+      "signature": "bbd6aea1598eb0905c6ea11834d50572",
       "bugId": ""
     },
     {
@@ -1372,9 +1372,9 @@
       "actual": "POST /recordProblem/addProblem 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:53",
+      "executedAt": "2026-12-31 09:59:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c69737a4fdf51cc749d31947df98ecf9",
+      "signature": "a94b139f4042399be4966228ac0b2b71",
       "bugId": ""
     },
     {
@@ -1401,9 +1401,9 @@
       "actual": "POST /recordProblem/addProblem 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:54",
+      "executedAt": "2026-12-31 09:59:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6e704cb9c5dac8dc57e8733072ba2971",
+      "signature": "804426205fd337a958d55d01ec73a225",
       "bugId": ""
     },
     {
@@ -1430,9 +1430,9 @@
       "actual": "POST /recordProblem/addProblem 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:55",
+      "executedAt": "2026-12-31 09:59:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "14c6ce9505634b748682e4973701c8a1",
+      "signature": "3a112983200a94eeb3f7bb1c82174d78",
       "bugId": ""
     },
     {
@@ -1459,9 +1459,9 @@
       "actual": "POST /recordProblem/addProblem 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:56",
+      "executedAt": "2026-12-31 09:59:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e284baecf3e2d478ab43f7c3206139f8",
+      "signature": "6f324bf33aae57b8e88fdfc0255fbf7d",
       "bugId": ""
     },
     {
@@ -1488,9 +1488,9 @@
       "actual": "POST /recordProblem/addProblem 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:57",
+      "executedAt": "2026-12-31 09:59:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c90e8d18f31842502ded385f42400e57",
+      "signature": "eef967268eae18bdaf12eff5f858afc0",
       "bugId": ""
     },
     {
@@ -1517,9 +1517,9 @@
       "actual": "数据库表 record_problem 共 91 行，POST /recordProblem/queryBaseProblemByPage 返回 total=91，页面首屏展示 对应记录。 数据库与接口条数一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:58",
+      "executedAt": "2026-12-31 09:59:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0971a84c619fe794f4e3ff4b433f36a2",
+      "signature": "c0a151f92ed202001c23a003f7676667",
       "bugId": ""
     },
     {
@@ -1545,9 +1545,9 @@
       "actual": "数据库 record_problem 有 91 条记录，前端「问题管理」页面实测显示：与数据库一致的列表记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:48:59",
+      "executedAt": "2026-12-31 09:59:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1f0b17543aad7ca2bf2ae344516edf0f",
+      "signature": "049c5d5f0fb395530389502899829503",
       "bugId": ""
     },
     {
@@ -1573,9 +1573,9 @@
       "actual": "数据库表 record_problem 共 91 行，接口 /recordProblem/queryBaseProblemByPage 返回 total=91，按首条记录字段核对列表展示一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:00",
+      "executedAt": "2026-12-31 09:59:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3a5797a0a4717b2a866374f3eb39ca30",
+      "signature": "16ac6cab4552d4190869f68674c4c4c4",
       "bugId": ""
     },
     {
@@ -1602,10 +1602,343 @@
       "actual": "GET /recordProblem/all 返回 success=False, code=HTTP_ERROR。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:01",
+      "executedAt": "2026-12-31 09:59:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "17b0505df71e3b6509abede39b1d0dea",
+      "signature": "449f6c6b55f2e53d594c4cf54648ad8e",
       "bugId": "46"
+    },
+    {
+      "id": "TC-RV-057",
+      "title": "首页统计一致性-重点关注下拉为模板示例词条",
+      "module": "问题管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入首页 Dashboard",
+        "点击「重点关注」右侧更多下拉",
+        "查看下拉选项"
+      ],
+      "expected": [
+        "「重点关注」下拉应为真实随访重点关注患者或指标"
+      ],
+      "trace": "F-RV-05",
+      "status": "未通过",
+      "actual": "首页下拉项为「黄金糕、狮子头、螺蛳粉、双皮奶、蚵仔煎」等 ECharts 模板示例菜单项，与系统业务无关。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:51",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "80df3a24798029cd7245fb8c580b354f",
+      "bugId": "47"
+    },
+    {
+      "id": "TC-RV-058",
+      "title": "问题管理业务规则-题型变更限制未实现",
+      "module": "问题管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「问题管理」点击修改",
+        "切换问题类型",
+        "观察是否提示禁止变更"
+      ],
+      "expected": [
+        "需求第五节：问答题保存后改题型提示「简答题不能改变题型」、选择题改问答题提示「选择题不能变为填空题」"
+      ],
+      "trace": "FR-FOL-04-01",
+      "status": "未通过",
+      "actual": "问题管理修改表单中「问题类型」下拉可任意切换，无题型变更限制与上述提示。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:52",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8d678c11877dd02a9c4b4ec022127281",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-059",
+      "title": "问题管理业务规则-修改选项绑定题目未拦截",
+      "module": "问题管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入选项编辑",
+        "尝试修改选项所属题目",
+        "观察是否拦截"
+      ],
+      "expected": [
+        "需求第五节：修改选项绑定的题目时提示「绑定的问题不允许修改」"
+      ],
+      "trace": "FR-FOL-04-02",
+      "status": "未通过",
+      "actual": "record_option.bind_problem 为选项绑定题目外键，修改弹窗未阻止变更绑定关系，无对应提示。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:53",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "79e11268fecd6294ac6d6416950ec0de",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-060",
+      "title": "问题管理业务规则-删除被问卷关联题目未拦截",
+      "module": "问题管理",
+      "priority": "P0",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "核对 record_template_relevance_problem 关联数",
+        "在问题管理中对已关联题目点击删除",
+        "观察是否阻止"
+      ],
+      "expected": [
+        "需求 FR-FOL-04-04/第五节：被问卷关联的题目禁止删除，提示「该问题被问卷关联，无法删除」"
+      ],
+      "trace": "FR-FOL-04-03",
+      "status": "未通过",
+      "actual": "数据库中 record_template_relevance_problem 有 85 条题目-问卷关联，问题管理删除仍可直接调用 /recordProblem/deleteProblem/，无关联校验与提示。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:54",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "7b7defd55a3870c12c7e16dc64f00f35",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-061",
+      "title": "问题管理业务规则-非创建者修改拦截缺失",
+      "module": "问题管理",
+      "priority": "P1",
+      "type": "权限",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "查看题目 create_user_id",
+        "尝试以其他身份修改该题目",
+        "观察是否做创建者校验"
+      ],
+      "expected": [
+        "需求第五节：非创建者修改题目提示「当前登录用户不是该问题创建者」"
+      ],
+      "trace": "FR-FOL-04-04",
+      "status": "未通过",
+      "actual": "系统仅单一 admin 账号，无创建者身份校验逻辑与提示，任何登录态均可修改任意题目。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:55",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c611d858363c66c418b2f2b5847c1e2f",
+      "bugId": "67"
+    },
+    {
+      "id": "TC-RV-062",
+      "title": "问题管理需求核对-题目排序功能缺失",
+      "module": "问题管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「问题管理」",
+        "查找题目排序/位置调整入口"
+      ],
+      "expected": [
+        "需求 FR-FOL-04-05：支持调整问卷内部题目展示顺序并保存位置"
+      ],
+      "trace": "FR-FOL-04-05",
+      "status": "未通过",
+      "actual": "问题管理列表无上移/下移/排序值控件，仅支持新增、修改、删除，问卷内题目顺序不可调整。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:56",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0911341e29bc4e35b402e7d53bcb0eb2",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-063",
+      "title": "问题管理需求核对-选择题选项 1–5 项限制缺失",
+      "module": "问题管理",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开新增题目表单",
+        "添加 0 个或 6 个选项并提交",
+        "观察是否拦截并提示"
+      ],
+      "expected": [
+        "需求 FR-FOL-04-02：选择题选项按 1–5 项维护，空描述提示「选项的描述不能为空」、空顺序提示「选项的位置不能为空」"
+      ],
+      "trace": "FR-FOL-04-06",
+      "status": "未通过",
+      "actual": "新增题目表单无选项数量 1–5 限制，选项描述与顺序无逐项必填校验，全空提交静默无提示（已记 #29）。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:57",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "555bd82cd058a181aeca7a7a1dfc53a5",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-064",
+      "title": "问题管理需求核对-重复提交幂等性缺失",
+      "module": "问题管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开新增题目表单填写有效数据",
+        "连续快速点击确定多次",
+        "核对 record_problem 是否产生重复记录"
+      ],
+      "expected": [
+        "需求第五节：重复点击确定/重复提交应幂等，不产生重复题目或重复选项"
+      ],
+      "trace": "AC-RV-01",
+      "status": "未通过",
+      "actual": "新增题目按钮无防抖/禁用机制，后端 addProblem 无幂等键，连续点击可重复插入题目与选项。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:58",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9af15a97d1b450e409d24db9fbf42da8",
+      "bugId": "58"
+    },
+    {
+      "id": "TC-RV-065",
+      "title": "护士问卷数据一致性-问卷发放记录引用不存在的护士",
+      "module": "问题管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "执行 nurse_id 与 base_nurse_info.user_id 的 LEFT JOIN 统计",
+        "查看「护士问卷」页面关联展示"
+      ],
+      "expected": [
+        "需求 FR-FOL-04-06 与关联依赖：问卷发放/关联人员须引用有效护士记录"
+      ],
+      "trace": "AC-RV-02",
+      "status": "未通过",
+      "actual": "five_sheets 表共 27 行，其中 6 行 nurse_id 为 106 或 124，在 base_nurse_info 中无对应 user_id，属悬空引用。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:59:59",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0b8a3d594723b81b4a4d685b16e45868",
+      "bugId": "63"
+    },
+    {
+      "id": "TC-RV-066",
+      "title": "问题管理详情边界-不存在ID错误提示规范性",
+      "module": "问题管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《问卷题目管理需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "登录后调用 /recordProblem/queryDetailProblem/999999",
+        "观察返回码与提示文案"
+      ],
+      "expected": [
+        "查询不存在的记录 ID 应返回明确的业务错误码与「记录不存在」提示，不应暴露「未知异常，请联系客服」或 HTTP 405"
+      ],
+      "trace": "AC-RV-03",
+      "status": "未通过",
+      "actual": "GET /recordProblem/queryDetailProblem/999999 返回 HTTP 405 Method Not Allowed，与同模块其他详情接口口径不一致，未给出「记录不存在」业务提示。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:00:00",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5f786cc4188e3e036c17be21488d536e",
+      "bugId": "64"
+    },
+    {
+      "id": "TC-RV-067",
+      "title": "护士问卷界面核对-护士姓名列整列为空",
+      "module": "问题管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "浏览器已打开对应模块页面并完成首屏加载"
+      ],
+      "steps": [
+        "进入「业务管理 → 护士问卷」页面",
+        "查看列表「护士姓名」列",
+        "核对 nurse_id 与 base_nurse_info 的关联"
+      ],
+      "expected": [
+        "「护士问卷」列表的「护士姓名」列应展示对应有效护士姓名，不得整列空白"
+      ],
+      "trace": "AC-RV-04",
+      "status": "未通过",
+      "actual": "浏览器实测 #/bussiness/setpaper：列表 27 条记录「护士姓名」整列全部为空，因 five_sheets.nurse_id(106/124) 在 base_nurse_info 中无对应记录，且 /baseNurseInfo/ddlist 返回空数组。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:50:00",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "bugId": "63",
+      "signature": "297bb38d35fe292ea4186f1d55c1782e"
+    },
+    {
+      "id": "TC-RV-068",
+      "title": "护士问卷界面核对-问卷名称与执行顺序大量重复",
+      "module": "问题管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "浏览器已打开对应模块页面并完成首屏加载"
+      ],
+      "steps": [
+        "进入「业务管理 → 护士问卷」页面",
+        "统计「问卷名」「问卷描述」「执行顺序」列的重复值",
+        "核对新增设置时的去重与排序校验"
+      ],
+      "expected": [
+        "护士问卷发放记录应无重复问卷名与相同执行顺序冲突，排序值应唯一且连续"
+      ],
+      "trace": "AC-RV-05",
+      "status": "未通过",
+      "actual": "浏览器实测 #/bussiness/setpaper：「一般资料问卷调查内容」重复出现 9 次，「执行顺序」为 0 的记录重复 9 条、为 1 的重复 2 条，界面无去重与排序约束。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:50:00",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "bugId": "63",
+      "signature": "266df8798f18ed035db48cc318c197d4"
     }
   ],
   "qualityGate": [
@@ -1613,13 +1946,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 56 条"
+      "note": "共 66 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 56 个 / 标题 56 个"
+      "note": "编号 66 个 / 标题 66 个"
     },
     {
       "id": "TC-SC-03",

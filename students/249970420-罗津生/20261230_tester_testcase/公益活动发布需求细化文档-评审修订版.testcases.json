@@ -31,9 +31,9 @@
       "actual": "POST /activeInfo/queryByPage 返回 success=true, code=SUCCESS，共 1 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:10",
+      "executedAt": "2026-12-31 10:00:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e7050a917a76f785f88207298c060fbe",
+      "signature": "e7f36df311ff8672fa742655cd08f955",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「标题」输入 “胃”您守护，健康“肠”伴——打造“五心”精品护理 点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:11",
+      "executedAt": "2026-12-31 10:00:10",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8a0f77f05253bbabe0cf09e984d7b3e7",
+      "signature": "171dacf3b380ed7b0393db04faf7358f",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「标题」输入 不存在的测试关键字ZZZ725 点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:12",
+      "executedAt": "2026-12-31 10:00:11",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4c0bafcfc75b3cfbb4495fa778e82d96",
+      "signature": "d3330db044cc2be01a0fa0e5872fc67b",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "在「开始日期」输入 2024-07-01 00:00:00 点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:13",
+      "executedAt": "2026-12-31 10:00:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4338a8fd2fbc1d2b21a0c5bd5ab4b105",
+      "signature": "4ba7dd9819ad8160e9f9d6473e910c53",
       "bugId": ""
     },
     {
@@ -147,9 +147,9 @@
       "actual": "在「结束日期」输入 2024-07-31 00:00:00 点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:14",
+      "executedAt": "2026-12-31 10:00:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "662b6fd20cfdd293c5c2fda1b186979d",
+      "signature": "da90e79a6e6e5d5fb9560037f20567f8",
       "bugId": ""
     },
     {
@@ -176,9 +176,9 @@
       "actual": "同时输入「标题=“胃”您守护，健康“肠”伴——打造“五心”精品护理」「开始日期=2024-07-01 00:00:00」点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:15",
+      "executedAt": "2026-12-31 10:00:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "baf99e54b01a158d9849216716201841",
+      "signature": "59a92bf2b294c036d5f2a2b123bf6076",
       "bugId": ""
     },
     {
@@ -205,9 +205,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 1 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:16",
+      "executedAt": "2026-12-31 10:00:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "2f62d5b580b29742514d7718f29f064f",
+      "signature": "d908b0d789ef4a12cfe7fc489a268e7f",
       "bugId": ""
     },
     {
@@ -233,9 +233,9 @@
       "actual": "切换「20条/页」，POST /activeInfo/queryByPage（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:17",
+      "executedAt": "2026-12-31 10:00:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "18890f82812108c774b8cf2c50f66c45",
+      "signature": "a4d6a7cce3bc05aa54b8f6ca1323d8fd",
       "bugId": ""
     },
     {
@@ -262,9 +262,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /activeInfo/queryByPage（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:18",
+      "executedAt": "2026-12-31 10:00:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ae0bff63f3f3f83d742f9e139d3dde7c",
+      "signature": "f332ac9f69ec7444ffdf9ff360a1e153",
       "bugId": ""
     },
     {
@@ -289,9 +289,9 @@
       "actual": "列表表头展示：封面、标题、参与人数、开始日期、结束日期、阅读量、关注度、发布人、状态、操作，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:19",
+      "executedAt": "2026-12-31 10:00:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e017bceef66cd01c674edd5fdccec2fb",
+      "signature": "ffb15d889acead3a8747bff8e528465e",
       "bugId": ""
     },
     {
@@ -318,9 +318,9 @@
       "actual": "筛选框输入部分关键字「“胃」点「搜索」，/activeInfo/queryByPage 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:20",
+      "executedAt": "2026-12-31 10:00:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "2d30e9295630afc8ff3d93da185cd40a",
+      "signature": "8361be2b75b2024f2ee79bfe2d8b9030",
       "bugId": ""
     },
     {
@@ -346,9 +346,9 @@
       "actual": "切换「1条/页」，POST /activeInfo/queryByPage（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:21",
+      "executedAt": "2026-12-31 10:00:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "19648b16f233f22acb55d837c629fa16",
+      "signature": "5f2174cae284049a13f8aa24988ac579",
       "bugId": ""
     },
     {
@@ -374,9 +374,9 @@
       "actual": "切换「50条/页」，POST /activeInfo/queryByPage（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:22",
+      "executedAt": "2026-12-31 10:00:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0b4d47b5ace3ced0bbdcf28075f251a6",
+      "signature": "4077eacf27c01a64ee00e07b90779a15",
       "bugId": ""
     },
     {
@@ -404,9 +404,9 @@
       "actual": "点击首条「详情」，GET /activeInfo/selectKnowledgeById/7 返回 success=true, code=SUCCESS，弹窗正常展示记录详情。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:23",
+      "executedAt": "2026-12-31 10:00:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "2c7c057bae5ee52ebe58606e02432a3d",
+      "signature": "5fc29cff8e1b4a381bf44d2f88b2c274",
       "bugId": ""
     },
     {
@@ -432,9 +432,9 @@
       "actual": "点击「新增」打开「新增活动信息」弹窗，必填字段显示星号：封面不能为空、标题不能为空、所属医院不能为空！、开始日期不能为空、结束日期不能为空、推送内容不能为空。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:24",
+      "executedAt": "2026-12-31 10:00:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8713679af163ede63963c8aa59746e39",
+      "signature": "db8655f9850ef22a64af473b25ec9aec",
       "bugId": ""
     },
     {
@@ -461,9 +461,9 @@
       "actual": "新增表单全空点「确定」，6 项必填红框高亮，逐字段提示 「封面不能为空」、「标题不能为空」、「所属医院不能为空！」、「开始日期不能为空」、「结束日期不能为空」、「推送内容不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:25",
+      "executedAt": "2026-12-31 10:00:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "812dead5a2db4b7759d1fd3d97891d80",
+      "signature": "3a9f0a44d62886ef16a1881e4a913527",
       "bugId": ""
     },
     {
@@ -490,9 +490,9 @@
       "actual": "新增表单仅「封面」留空点「确定」，页面提示「封面不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:26",
+      "executedAt": "2026-12-31 10:00:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1a2e3adc20b1b9aa4feee511d8e2285b",
+      "signature": "c49aa3687a8a14481f1fe007deb1e634",
       "bugId": ""
     },
     {
@@ -519,9 +519,9 @@
       "actual": "新增表单仅「标题」留空点「确定」，页面提示「标题不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:27",
+      "executedAt": "2026-12-31 10:00:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "00f45b3bf14826ea52bbc4e634e517ff",
+      "signature": "1a26e1a72672073b68ecd0dc7b6e07fa",
       "bugId": ""
     },
     {
@@ -548,9 +548,9 @@
       "actual": "新增表单仅「所属医院」留空点「确定」，页面提示「所属医院不能为空！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:28",
+      "executedAt": "2026-12-31 10:00:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d5ccb8fa437a7f6e836c487b0d5eb4be",
+      "signature": "8954a5d8d4bcf8c6db6e3f6661dd4e74",
       "bugId": ""
     },
     {
@@ -577,9 +577,9 @@
       "actual": "新增表单仅「开始日期」留空点「确定」，页面提示「开始日期不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:29",
+      "executedAt": "2026-12-31 10:00:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d5d405c7b5213feaf4759fa9a4f02004",
+      "signature": "2fc3dbc51dd762cc210dcacb3b3fba77",
       "bugId": ""
     },
     {
@@ -606,9 +606,9 @@
       "actual": "新增表单仅「结束日期」留空点「确定」，页面提示「结束日期不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:30",
+      "executedAt": "2026-12-31 10:00:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "94531aeb87596d40fcd765c8e7c68b29",
+      "signature": "96d84eec2bc785675f6949cd407b7b69",
       "bugId": ""
     },
     {
@@ -635,9 +635,9 @@
       "actual": "新增表单仅「推送内容」留空点「确定」，页面提示「推送内容不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:31",
+      "executedAt": "2026-12-31 10:00:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3b9f7f33e48f32ffb7efac02b0765c96",
+      "signature": "94b93887f0d3e5dddb12940a7a472d23",
       "bugId": ""
     },
     {
@@ -664,9 +664,9 @@
       "actual": "「封面」聚焦后留空失焦，页面即时显示「封面不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:32",
+      "executedAt": "2026-12-31 10:00:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d7ca37f73444eb01d1d9140b3ddeb2cd",
+      "signature": "26cbe5babc45c657f108c2decfb79cc6",
       "bugId": ""
     },
     {
@@ -693,9 +693,9 @@
       "actual": "「标题」聚焦后留空失焦，页面即时显示「标题不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:33",
+      "executedAt": "2026-12-31 10:00:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4c6a99b2f731d8a49b4366706574fa96",
+      "signature": "6e4b5c7fe2c6e170eda6935e885cfb3a",
       "bugId": ""
     },
     {
@@ -722,9 +722,9 @@
       "actual": "「所属医院」聚焦后留空失焦，页面即时显示「所属医院不能为空！」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:34",
+      "executedAt": "2026-12-31 10:00:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8611bbaf2259bbea60a948a7f8f7d946",
+      "signature": "90becec7e4894cb3b40d231176d6492f",
       "bugId": ""
     },
     {
@@ -751,9 +751,9 @@
       "actual": "参与人数输入 -5 点确定未被拦截，表单允许保存负数，无数值范围校验。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:35",
+      "executedAt": "2026-12-31 10:00:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "88d88a314d20bc9eda3b5e4b0ae6861d",
+      "signature": "1344b8c8ed1d0a1fca605f9ddd9439aa",
       "bugId": "40"
     },
     {
@@ -780,9 +780,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 1 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:36",
+      "executedAt": "2026-12-31 10:00:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "62e7beb2fc646927edeaba5e68380b2b",
+      "signature": "2250d2a825da3f23f1adaf7a816c65c1",
       "bugId": ""
     },
     {
@@ -809,9 +809,9 @@
       "actual": "POST /activeInfo/addActive 传 {} 返回 success=false, code=INVALID_PARAM, message=活动结束时间不能为空,推送的内容不能为空,活动开始时间不能为空,活动最大人数不能为空，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:37",
+      "executedAt": "2026-12-31 10:00:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9a133c837571b3ec9c6a7442d0de35c8",
+      "signature": "5a792caced9d8500ace7b22a0a39c2b2",
       "bugId": ""
     },
     {
@@ -837,9 +837,9 @@
       "actual": "POST /activeInfo/addActive 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:38",
+      "executedAt": "2026-12-31 10:00:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "61a717523255b6f3069cf64da42c93ae",
+      "signature": "c3501ec6b301fb469684cf2e531f4172",
       "bugId": ""
     },
     {
@@ -867,9 +867,9 @@
       "actual": "点击首条「修改」，编辑弹窗打开，原记录字段值正确回填。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:39",
+      "executedAt": "2026-12-31 10:00:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b22fcc81f7a69bfec0da7603f9f012e9",
+      "signature": "bc24b024f82928be714c9b5f60bdf324",
       "bugId": ""
     },
     {
@@ -897,9 +897,9 @@
       "actual": "编辑表单清空「封面」点「确定」，页面提示「封面不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:40",
+      "executedAt": "2026-12-31 10:00:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "113f2e8a5e3aa52a6473e1cae042a2e6",
+      "signature": "5eafc8e70ead10e772a26afdc7f9cc33",
       "bugId": ""
     },
     {
@@ -927,9 +927,9 @@
       "actual": "编辑弹窗修改字段后点「取消」，弹窗关闭，列表原记录值未改变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:41",
+      "executedAt": "2026-12-31 10:00:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "aeab6d589f3bdae5c7f9612bed9bbec3",
+      "signature": "1a0c1d8db0d4d64cc148e566037864a4",
       "bugId": ""
     },
     {
@@ -956,9 +956,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 1 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:42",
+      "executedAt": "2026-12-31 10:00:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "31b2379b2d380471e64c83a4eb6da918",
+      "signature": "0e89d4eda580f9a4b60d801510f7a45b",
       "bugId": ""
     },
     {
@@ -982,9 +982,9 @@
       "actual": "不带 Authorization 请求 /activeInfo/queryByPage 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:43",
+      "executedAt": "2026-12-31 10:00:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "332c4141b145626d0a927babf96c68e3",
+      "signature": "1010beacc3c20b472b504c314c7b35aa",
       "bugId": ""
     },
     {
@@ -1008,9 +1008,9 @@
       "actual": "使用无效 token 请求 /activeInfo/queryByPage 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:44",
+      "executedAt": "2026-12-31 10:00:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "68be4a7dd69551f583bd4cac95af87f1",
+      "signature": "9d56a88dd36de600475a3a8d1eae9564",
       "bugId": ""
     },
     {
@@ -1035,9 +1035,9 @@
       "actual": "参与人数允许输入负数 -5，无数值范围校验",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:45",
+      "executedAt": "2026-12-31 10:00:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8288e2441bcd860e6bcaf6cf1b63d70b",
+      "signature": "5b6a77f27f4df7b88e2dfedcd1677ef7",
       "bugId": "40"
     },
     {
@@ -1062,9 +1062,9 @@
       "actual": "按开始/结束日期搜索提示「参数格式错误」",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:46",
+      "executedAt": "2026-12-31 10:00:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "eff7749356c488b3ce916ff0a934ba96",
+      "signature": "38686de01379bfd3ec7d1d34654880c4",
       "bugId": "41"
     },
     {
@@ -1091,9 +1091,9 @@
       "actual": "「标题」输入 “胃”您守护，健康“肠”伴——打造“五心”精品护理 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:47",
+      "executedAt": "2026-12-31 10:00:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "35bcb1d5c88b178c930cd939e862bf38",
+      "signature": "7bf71e260e25a857699610909d12007a",
       "bugId": ""
     },
     {
@@ -1120,9 +1120,9 @@
       "actual": "「标题」输入 “胃 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:48",
+      "executedAt": "2026-12-31 10:00:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e8f1f939654a034c5785e00682a18c2c",
+      "signature": "0c6091faedc6595585c9b48bc3db7fbb",
       "bugId": ""
     },
     {
@@ -1149,9 +1149,9 @@
       "actual": "「标题」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:49",
+      "executedAt": "2026-12-31 10:00:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0077dbdded8d7af290dde971aa7646f2",
+      "signature": "b917885ad3a1d54b3d147013a56c1538",
       "bugId": ""
     },
     {
@@ -1178,9 +1178,9 @@
       "actual": "「标题」输入 空字符串 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:50",
+      "executedAt": "2026-12-31 10:00:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9000ecc4c21be0ce5b84262b11778db6",
+      "signature": "ee44c363b3b0cc5ab158402f9ca3d289",
       "bugId": ""
     },
     {
@@ -1207,9 +1207,9 @@
       "actual": "「标题」输入 纯空格 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:51",
+      "executedAt": "2026-12-31 10:00:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3cb0346d275a6b359f9ac342ec2027a9",
+      "signature": "5e8aea391e3ba65a70a4ff514725077a",
       "bugId": ""
     },
     {
@@ -1236,9 +1236,9 @@
       "actual": "「标题」输入 特殊字符 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:52",
+      "executedAt": "2026-12-31 10:00:51",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4b6886ddb31412c51b0380e17fd190ba",
+      "signature": "5885361a55127f8b94c8073cb7510f8d",
       "bugId": ""
     },
     {
@@ -1265,9 +1265,9 @@
       "actual": "「标题」输入 200 字超长文本 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:53",
+      "executedAt": "2026-12-31 10:00:52",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "49b3d8472267d66eadcdf56f3f222fbf",
+      "signature": "9aab1df38b0b460e33a4a9852f572c29",
       "bugId": ""
     },
     {
@@ -1294,9 +1294,9 @@
       "actual": "「开始日期」输入 2024-07-01 00:00:00 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:54",
+      "executedAt": "2026-12-31 10:00:53",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "89ef05a75bb2e06ab05072e5376a59ca",
+      "signature": "5cce59d6b547324e32c647016c778734",
       "bugId": ""
     },
     {
@@ -1323,9 +1323,9 @@
       "actual": "「开始日期」输入 20 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:55",
+      "executedAt": "2026-12-31 10:00:54",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0a307c44ffa8a826e199d0015746470a",
+      "signature": "8a9cd52fc3262b0c3bf3ab86ba32bc0f",
       "bugId": "41"
     },
     {
@@ -1352,9 +1352,9 @@
       "actual": "「开始日期」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:56",
+      "executedAt": "2026-12-31 10:00:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "392c69394c15d09a0b08c57b90eb34be",
+      "signature": "4af1184892fa426ebc094cc6721956eb",
       "bugId": "41"
     },
     {
@@ -1381,9 +1381,9 @@
       "actual": "「开始日期」输入 空字符串 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:57",
+      "executedAt": "2026-12-31 10:00:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e0b82b8791aeaee1d0eac194a2af6ed8",
+      "signature": "b1bfdc04ec2b1e1522419ce414d6676f",
       "bugId": ""
     },
     {
@@ -1410,9 +1410,9 @@
       "actual": "「开始日期」输入 纯空格 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:58",
+      "executedAt": "2026-12-31 10:00:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "550ea3c7971c7addf0b90f353a603ee3",
+      "signature": "dad1a26e730e8f0fc056093328eaa91f",
       "bugId": ""
     },
     {
@@ -1439,9 +1439,9 @@
       "actual": "「开始日期」输入 特殊字符 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:49:59",
+      "executedAt": "2026-12-31 10:00:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "000fedf99f1176318ab85014e798bee8",
+      "signature": "97beedd1cc6c1e33eae85c1361cc6e8c",
       "bugId": "41"
     },
     {
@@ -1468,9 +1468,9 @@
       "actual": "「开始日期」输入 200 字超长文本 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:00",
+      "executedAt": "2026-12-31 10:00:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fb82aa40d972f03996a67eb562a2cd50",
+      "signature": "6b990e262d82d5255ca5cd0fb448ad85",
       "bugId": "41"
     },
     {
@@ -1497,9 +1497,9 @@
       "actual": "「结束日期」输入 2024-07-31 00:00:00 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:01",
+      "executedAt": "2026-12-31 10:01:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ef04d0f347b02c371834e9ef94ddffff",
+      "signature": "71040471dad9d7863e623f1800d9296f",
       "bugId": ""
     },
     {
@@ -1526,9 +1526,9 @@
       "actual": "「结束日期」输入 20 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:02",
+      "executedAt": "2026-12-31 10:01:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e18a528725ee46b0d8446cdf9e2f9fdc",
+      "signature": "b8d36588515d5c819bf41b0cac0337c6",
       "bugId": "41"
     },
     {
@@ -1555,9 +1555,9 @@
       "actual": "「结束日期」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:03",
+      "executedAt": "2026-12-31 10:01:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f925b122a2f99a16847ac95cfae5b584",
+      "signature": "f57c02f53459a34c1d5693698267c5ab",
       "bugId": "41"
     },
     {
@@ -1584,9 +1584,9 @@
       "actual": "「结束日期」输入 空字符串 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:04",
+      "executedAt": "2026-12-31 10:01:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "df79b6ce27d9cedf4cb3f28c16db2d00",
+      "signature": "fa05ff3c38e85ff2f3a726101016adc8",
       "bugId": ""
     },
     {
@@ -1613,9 +1613,9 @@
       "actual": "「结束日期」输入 纯空格 点「搜索」，POST /activeInfo/queryByPage 返回 success=True, code=SUCCESS, total=1，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:05",
+      "executedAt": "2026-12-31 10:01:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e6f1278a2b42d4a37c75063a3abd868e",
+      "signature": "3506ff99d81d70b096425d0f690e0c81",
       "bugId": ""
     },
     {
@@ -1642,9 +1642,9 @@
       "actual": "「结束日期」输入 特殊字符 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:06",
+      "executedAt": "2026-12-31 10:01:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b7485a9f9b60ecf6b65921615a0354eb",
+      "signature": "2273fcce2de18763b083ffd5a2258c15",
       "bugId": "41"
     },
     {
@@ -1671,9 +1671,9 @@
       "actual": "「结束日期」输入 200 字超长文本 点「搜索」，POST /activeInfo/queryByPage 返回 success=False, code=PARAM_FORMAT_ERROR, total=0，前端无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:07",
+      "executedAt": "2026-12-31 10:01:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "25c22b0522019da31f16d423cfd31e34",
+      "signature": "1205053c0e2841293f6b0e7f99cc9a42",
       "bugId": "41"
     },
     {
@@ -1700,9 +1700,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:08",
+      "executedAt": "2026-12-31 10:01:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "dbc92e43b4b7336387c0e4ac9c849dd0",
+      "signature": "37d495a87c8ced6377c83d2a6bce1fb1",
       "bugId": ""
     },
     {
@@ -1729,9 +1729,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:09",
+      "executedAt": "2026-12-31 10:01:08",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b0fcab5f6a481fcfce5ef237db6cea1a",
+      "signature": "2addc376ab89df0d0e8bff8df16a84ff",
       "bugId": ""
     },
     {
@@ -1758,9 +1758,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:10",
+      "executedAt": "2026-12-31 10:01:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "13333544eb003297bb2d7955ece7f782",
+      "signature": "f4e3d2a8025a19fc55e315dc7e6ec639",
       "bugId": ""
     },
     {
@@ -1787,9 +1787,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=20 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:11",
+      "executedAt": "2026-12-31 10:01:10",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "23208e71accec7a3814ef7fc32acf521",
+      "signature": "1f1e4fe3690d2a035ab3eba9543960fc",
       "bugId": ""
     },
     {
@@ -1816,9 +1816,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=50 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:12",
+      "executedAt": "2026-12-31 10:01:11",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c2487922eea09d7d9ce4aafe81f01176",
+      "signature": "144bdaa64fd716f3905975aac239d6b9",
       "bugId": ""
     },
     {
@@ -1845,9 +1845,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=100 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:13",
+      "executedAt": "2026-12-31 10:01:12",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c4fdb558a47406248bf5c70bf082007e",
+      "signature": "5ab75bdc1af3f333ddc8430055cb0727",
       "bugId": ""
     },
     {
@@ -1874,9 +1874,9 @@
       "actual": "POST /activeInfo/queryByPage 传 pageSize=-1 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:14",
+      "executedAt": "2026-12-31 10:01:13",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e059add68b698503a3c5c1193a9c5490",
+      "signature": "9e5d41aed4ea18dbb4f18339a34cd604",
       "bugId": ""
     },
     {
@@ -1903,9 +1903,9 @@
       "actual": "POST /activeInfo/queryByPage 传 currentPage=0 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:15",
+      "executedAt": "2026-12-31 10:01:14",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9d5e38b9d3ef4ec8996399b17d488070",
+      "signature": "8a48091a1ec339eed0a84fd44960fe2e",
       "bugId": ""
     },
     {
@@ -1932,9 +1932,9 @@
       "actual": "POST /activeInfo/queryByPage 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:16",
+      "executedAt": "2026-12-31 10:01:15",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ddb71898a5f693ed7be1835677bda4b9",
+      "signature": "3b3eb87705640e77eb9e7344bcae8730",
       "bugId": ""
     },
     {
@@ -1961,9 +1961,9 @@
       "actual": "POST /activeInfo/queryByPage 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=1，页面分页组件无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:17",
+      "executedAt": "2026-12-31 10:01:16",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "001cadadfcfd361466ea3b6f5b042e12",
+      "signature": "ef290b2859dfa60a6ab032fb2b6fd6a5",
       "bugId": ""
     },
     {
@@ -1988,9 +1988,9 @@
       "actual": "Authorization 为「Authorization 为空」请求 /activeInfo/queryByPage 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:18",
+      "executedAt": "2026-12-31 10:01:17",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b76902ed40c5414551bf4e596e989147",
+      "signature": "4ac8c6920df883a88a755f9a7caeadcc",
       "bugId": ""
     },
     {
@@ -2015,9 +2015,9 @@
       "actual": "Authorization 为「无效 token」请求 /activeInfo/queryByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:19",
+      "executedAt": "2026-12-31 10:01:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f53a647d7cfd20e29a47bb24b9e9fc05",
+      "signature": "711781c7933eba129b547865ef1319a3",
       "bugId": ""
     },
     {
@@ -2042,9 +2042,9 @@
       "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /activeInfo/queryByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:20",
+      "executedAt": "2026-12-31 10:01:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e4348ccee1e472718d9beac0936e5992",
+      "signature": "0ffbd88a8839b4e55c2585b27bd36eca",
       "bugId": ""
     },
     {
@@ -2069,9 +2069,9 @@
       "actual": "Authorization 为「畸形 token」请求 /activeInfo/queryByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:21",
+      "executedAt": "2026-12-31 10:01:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "96737ddef0e923b4c2698601854b2339",
+      "signature": "78a226da578dbd843f0829d4ad702906",
       "bugId": ""
     },
     {
@@ -2098,9 +2098,9 @@
       "actual": "GET /activeInfo/selectKnowledgeById/999999 返回 success=False, code=UNKNOWN_ERROR, message=参数错误：未知异常，请联系客服。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:22",
+      "executedAt": "2026-12-31 10:01:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fbfc096fb99ab8d1aaf8a7907c4d73e3",
+      "signature": "4d9b6c73fb95e8e80aab18857445b03a",
       "bugId": ""
     },
     {
@@ -2127,9 +2127,9 @@
       "actual": "GET /activeInfo/selectKnowledgeById/0 返回 success=False, code=UNKNOWN_ERROR, message=参数错误：未知异常，请联系客服。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:23",
+      "executedAt": "2026-12-31 10:01:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0f5f9dcaa92cf9a04570222b841348c6",
+      "signature": "0b9f12c1e67ef046adb9864ac7340866",
       "bugId": ""
     },
     {
@@ -2156,9 +2156,9 @@
       "actual": "GET /activeInfo/selectKnowledgeById/abc 返回 success=False, code=INVALID_PARAM, message=参数类型错误。 未返回异常业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:24",
+      "executedAt": "2026-12-31 10:01:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "26726de649730af0943d44a7bf9454e2",
+      "signature": "0060abeb02719b13076f1dac2016f793",
       "bugId": ""
     },
     {
@@ -2185,9 +2185,9 @@
       "actual": "POST /activeInfo/addActive 传 空对象 {} 返回 success=False, code=INVALID_PARAM, message=活动结束时间不能为空,活动开始时间不能为空,推送的内容不能为空,活动最大人数不能为空，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:25",
+      "executedAt": "2026-12-31 10:01:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "274acacbf43103137fa395185edabc0d",
+      "signature": "ef7e6ea5a2c560dd34157238035cd5f1",
       "bugId": ""
     },
     {
@@ -2214,9 +2214,9 @@
       "actual": "POST /activeInfo/addActive 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:26",
+      "executedAt": "2026-12-31 10:01:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bae9fea938691a991b717a926332e637",
+      "signature": "853ba15f85cb9987eab4d20588b99ddf",
       "bugId": ""
     },
     {
@@ -2243,9 +2243,9 @@
       "actual": "POST /activeInfo/addActive 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:27",
+      "executedAt": "2026-12-31 10:01:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8e75bab3ca2cd0f7322e1d10b5780f42",
+      "signature": "c70b9520ec2ff2844adea20c05e1ee68",
       "bugId": ""
     },
     {
@@ -2272,9 +2272,9 @@
       "actual": "POST /activeInfo/addActive 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:28",
+      "executedAt": "2026-12-31 10:01:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c24f18a858d64bf66f52c28af9e5cbb3",
+      "signature": "9252e9ffa19a9efee9cb52618290c751",
       "bugId": ""
     },
     {
@@ -2301,9 +2301,9 @@
       "actual": "POST /activeInfo/addActive 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:29",
+      "executedAt": "2026-12-31 10:01:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ca82ca574afdb4357ef7a24a4a880a4c",
+      "signature": "5226c95beea8c9670fcee74eb923bfbd",
       "bugId": ""
     },
     {
@@ -2330,9 +2330,9 @@
       "actual": "POST /activeInfo/addActive 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:30",
+      "executedAt": "2026-12-31 10:01:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "132d9b12745dddf2c13f4f8d51ecfad3",
+      "signature": "585dacdeb2b371dbcdb88121d5d24528",
       "bugId": ""
     },
     {
@@ -2359,9 +2359,9 @@
       "actual": "数据库表 active_info 共 1 行，POST /activeInfo/queryByPage 返回 total=1，页面首屏展示 对应记录。 数据库与接口条数一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:31",
+      "executedAt": "2026-12-31 10:01:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "25f2ab673afd2e86cc9ed8bc4394d42c",
+      "signature": "e284d155edc972e70df62b627fb8c7eb",
       "bugId": ""
     },
     {
@@ -2387,9 +2387,9 @@
       "actual": "数据库 active_info 有 1 条记录，前端「活动管理」页面实测显示：与数据库一致的列表记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:32",
+      "executedAt": "2026-12-31 10:01:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f7baab261a16b735426e7e6c140fbfbc",
+      "signature": "671052de875488eb6b2901afffd78ed7",
       "bugId": ""
     },
     {
@@ -2415,10 +2415,229 @@
       "actual": "数据库表 active_info 共 1 行，接口 /activeInfo/queryByPage 返回 total=1，按首条记录字段核对列表展示一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:50:33",
+      "executedAt": "2026-12-31 10:01:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8a8d193ffe7f9974c3c0443dec24dedb",
+      "signature": "083ce5c9a806e14f82bd386ef8991283",
       "bugId": ""
+    },
+    {
+      "id": "TC-RV-085",
+      "title": "活动管理功能核对-封面上传后无法生效",
+      "module": "活动管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开活动新增表单",
+        "点击封面「+」上传图片",
+        "观察封面是否回填及表单是否通过校验"
+      ],
+      "expected": [
+        "需求 MSG02-03/Q-01：上传封面后应正常回填并随活动保存，未上传提示「请上传封面」"
+      ],
+      "trace": "R-RV-02",
+      "status": "未通过",
+      "actual": "活动新增表单封面上传指向外部 https://cqhz.site，上传后无法回填生效，表单校验不通过（需求文档 Q-01 已记录现状）。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:33",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ba1f4391b9d3a937df2a8a3bebcfb8d1",
+      "bugId": "59"
+    },
+    {
+      "id": "TC-RV-086",
+      "title": "活动管理需求核对-报名信息管理功能缺失",
+      "module": "活动管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「活动管理」",
+        "查找报名名单入口",
+        "核对数据库是否存在报名表"
+      ],
+      "expected": [
+        "需求 MSG02-07/TR-MSG-02-04：进入报名名单页查看与管理报名人、联系方式、报名时间，名额与参与人数联动"
+      ],
+      "trace": "R-RV-03",
+      "status": "未通过",
+      "actual": "系统无报名表、无报名名单菜单与入口，活动管理仅有详情/修改/删除，无法查看或管理报名记录。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:34",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "200791d33247fe663ebc1ddf10a6a11d",
+      "bugId": "60"
+    },
+    {
+      "id": "TC-RV-087",
+      "title": "活动管理异常流-开始/结束时间早于当前时间的活动未拦截",
+      "module": "活动管理",
+      "priority": "P0",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "查看 active_info 起止时间与当前时间",
+        "进入「活动管理」查看该活动是否展示"
+      ],
+      "expected": [
+        "需求 TR-MSG-02-05：活动开始/结束时间早于当前时间时提示错误并阻止提交，不生成无效活动"
+      ],
+      "trace": "R-RV-04",
+      "status": "未通过",
+      "actual": "active_info id=7「\"胃\"您守护…」begin_time=2024-07-01、end_time=2024-07-31 均早于当前时间，status=000002（审核通过）且仍在列表展示，说明过期活动可入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:35",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "fa1e33ede0294180c323756cf5625c1c",
+      "bugId": "60"
+    },
+    {
+      "id": "TC-RV-088",
+      "title": "活动管理需求核对-已审核通过活动下线/归档入口缺失",
+      "module": "活动管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「活动管理」",
+        "查看审核通过活动的操作列按钮"
+      ],
+      "expected": [
+        "需求 MSG02-06/TR-MSG-02-03：已审核通过的活动建议改为下线或归档，删除需二次确认与反馈"
+      ],
+      "trace": "R-RV-05",
+      "status": "未通过",
+      "actual": "活动管理仅有「删除」，无「下线/归档」按钮与状态切换入口。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:36",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d6b79a46d7b614e3c77293e1e9f9c0e5",
+      "bugId": "60"
+    },
+    {
+      "id": "TC-RV-089",
+      "title": "活动管理需求核对-活动列表默认时间倒序未验证生效",
+      "module": "活动管理",
+      "priority": "P2",
+      "type": "功能",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "进入「活动管理」",
+        "查看列表列与排序依据"
+      ],
+      "expected": [
+        "需求 MSG02-01：活动列表默认按时间倒序展示并支持分页"
+      ],
+      "trace": "RQ-SEC-01",
+      "status": "未通过",
+      "actual": "数据库中仅 1 条活动记录，无法验证默认时间倒序与分页；且无创建时间列供核对排序依据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:37",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c3d01453d93ac0c8ba4fdef8a0e56446",
+      "bugId": "60"
+    },
+    {
+      "id": "TC-RV-090",
+      "title": "活动管理需求核对-阅读量与关注度运营数字可手工填写",
+      "module": "活动管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "打开活动新增/修改表单",
+        "查看阅读量/关注度/参与人数是否可任意编辑"
+      ],
+      "expected": [
+        "需求 MSG02-03：阅读量、关注度、参与人数三个运营数字默认 0，应由实际业务累计"
+      ],
+      "trace": "删除确认",
+      "status": "未通过",
+      "actual": "新增/修改表单允许手工编辑阅读量、关注度、参与人数（含负数，负数问题已记 #40），无只读或业务联动约束。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:38",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "310dbffd4db6dfb5ffb4956d325c1a5e",
+      "bugId": "60"
+    },
+    {
+      "id": "TC-RV-091",
+      "title": "活动管理详情边界-不存在ID错误提示规范性",
+      "module": "活动管理",
+      "priority": "P2",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "已阅读《公益活动发布需求细化文档》对应功能点、字段规则与验收断言"
+      ],
+      "steps": [
+        "登录后调用 /activeInfo/selectKnowledgeById/999999",
+        "观察返回码与提示文案"
+      ],
+      "expected": [
+        "查询不存在的记录 ID 应返回明确的业务错误码与「记录不存在」提示，不应暴露「未知异常，请联系客服」或 HTTP 405"
+      ],
+      "trace": "AC-RV-01",
+      "status": "未通过",
+      "actual": "GET /activeInfo/selectKnowledgeById/999999 返回 success=false、code=UNKNOWN_ERROR、message「参数错误：未知异常，请联系客服」，未明确提示记录不存在；对比宣教知识详情返回 BUSINESS_ERROR「该文章不存在」，错误码与文案口径不统一。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 10:01:39",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "b27268fa5205a0fc432ddaa0e7fa2e0b",
+      "bugId": "64"
+    },
+    {
+      "id": "TC-RV-092",
+      "title": "活动管理界面核对-已过期活动仍标记审核通过并展示",
+      "module": "活动管理",
+      "priority": "P0",
+      "type": "异常",
+      "precondition": [
+        "已登录造口手术后台管理系统（http://localhost:8091/，admin/123456）",
+        "浏览器已打开对应模块页面并完成首屏加载"
+      ],
+      "steps": [
+        "进入「消息管理 → 活动管理」页面",
+        "查看活动「开始日期」「结束日期」「状态」列",
+        "与当前日期对比并查找下线按钮"
+      ],
+      "expected": [
+        "需求 TR-MSG-02-05：开始/结束时间早于当前时间的活动应被拦截且不得对患者展示"
+      ],
+      "trace": "AC-RV-02",
+      "status": "未通过",
+      "actual": "浏览器实测 #/message/activity：唯一活动「\"胃\"您守护，健康\"肠\"伴——打造\"五心\"精品护理」起止日期 2024-07-01 00:00:00 ~ 2024-07-31 00:00:00 均早已过期，仍显示绿色「审核通过」标签与破图封面，无下线入口。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:50:00",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "bugId": "60",
+      "signature": "a43d68c7e1ba06c841047b91f9984fe3"
     }
   ],
   "qualityGate": [
@@ -2426,13 +2645,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 84 条"
+      "note": "共 91 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 84 个 / 标题 84 个"
+      "note": "编号 91 个 / 标题 91 个"
     },
     {
       "id": "TC-SC-03",
