@@ -30,9 +30,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:39",
+      "executedAt": "2026-12-31 09:49:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "04e26160f6211a25bb8ba26eceee2614",
+      "signature": "6bf844f5bab6f8af38c52cf732bd2ceb",
       "bugId": ""
     },
     {
@@ -57,9 +57,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:40",
+      "executedAt": "2026-12-31 09:49:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3ee34437df5e41f8aa70b7b1434e1661",
+      "signature": "3b007cc51d70d67fdd2c2b515f869d90",
       "bugId": ""
     },
     {
@@ -84,9 +84,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:41",
+      "executedAt": "2026-12-31 09:49:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0af0047dd6f3846e998892a6010b51ca",
+      "signature": "41ea58256893bc3e9e4cf7d266c9b2a7",
       "bugId": ""
     },
     {
@@ -111,9 +111,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:42",
+      "executedAt": "2026-12-31 09:49:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5e297b7a86aac74f6d69a37253816ac0",
+      "signature": "e49c718df4f198953accd8cd0d29fae7",
       "bugId": ""
     },
     {
@@ -138,9 +138,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:43",
+      "executedAt": "2026-12-31 09:49:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "a3bc8b90245e155ae995adbb5ffac707",
+      "signature": "881a57545b08ac2916f24567801da8be",
       "bugId": ""
     },
     {
@@ -165,9 +165,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:44",
+      "executedAt": "2026-12-31 09:49:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4e3a46577eec4df7457523b42ec85826",
+      "signature": "530d65967777c251bb6e9ff95abaa333",
       "bugId": ""
     },
     {
@@ -192,9 +192,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:45",
+      "executedAt": "2026-12-31 09:49:08",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d7a266499dec7b75ec60294f2025000a",
+      "signature": "b1863cda6a80e65ff72558d260e825a0",
       "bugId": ""
     },
     {
@@ -219,9 +219,9 @@
       "actual": "被测系统菜单与接口均无「人工咨询」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:28:46",
+      "executedAt": "2026-12-31 09:49:09",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5daae2142038780c426f2c0c7f55991b",
+      "signature": "e8429671e54df85fa67147219705710a",
       "bugId": ""
     }
   ],

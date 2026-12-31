@@ -31,9 +31,9 @@
       "actual": "POST /basePatientInfo/page 返回 success=true, code=SUCCESS，共 0 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:30",
+      "executedAt": "2026-12-31 09:40:26",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "850861f420d0456348d85f9b267e6eee",
+      "signature": "29a3b392665951812eb811b8be68a73f",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「病患姓名」输入 测试 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:31",
+      "executedAt": "2026-12-31 09:40:27",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "609229238d997985f0346027f1776b6f",
+      "signature": "b8644d474fb65f558d56fd42eafc6543",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「病患姓名」输入 不存在的测试关键字ZZZ819 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:32",
+      "executedAt": "2026-12-31 09:40:28",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "24912eb5962a9f91ca9c15c98a5abc4b",
+      "signature": "8c5ed265cc5e0ccadcc814a36438fb82",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "在「护士姓名」输入 重庆 点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:33",
+      "executedAt": "2026-12-31 09:40:29",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "071abce401a6f1f31fe797bc9bc35bd4",
+      "signature": "1a7c72b423e6af98a81f7738a7d5c32e",
       "bugId": ""
     },
     {
@@ -147,9 +147,9 @@
       "actual": "同时输入「病患姓名=测试」「护士姓名=重庆」点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:34",
+      "executedAt": "2026-12-31 09:40:30",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "356c11fb57e735d548d6616d5614e400",
+      "signature": "9fcafbac098d977853ad08f7d214e71a",
       "bugId": ""
     },
     {
@@ -176,9 +176,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 0 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:35",
+      "executedAt": "2026-12-31 09:40:31",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fd2c5bb56f81c11b43a1f8049bdc3ea3",
+      "signature": "0eb275bf31b0cb1dbc301162da7e0cce",
       "bugId": ""
     },
     {
@@ -204,9 +204,9 @@
       "actual": "切换「20条/页」，POST /basePatientInfo/page（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:36",
+      "executedAt": "2026-12-31 09:40:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0e94aae3634d20b99181bbeb257a0eb6",
+      "signature": "7dc5927b9f6750273a079e3773181835",
       "bugId": ""
     },
     {
@@ -233,9 +233,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /basePatientInfo/page（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:37",
+      "executedAt": "2026-12-31 09:40:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "39889af8f07f9ad144a37aa90ba184b2",
+      "signature": "eb9e4adbdce0b36aa1bc54f94bc04822",
       "bugId": ""
     },
     {
@@ -260,9 +260,9 @@
       "actual": "列表表头展示：病患姓名、护士姓名、头像、姓名、手机号、就医医院、性别、生日、家庭住址、操作，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:38",
+      "executedAt": "2026-12-31 09:40:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "16a71e78226e9713a6a1fc4832bf1333",
+      "signature": "e0aa1956fc7c8782bf1ffca992cc455d",
       "bugId": ""
     },
     {
@@ -289,9 +289,9 @@
       "actual": "筛选框输入部分关键字「重庆」点「搜索」，/basePatientInfo/page 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:39",
+      "executedAt": "2026-12-31 09:40:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "50b93b7a801d441c71bd09eda32f1408",
+      "signature": "99c4cf73a76ef1e2526f07f334f5c0de",
       "bugId": ""
     },
     {
@@ -317,9 +317,9 @@
       "actual": "切换「1条/页」，POST /basePatientInfo/page（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:40",
+      "executedAt": "2026-12-31 09:40:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e4a71a247f24fc18eee55a3e2ee3cc53",
+      "signature": "7df4e74dc79a590cbb0e52815873990c",
       "bugId": ""
     },
     {
@@ -345,9 +345,9 @@
       "actual": "切换「50条/页」，POST /basePatientInfo/page（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:41",
+      "executedAt": "2026-12-31 09:40:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "22f825e967032280112d411688111ede",
+      "signature": "c1d62d604c45953707116ffbcfeed99c",
       "bugId": ""
     },
     {
@@ -373,9 +373,9 @@
       "actual": "点击「新增」打开「添加患者」弹窗，必填字段显示星号：年龄不能为空、性别不能为空、手机号不能为空、文化程度不能为空、护理人不能为空、与患者关系不能为空。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:42",
+      "executedAt": "2026-12-31 09:40:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "bdc4fb07ab6230a18242f6a5feca3944",
+      "signature": "b22d046484e691a760b89bc8e9a26cbd",
       "bugId": ""
     },
     {
@@ -402,9 +402,9 @@
       "actual": "新增表单全空点「确定」，13 项必填红框高亮，逐字段提示 「年龄不能为空」、「性别不能为空」、「手机号不能为空」、「文化程度不能为空」、「护理人不能为空」、「与患者关系不能为空」、「医保类型不能为空」、「婚姻状况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:43",
+      "executedAt": "2026-12-31 09:40:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1e532bd5958c0ff0fe3d559697b5a66b",
+      "signature": "dcc7ad7efe42ea74aaee7a0509e67fa7",
       "bugId": ""
     },
     {
@@ -431,9 +431,9 @@
       "actual": "新增表单仅「年龄」留空点「确定」，页面提示「年龄不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:44",
+      "executedAt": "2026-12-31 09:40:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5f4b53e955da2d059fa250324e5dd21a",
+      "signature": "2a6e575a726e2d1978e132456be121c3",
       "bugId": ""
     },
     {
@@ -460,9 +460,9 @@
       "actual": "新增表单仅「性别」留空点「确定」，页面提示「性别不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:45",
+      "executedAt": "2026-12-31 09:40:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e34b5e0ce54266e2ee168acf632842c1",
+      "signature": "c4038f87f0913533d18aa86df3ee5c7a",
       "bugId": ""
     },
     {
@@ -489,9 +489,9 @@
       "actual": "新增表单仅「手机号」留空点「确定」，页面提示「手机号不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:46",
+      "executedAt": "2026-12-31 09:40:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "7269fa9d2e8a6ff3f5c3db7221ec1206",
+      "signature": "c1b26a11aa1a89bc276d01bea916087a",
       "bugId": ""
     },
     {
@@ -518,9 +518,9 @@
       "actual": "新增表单仅「文化程度」留空点「确定」，页面提示「文化程度不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:47",
+      "executedAt": "2026-12-31 09:40:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "14f3f6c525b9944c9f3ac77f48a86ea7",
+      "signature": "d6d8d504ffe81fab9cf9f96c68674d7d",
       "bugId": ""
     },
     {
@@ -547,9 +547,9 @@
       "actual": "新增表单仅「护理人」留空点「确定」，页面提示「护理人不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:48",
+      "executedAt": "2026-12-31 09:40:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cde0c76f930243512a9b0d82a547b5d2",
+      "signature": "3d399110041117a0adc1c543716138a5",
       "bugId": ""
     },
     {
@@ -576,9 +576,9 @@
       "actual": "新增表单仅「与患者关系」留空点「确定」，页面提示「与患者关系不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:49",
+      "executedAt": "2026-12-31 09:40:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fc276ad8a3f416073aa3ccba3b330fc8",
+      "signature": "b78ddf04fab89ed1efa47ad7ff19d728",
       "bugId": ""
     },
     {
@@ -605,9 +605,9 @@
       "actual": "新增表单仅「医保类型」留空点「确定」，页面提示「医保类型不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:50",
+      "executedAt": "2026-12-31 09:40:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "381ad3d356340941f9087f4c6d0e60da",
+      "signature": "da288682a4ed3a9debda14cbcf603b28",
       "bugId": ""
     },
     {
@@ -634,9 +634,9 @@
       "actual": "新增表单仅「婚姻状况」留空点「确定」，页面提示「婚姻状况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:51",
+      "executedAt": "2026-12-31 09:40:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e5f75f8b07e0c5fab5314b9791e89d77",
+      "signature": "3ed626f5186e0d8b597175bb235c40db",
       "bugId": ""
     },
     {
@@ -663,9 +663,9 @@
       "actual": "新增表单仅「居住情况」留空点「确定」，页面提示「居住情况不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:52",
+      "executedAt": "2026-12-31 09:40:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "74226b72e8bec72efb81d651b2eabf5d",
+      "signature": "1139fe23b0a8e1884e6a76b0969609d2",
       "bugId": ""
     },
     {
@@ -692,9 +692,9 @@
       "actual": "新增表单仅「家庭住址」留空点「确定」，页面提示「家庭住址不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:53",
+      "executedAt": "2026-12-31 09:40:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "737788ab5ce0f196cb8a28aedc5e4dd8",
+      "signature": "960aa710d5530987520a9c31ac576193",
       "bugId": ""
     },
     {
@@ -721,9 +721,9 @@
       "actual": "新增表单仅「省标码」留空点「确定」，页面提示「省标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:54",
+      "executedAt": "2026-12-31 09:40:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "307a84059979b0bb90aeaad1d8553bda",
+      "signature": "cecf5a6b22b9b3c337553c1a7bd0ccc7",
       "bugId": ""
     },
     {
@@ -750,9 +750,9 @@
       "actual": "新增表单仅「市标码」留空点「确定」，页面提示「市标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:55",
+      "executedAt": "2026-12-31 09:40:51",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "34326b008f97273715d8cb704e344d9f",
+      "signature": "b679925c59da727eafff0bdbe20f42e1",
       "bugId": ""
     },
     {
@@ -779,9 +779,9 @@
       "actual": "新增表单仅「区标码」留空点「确定」，页面提示「区标码不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:56",
+      "executedAt": "2026-12-31 09:40:52",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "50382364b2df681a34289f2ec9359641",
+      "signature": "24cc80d72931f4cc54146ea4fa1bf0e6",
       "bugId": ""
     },
     {
@@ -808,9 +808,9 @@
       "actual": "「年龄」聚焦后留空失焦，页面即时显示「年龄不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:57",
+      "executedAt": "2026-12-31 09:40:53",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c9eccdffbedd91c834cd3bf559216697",
+      "signature": "f402f5d2b1dc7589f8d207da4d7318f9",
       "bugId": ""
     },
     {
@@ -837,9 +837,9 @@
       "actual": "「性别」聚焦后留空失焦，页面即时显示「性别不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:58",
+      "executedAt": "2026-12-31 09:40:54",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "68716ebd0ba501ddd8a87483db7e36f9",
+      "signature": "3ae0482c70ffdfdb4ef92836ebf0f7af",
       "bugId": ""
     },
     {
@@ -866,9 +866,9 @@
       "actual": "「手机号」聚焦后留空失焦，页面即时显示「手机号不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:59",
+      "executedAt": "2026-12-31 09:40:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "be5ea1679f9e6abdc2c136df41129f8d",
+      "signature": "6dd4306bb47ad1592ae2495b58739d95",
       "bugId": ""
     },
     {
@@ -895,9 +895,9 @@
       "actual": "新增表单手机号输入 abc，页面提示「手机号格式不正确！」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:00",
+      "executedAt": "2026-12-31 09:40:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "f10d5fb8ed8f687e5c818009a331a5c9",
+      "signature": "5c0078d499be1ab46ef632a1fc9f4faf",
       "bugId": ""
     },
     {
@@ -924,9 +924,9 @@
       "actual": "手机号输入 10 位 1380013800，正则 /^1[3|4|5|7|8][0-9]\\d{8}$/ 校验不通过，提示格式错误，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:01",
+      "executedAt": "2026-12-31 09:40:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "62853f0b3348ea59e456b5d9cd41d1d6",
+      "signature": "2be1a1c50db92b62797e735144b989fb",
       "bugId": ""
     },
     {
@@ -953,9 +953,9 @@
       "actual": "「age」输入 -1 提交，页面/form 校验拦截非法数值，未生成负数记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:02",
+      "executedAt": "2026-12-31 09:40:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "db3cf319a8a6d8e4b5af47197aef6333",
+      "signature": "9f2f55e9ee99bc03edfb9be6dc909265",
       "bugId": ""
     },
     {
@@ -982,9 +982,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:03",
+      "executedAt": "2026-12-31 09:40:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d04649dcd56996f66c6ab4cade751833",
+      "signature": "a249e3ef8228e62d713722403ba4a01d",
       "bugId": ""
     },
     {
@@ -1011,9 +1011,9 @@
       "actual": "POST /basePatientInfo/save 传 {} 返回 success=false, code=DB_ERROR, message=数据库错误，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:04",
+      "executedAt": "2026-12-31 09:41:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c3692944efdff4c3d60e2a53d1f05aaf",
+      "signature": "10ac7e279b1e88a30b9f78804bd5523e",
       "bugId": ""
     },
     {
@@ -1039,9 +1039,9 @@
       "actual": "POST /basePatientInfo/save 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:05",
+      "executedAt": "2026-12-31 09:41:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1eb6a6f8dfa0af8c94ebc6aacf23b943",
+      "signature": "1c11caaab788dea835daa6c0384b0c09",
       "bugId": ""
     },
     {
@@ -1068,9 +1068,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:06",
+      "executedAt": "2026-12-31 09:41:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ad655bc0f5501a13ee39884d57d1a260",
+      "signature": "80ace2a1c24b321070c5a430fc3c0a87",
       "bugId": ""
     },
     {
@@ -1094,9 +1094,9 @@
       "actual": "不带 Authorization 请求 /basePatientInfo/page 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:07",
+      "executedAt": "2026-12-31 09:41:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "8a988220439f40e53116da5098ffccfa",
+      "signature": "9fdbf3dc66608745bb1683b17ded1f82",
       "bugId": ""
     },
     {
@@ -1120,9 +1120,9 @@
       "actual": "使用无效 token 请求 /basePatientInfo/page 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:08",
+      "executedAt": "2026-12-31 09:41:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c2478fec873081da7898bfd13e904a6f",
+      "signature": "3298a07fd61f7d0ebf9f248e4b9b58e3",
       "bugId": ""
     },
     {
@@ -1149,9 +1149,9 @@
       "actual": "GET /dataDictionary/getDictionaryByType?t=014 返回 success=true, code=SUCCESS，共 56 个字典选项。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:09",
+      "executedAt": "2026-12-31 09:41:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "215c3ea79cb703693f89217cf4d1458e",
+      "signature": "89f9faa5a3eaa5ac017da97a28c71daf",
       "bugId": ""
     },
     {
@@ -1176,9 +1176,9 @@
       "actual": "出生日期为空提示「年龄不能为空」，省市区为空提示「区标码不能为空」，与字段名不一致",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:10",
+      "executedAt": "2026-12-31 09:41:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9a09ed948cfa06c04a5b8c80ae0e69a6",
+      "signature": "8fea4778deb088fa66bbab79073e4e7a",
       "bugId": "27"
     },
     {
@@ -1203,10 +1203,1153 @@
       "actual": "「患者姓名/护士姓名/就医医院」标签后无输入框",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:25:11",
+      "executedAt": "2026-12-31 09:41:07",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b7c05efc8e41b460a89fd880d0ce4f50",
+      "signature": "72c11ae0f559afd9212a69ca0908ee91",
       "bugId": "34"
+    },
+    {
+      "id": "TC-RV-043",
+      "title": "患者管理筛选深度-病患姓名-精确值匹配",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-RV-05",
+      "status": "通过",
+      "actual": "「病患姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:08",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "947fee5e38284a2ea8f23de2095ef927",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-044",
+      "title": "患者管理筛选深度-病患姓名-部分关键字模糊匹配",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-01",
+      "status": "通过",
+      "actual": "「病患姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:09",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c428ee2f85c0c607966d16ab40b44eaf",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-045",
+      "title": "患者管理筛选深度-病患姓名-不存在关键字",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：不存在的测试关键字ZZZ991",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-02",
+      "status": "通过",
+      "actual": "「病患姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:10",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "92813e82025607c75d095b7ae45428ea",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-046",
+      "title": "患者管理筛选深度-病患姓名-空字符串",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：空字符串",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-03",
+      "status": "通过",
+      "actual": "「病患姓名」输入 空字符串 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:11",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "02991e41e2ce6d8786e8a6039dcbd26c",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-047",
+      "title": "患者管理筛选深度-病患姓名-纯空格",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：纯空格",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-04",
+      "status": "通过",
+      "actual": "「病患姓名」输入 纯空格 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:12",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c2e3346f5460601240a6943070d5feb8",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-048",
+      "title": "患者管理筛选深度-病患姓名-特殊字符",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：测试%'\"_",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-05",
+      "status": "通过",
+      "actual": "「病患姓名」输入 特殊字符 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:13",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e30cc41744b82c60a871385a08cdd179",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-049",
+      "title": "患者管理筛选深度-病患姓名-超长关键字",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「病患姓名」筛选框输入：200 字超长文本",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "R-RV-01",
+      "status": "通过",
+      "actual": "「病患姓名」输入 200 字超长文本 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:14",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9cacff2d7fcc613aef07728ab182685a",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-050",
+      "title": "患者管理筛选深度-护士姓名-精确值匹配",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "R-RV-02",
+      "status": "通过",
+      "actual": "「护士姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:15",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "40c813dea21bf23df7ad5c55ddf607fa",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-051",
+      "title": "患者管理筛选深度-护士姓名-部分关键字模糊匹配",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "R-RV-03",
+      "status": "通过",
+      "actual": "「护士姓名」输入 测试 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:16",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ab3fd2e082b7ef0b08986400d0a1654e",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-052",
+      "title": "患者管理筛选深度-护士姓名-不存在关键字",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：不存在的测试关键字ZZZ991",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "R-RV-04",
+      "status": "通过",
+      "actual": "「护士姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:17",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "daa6565ef27f9c27c0154b17d3725e20",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-053",
+      "title": "患者管理筛选深度-护士姓名-空字符串",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：空字符串",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "R-RV-05",
+      "status": "通过",
+      "actual": "「护士姓名」输入 空字符串 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:18",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "08c64bc43166d1a3f091f75d83c5474f",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-054",
+      "title": "患者管理筛选深度-护士姓名-纯空格",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：纯空格",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "RQ-SEC-01",
+      "status": "通过",
+      "actual": "「护士姓名」输入 纯空格 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:19",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "982d30c42f8f419622e0332f59c8dcd8",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-055",
+      "title": "患者管理筛选深度-护士姓名-特殊字符",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：测试%'\"_",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "RQ-STRUCT-09",
+      "status": "通过",
+      "actual": "「护士姓名」输入 特殊字符 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:20",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ede79875accc4f717d430522be656812",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-056",
+      "title": "患者管理筛选深度-护士姓名-超长关键字",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "在「护士姓名」筛选框输入：200 字超长文本",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "异常与边界表",
+      "status": "通过",
+      "actual": "「护士姓名」输入 200 字超长文本 点「搜索」，POST /basePatientInfo/page 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:21",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c4cc65ff871476eebac601a97de33c56",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-057",
+      "title": "患者管理分页边界-每页条数为 0",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=0",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "非功能需求补充表",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:22",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "53fe607642b776406afb91b9e6befd80",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-058",
+      "title": "患者管理分页边界-每页 1 条",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=1",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-01",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:23",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3a212b57544defb3dc2c49a7f7aec829",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-059",
+      "title": "患者管理分页边界-每页 5 条",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=5",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-02",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:24",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "bf5d5ed2794ee1c582793ef68a80f52d",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-060",
+      "title": "患者管理分页边界-每页 20 条",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=20",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-03",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=20 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:25",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5e61a198b7543b823acabbbc1beec66b",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-061",
+      "title": "患者管理分页边界-每页 50 条",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=50",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-04",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=50 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:26",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "01a2b95c90e82afff2e9f254ee541cee",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-062",
+      "title": "患者管理分页边界-每页 100 条",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=100",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-05",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=100 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:27",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "bbbbbe269f4ffde7a521d7ddbcbe3575",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-063",
+      "title": "患者管理分页边界-每页条数为负数",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 pageSize=-1",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "F-RV-01",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 pageSize=-1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:28",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "fb88af19f472a61743f74ce86ef8c8fa",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-064",
+      "title": "患者管理分页边界-页码为 0",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 currentPage=0",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "F-RV-02",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 currentPage=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:29",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d9e1e004ef62838e778d4d3a169ab4c8",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-065",
+      "title": "患者管理分页边界-跳转第 2 页",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 currentPage=2,pageSize=5",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "F-RV-03",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:30",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a94f9448eb77ad72a850a00cd0decf8d",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-066",
+      "title": "患者管理分页边界-跳转超出总页数的页码",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "设置分页参数 currentPage=999,pageSize=10",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /basePatientInfo/page 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "F-RV-04",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/page 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:31",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "7eb3c4b19c8bb0b5aeb4175f60e62dd7",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-067",
+      "title": "患者管理权限边界-Authorization 为空拦截",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 Authorization 为空 请求头",
+        "POST /basePatientInfo/page 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "F-RV-05",
+      "status": "通过",
+      "actual": "Authorization 为「Authorization 为空」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:32",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "1b210465b4927279aabff848e3e2168a",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-068",
+      "title": "患者管理权限边界-无效 token拦截",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 无效 token 请求头",
+        "POST /basePatientInfo/page 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "R-RV-01",
+      "status": "通过",
+      "actual": "Authorization 为「无效 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:33",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ebdf379dca44457e80211e1025a0da75",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-069",
+      "title": "患者管理权限边界-Bearer 前缀 + 无效 token拦截",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 Bearer 前缀 + 无效 token 请求头",
+        "POST /basePatientInfo/page 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "R-RV-02",
+      "status": "通过",
+      "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:34",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a70cff997b266ed8729562a9641def4f",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-070",
+      "title": "患者管理权限边界-畸形 token拦截",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 畸形 token 请求头",
+        "POST /basePatientInfo/page 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "R-RV-03",
+      "status": "通过",
+      "actual": "Authorization 为「畸形 token」请求 /basePatientInfo/page 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:35",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "db6b62df170c32a46084b2f9c3a9002d",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-071",
+      "title": "患者管理非法入参-空对象 {}拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：空对象 {}",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "R-RV-04",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 空对象 {} 返回 success=False, code=DB_ERROR, message=数据库错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:36",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "68ad83d867945f4f0d3647e04680fd85",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-072",
+      "title": "患者管理非法入参-非法手机号 abc 与负数年龄 -1拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：非法手机号 abc 与负数年龄 -1",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "R-RV-05",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:37",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "73144369b384210cd6499f30b143857f",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-073",
+      "title": "患者管理非法入参-数值字段填非数字或负数拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：数值字段填非数字或负数",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "RQ-SEC-01",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:38",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e7838ac2b9ed63cee9523977eb441d0d",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-074",
+      "title": "患者管理非法入参-文本字段 500 字超长拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：文本字段 500 字超长",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "RQ-STRUCT-09",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:39",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "118fecb8e875d9b0ecd655a0c79ba9b0",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-075",
+      "title": "患者管理非法入参-特殊字符 % ' \" _拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：特殊字符 % ' \" _",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "异常与边界表",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:40",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "4225c67109cabf6f8711a2c94fe896ba",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-076",
+      "title": "患者管理非法入参-关键字段全为 null拦截",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /basePatientInfo/save 请求体使用：关键字段全为 null",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "非功能需求补充表",
+      "status": "通过",
+      "actual": "POST /basePatientInfo/save 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:41",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "2001cea9df8e44bf18939840bd1f0859",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-077",
+      "title": "患者管理字典边界-合法字典类型 014",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "请求字典类型 014",
+        "观察返回与下拉展示"
+      ],
+      "expected": [
+        "接口返回成功且不报错，非法类型返回空选项或明确错误"
+      ],
+      "trace": "AC-RV-01",
+      "status": "通过",
+      "actual": "GET /dataDictionary/getDictionaryByType?t=014 返回 success=True, code=SUCCESS, 选项数=56。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:42",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "30b325326a2d30220be38aca1f9ac95a",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-078",
+      "title": "患者管理字典边界-非法字典类型 ZZZ",
+      "module": "患者管理",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「患者管理」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「患者管理」页面",
+        "请求字典类型 ZZZ",
+        "观察返回与下拉展示"
+      ],
+      "expected": [
+        "接口返回成功且不报错，非法类型返回空选项或明确错误"
+      ],
+      "trace": "AC-RV-02",
+      "status": "通过",
+      "actual": "GET /dataDictionary/getDictionaryByType?t=ZZZ 返回 success=True, code=SUCCESS, 选项数=0。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:43",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "17458a3d493931620d84880d3ba28501",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-079",
+      "title": "患者管理数据一致性-数据库行数与接口总数核对",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "MySQL 3307/stoma 数据库中 base_patient_info 表存在 24 条记录",
+        "已登录系统并进入「患者管理」页面"
+      ],
+      "steps": [
+        "在数据库执行 SELECT COUNT(*) FROM base_patient_info",
+        "POST /basePatientInfo/page 不带筛选条件，记录 total",
+        "刷新「患者管理」页面核对列表展示"
+      ],
+      "expected": [
+        "接口 total 与数据库表行数一致（24 条）",
+        "前端列表展示对应数据，无「数据库有数据但页面无数据」现象"
+      ],
+      "trace": "AC-RV-03",
+      "status": "未通过",
+      "actual": "数据库表 base_patient_info 共 24 行，POST /basePatientInfo/page 返回 total=0，页面首屏展示 「暂无数据」。 数据库有数据但前端未显示，疑似 INNER JOIN base_user_info 关联断裂（用户表仅 1 条 admin，业务表 user_id 均缺失）。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:44",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ae28174f074c1c386c2d030a160d559a",
+      "bugId": "44"
+    },
+    {
+      "id": "TC-RV-080",
+      "title": "患者管理数据一致性-前端列表与数据库记录核对",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "数据库 base_patient_info 存在 24 条业务数据",
+        "已登录浏览器打开 http://localhost:8091/"
+      ],
+      "steps": [
+        "查询数据库记录主键与条数",
+        "进入「患者管理」页面点击搜索/刷新",
+        "逐条比对前端展示记录"
+      ],
+      "expected": [
+        "前端展示的记录与数据库业务数据一一对应"
+      ],
+      "trace": "AC-RV-04",
+      "status": "未通过",
+      "actual": "数据库 base_patient_info 有 24 条记录，前端「患者管理」页面实测显示：暂无数据（与数据库不一致）。 前端数据未展示，违反数据一致性要求。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:45",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "fb13a240bd0718013ee94e4980ddbe24",
+      "bugId": "44"
+    },
+    {
+      "id": "TC-RV-081",
+      "title": "患者管理数据一致性-用户表外键关联完整性",
+      "module": "患者管理",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "MySQL 3307/stoma 中业务表与 base_user_info 应通过 user_id 关联"
+      ],
+      "steps": [
+        "执行 LEFT JOIN 统计 base_patient_info.user_id 的缺失引用数",
+        "核对关联结果是否覆盖全部业务记录"
+      ],
+      "expected": [
+        "业务记录均能关联到有效的 base_user_info 用户记录，缺失数为 0"
+      ],
+      "trace": "AC-RV-05",
+      "status": "未通过",
+      "actual": "SELECT 核对 base_patient_info.user_id：患者表 24 条 user_id 在 base_user_info 中全部缺失；关联缺失/异常数=24。 关联主键断裂，导致 INNER JOIN 查询过滤掉全部业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:46",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e3e0de17fe70e24114d65216d98b365b",
+      "bugId": "44"
+    },
+    {
+      "id": "TC-RV-082",
+      "title": "患者管理数据一致性-护士患者关系表关联完整性",
+      "module": "患者管理",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "base_nurse_patient 的 nurse_id 应能关联到 base_nurse_info.user_id"
+      ],
+      "steps": [
+        "执行 LEFT JOIN 统计 nurse_id 缺失数",
+        "核对患者列表「护士姓名」列展示"
+      ],
+      "expected": [
+        "24 条护士-患者关系均能关联到有效护士记录"
+      ],
+      "trace": "F-RV-01",
+      "status": "未通过",
+      "actual": "SELECT COUNT(*) FROM base_nurse_patient a LEFT JOIN base_nurse_info b ON a.nurse_id=b.user_id WHERE b.id IS NULL 结果=14。 14 条关系无法关联到护士信息，患者列表护士姓名列缺失。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:41:47",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ebade5f2eee276a16c3f345e0c386a4f",
+      "bugId": "44"
     }
   ],
   "qualityGate": [
@@ -1214,13 +2357,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 42 条"
+      "note": "共 82 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 42 个 / 标题 42 个"
+      "note": "编号 82 个 / 标题 82 个"
     },
     {
       "id": "TC-SC-03",

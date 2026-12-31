@@ -30,9 +30,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:50",
+      "executedAt": "2026-12-31 09:45:32",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9e536ea99ffc941f136398e5ea8c2c2a",
+      "signature": "75aad1584cdd34f71257ec1097402366",
       "bugId": ""
     },
     {
@@ -57,9 +57,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:51",
+      "executedAt": "2026-12-31 09:45:33",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "d034dce19c8fa2834947bf6767619d68",
+      "signature": "519440357ee17ef0ce09830019e301a0",
       "bugId": ""
     },
     {
@@ -84,9 +84,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:52",
+      "executedAt": "2026-12-31 09:45:34",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "30e580f16d77c538d0781cb11cc03eac",
+      "signature": "da8dc6220a8def9a829117905d1c89e4",
       "bugId": ""
     },
     {
@@ -111,9 +111,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:53",
+      "executedAt": "2026-12-31 09:45:35",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "76f6770bd06ebcc5c101d2ae2ce275ca",
+      "signature": "cfc937912a2f412b929413492ad37f74",
       "bugId": ""
     },
     {
@@ -138,9 +138,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:54",
+      "executedAt": "2026-12-31 09:45:36",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b84dad3852bd1abef6ad7980d1b0f30e",
+      "signature": "037a211f6975627970e28d50b50c961e",
       "bugId": ""
     },
     {
@@ -165,9 +165,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:55",
+      "executedAt": "2026-12-31 09:45:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b42419169b9772273de2029e263d6d06",
+      "signature": "551acc37953a5c2a0569161c6e634631",
       "bugId": ""
     },
     {
@@ -192,9 +192,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:56",
+      "executedAt": "2026-12-31 09:45:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "e5683584f66b69ff5a8a7d4e55810659",
+      "signature": "b9af5c50831f949463a1f63ef490ef4c",
       "bugId": ""
     },
     {
@@ -219,9 +219,9 @@
       "actual": "被测系统菜单与接口均无「录入手术信息」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:26:57",
+      "executedAt": "2026-12-31 09:45:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1121fa3e1c221d8653e5dc88806172ed",
+      "signature": "13a2e7a9f638dcc550c4141f15516f25",
       "bugId": ""
     }
   ],

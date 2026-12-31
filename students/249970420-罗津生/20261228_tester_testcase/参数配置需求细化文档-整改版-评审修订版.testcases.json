@@ -30,9 +30,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:22",
+      "executedAt": "2026-12-31 09:40:18",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "02d23b6bf4d54871d47c50dd64d620b2",
+      "signature": "cb0ab5c96d610a6fa930c1ef682f2bd9",
       "bugId": ""
     },
     {
@@ -57,9 +57,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:23",
+      "executedAt": "2026-12-31 09:40:19",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "fabd0e6b7076830a5f565483cf7e2059",
+      "signature": "518c022d485d772487d4406f9f0e1f1d",
       "bugId": ""
     },
     {
@@ -84,9 +84,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:24",
+      "executedAt": "2026-12-31 09:40:20",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "96e630c462f5aa9c5be394f0217363d5",
+      "signature": "6bee6a492130c9c421982011d11ac7c3",
       "bugId": ""
     },
     {
@@ -111,9 +111,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:25",
+      "executedAt": "2026-12-31 09:40:21",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "c266d569b0cf226101b36d35dd742b5a",
+      "signature": "a086081b2c8a37ee76c5206577bfa37c",
       "bugId": ""
     },
     {
@@ -138,9 +138,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:26",
+      "executedAt": "2026-12-31 09:40:22",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9c99360f1efd96f324c5e353917b6581",
+      "signature": "ee8945f580328fa68c51080dc51c3afd",
       "bugId": ""
     },
     {
@@ -165,9 +165,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:27",
+      "executedAt": "2026-12-31 09:40:23",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "3b3cbd44f39e28ec7ce838aab181a616",
+      "signature": "a25026e71a34e0e53777fb6377612c40",
       "bugId": ""
     },
     {
@@ -192,9 +192,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:28",
+      "executedAt": "2026-12-31 09:40:24",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "6efd599e334b05a71b7c745efc76924b",
+      "signature": "834d9254be5b182217eb00bb55de7016",
       "bugId": ""
     },
     {
@@ -219,9 +219,9 @@
       "actual": "被测系统菜单与接口均无「参数配置」模块，前置条件不成立，本次跳过。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:24:29",
+      "executedAt": "2026-12-31 09:40:25",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "cb284d532a7d1dc2f7d68cb9b6224a39",
+      "signature": "6264b7db0b9b5003c800fc81002dd342",
       "bugId": ""
     }
   ],

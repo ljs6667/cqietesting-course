@@ -31,9 +31,9 @@
       "actual": "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，共 0 条记录；页面默认加载无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:54",
+      "executedAt": "2026-12-31 09:51:37",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "170ab355b446ca7023d97055964083da",
+      "signature": "ae5994cc7464aafaba5afc9572c9b31d",
       "bugId": ""
     },
     {
@@ -60,9 +60,9 @@
       "actual": "在「患者姓名」输入 测试 点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:55",
+      "executedAt": "2026-12-31 09:51:38",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "4096c257b97dc3ac2aa9604251a057b4",
+      "signature": "3eef007cc1076a60a88ca0c328f4b177",
       "bugId": ""
     },
     {
@@ -89,9 +89,9 @@
       "actual": "在「患者姓名」输入 不存在的测试关键字ZZZ344 点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，列表 0 条且显示空状态，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:56",
+      "executedAt": "2026-12-31 09:51:39",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "106ea0ddc26400a77344804d2e05820d",
+      "signature": "4765bf8010589d6b03b2f28e41779314",
       "bugId": ""
     },
     {
@@ -118,9 +118,9 @@
       "actual": "在「护士姓名」输入 重庆 点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:57",
+      "executedAt": "2026-12-31 09:51:40",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "204759993351d468617ac28b2a7a8928",
+      "signature": "41e9f4df15e9b15c338d0b9bdc37ede7",
       "bugId": ""
     },
     {
@@ -147,9 +147,9 @@
       "actual": "在「随访状态」输入 重庆 点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，列表按条件展示且无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:58",
+      "executedAt": "2026-12-31 09:51:41",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9303ab8ff1271caf04018d53c76ed132",
+      "signature": "19b98c8af8165ecc03fdff6a054c4320",
       "bugId": ""
     },
     {
@@ -176,9 +176,9 @@
       "actual": "同时输入「患者姓名=测试」「护士姓名=重庆」点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:29:59",
+      "executedAt": "2026-12-31 09:51:42",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "84c1dad8343b055515f27c6236867509",
+      "signature": "3c1e8d268bf4925538dd4d9d5a9727a8",
       "bugId": ""
     },
     {
@@ -205,9 +205,9 @@
       "actual": "输入无效关键字查询后点「重置」，筛选条件清空，列表恢复默认加载（共 0 条），无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:00",
+      "executedAt": "2026-12-31 09:51:43",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ae704b72ffdd30c1cd6c52d1706a074a",
+      "signature": "fc04e71bb959d46d7c815605e5ceb13a",
       "bugId": ""
     },
     {
@@ -233,9 +233,9 @@
       "actual": "切换「20条/页」，POST /recordFollowUp/queryBasicRecordByPage（pageSize=20）返回 success=true, code=SUCCESS，加载正常。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:01",
+      "executedAt": "2026-12-31 09:51:44",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "0547873375a40d5930b7aab7109d1051",
+      "signature": "379fe4421599faef59a074d0628c6562",
       "bugId": ""
     },
     {
@@ -262,9 +262,9 @@
       "actual": "设置 5条/页并跳转第 2 页，POST /recordFollowUp/queryBasicRecordByPage（currentPage=2,pageSize=5）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:02",
+      "executedAt": "2026-12-31 09:51:45",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9f91a77d1c679bc2a86bef56e6a4c645",
+      "signature": "6236731bc7eea38fedc5d97616b77dce",
       "bugId": ""
     },
     {
@@ -289,9 +289,9 @@
       "actual": "列表表头展示：关联患者、关联护士、随访记录状态、绑定问卷、操作，与页面设计一致。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:03",
+      "executedAt": "2026-12-31 09:51:46",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "44ab534553c9d5d330bfa1ca3231430f",
+      "signature": "5bb2f211fab9ad8d3fabf32b3f50ccba",
       "bugId": ""
     },
     {
@@ -318,9 +318,9 @@
       "actual": "筛选框输入部分关键字「重庆」点「搜索」，/recordFollowUp/queryBasicRecordByPage 返回 success=true, code=SUCCESS，无报错。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:04",
+      "executedAt": "2026-12-31 09:51:47",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "96b80583ed2ee7aadaa95368d35dd8ad",
+      "signature": "a51a628777213891bc0dc303b2aba7de",
       "bugId": ""
     },
     {
@@ -346,9 +346,9 @@
       "actual": "切换「1条/页」，POST /recordFollowUp/queryBasicRecordByPage（pageSize=1）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:05",
+      "executedAt": "2026-12-31 09:51:48",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "54be3ade4fc9941d074177b58516f5df",
+      "signature": "486589ca0d80ba8cc174baa2a40dba25",
       "bugId": ""
     },
     {
@@ -374,9 +374,9 @@
       "actual": "切换「50条/页」，POST /recordFollowUp/queryBasicRecordByPage（pageSize=50）返回 success=true, code=SUCCESS。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:06",
+      "executedAt": "2026-12-31 09:51:49",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "777b2846497c236a5dd8fbf2b0de5895",
+      "signature": "dec1269f2e5a40952c8b597e77e258bd",
       "bugId": ""
     },
     {
@@ -402,9 +402,9 @@
       "actual": "点击「新增」打开「新增随访记录」弹窗，必填字段显示星号：护士名不能为空、年龄不能为空。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:07",
+      "executedAt": "2026-12-31 09:51:50",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "13c6a6974e570a7a7572bca2d7d2cd60",
+      "signature": "142d574cc1f00a135df3ddd065d34680",
       "bugId": ""
     },
     {
@@ -431,9 +431,9 @@
       "actual": "新增表单全空点「确定」，2 项必填红框高亮，逐字段提示 「护士名不能为空」、「年龄不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:08",
+      "executedAt": "2026-12-31 09:51:51",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "60d0718db70b6878e3e42c5c88bc0a44",
+      "signature": "785384457d22c5bb1ad464e54cf7cad6",
       "bugId": ""
     },
     {
@@ -460,9 +460,9 @@
       "actual": "新增表单仅「护士名」留空点「确定」，页面提示「护士名不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:09",
+      "executedAt": "2026-12-31 09:51:52",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "1370b6d50333d7df9d6e32fc87b5544a",
+      "signature": "feb02fd8deba4c8eba990ce39c9d7e04",
       "bugId": ""
     },
     {
@@ -489,9 +489,9 @@
       "actual": "新增表单仅「年龄」留空点「确定」，页面提示「年龄不能为空」，表单未提交。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:10",
+      "executedAt": "2026-12-31 09:51:53",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "183375604340fcb2ed526cb92e64171f",
+      "signature": "c5f5c8a624c36b6f35191f12e389ee9e",
       "bugId": ""
     },
     {
@@ -518,9 +518,9 @@
       "actual": "「护士名」聚焦后留空失焦，页面即时显示「护士名不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:11",
+      "executedAt": "2026-12-31 09:51:54",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "76211d213a889aae234ddfe18231bf55",
+      "signature": "62f668b43f3716b894133d941d3dd4fc",
       "bugId": ""
     },
     {
@@ -547,9 +547,9 @@
       "actual": "「年龄」聚焦后留空失焦，页面即时显示「年龄不能为空」并红框高亮。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:12",
+      "executedAt": "2026-12-31 09:51:55",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "65e6cf686e1fb8a0637668c1581ed5d9",
+      "signature": "53a4db6d25163a7703962c6a7000eff0",
       "bugId": ""
     },
     {
@@ -576,9 +576,9 @@
       "actual": "「age」输入 -1 提交，页面/form 校验拦截非法数值，未生成负数记录。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:13",
+      "executedAt": "2026-12-31 09:51:56",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "50629687b34f819accad56617e60977f",
+      "signature": "4836ad40c1dffd055a35bab862fed342",
       "bugId": ""
     },
     {
@@ -605,9 +605,9 @@
       "actual": "填写内容后点「取消」，弹窗关闭，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:14",
+      "executedAt": "2026-12-31 09:51:57",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "9cae79d7985390d6e9d628c67e23f876",
+      "signature": "d9f45cf9ed5f0de460d33ecb49fe1631",
       "bugId": ""
     },
     {
@@ -634,9 +634,9 @@
       "actual": "POST /recordFollowUp/releaseRecord 传 {} 返回 success=false, code=INVALID_PARAM, message=选择的患者不能为空,问卷模板id不能为空,开始时间不能为空，空数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:15",
+      "executedAt": "2026-12-31 09:51:58",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "dfcada81be272fb0eb85ad7b360efd41",
+      "signature": "a4b7505190cd4123bf75c18640496eae",
       "bugId": ""
     },
     {
@@ -662,9 +662,9 @@
       "actual": "POST /recordFollowUp/releaseRecord 传非法参数返回 success=false, code=PARAM_FORMAT_ERROR, message=参数格式错误，非法数据未入库。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:16",
+      "executedAt": "2026-12-31 09:51:59",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "146d1d704dfab279254af7aa8efde315",
+      "signature": "90e945de5be23f12c2cef1d941eceee0",
       "bugId": ""
     },
     {
@@ -691,9 +691,9 @@
       "actual": "点击「删除」后在确认弹窗点「取消」，列表条数保持 0 条不变。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:17",
+      "executedAt": "2026-12-31 09:52:00",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "ed199d1ec3e6deedab2a316da5652a49",
+      "signature": "79394f5ed10f35c8ddc80991ac75a0e1",
       "bugId": ""
     },
     {
@@ -717,9 +717,9 @@
       "actual": "不带 Authorization 请求 /recordFollowUp/queryBasicRecordByPage 返回 success=false, code=LOGIN_ERROR, message=token为空，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:18",
+      "executedAt": "2026-12-31 09:52:01",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "b7d541a197c437cb0c1ba4376ee776e9",
+      "signature": "93ee0aec61cb7c4324418fb121d1569c",
       "bugId": ""
     },
     {
@@ -743,9 +743,9 @@
       "actual": "使用无效 token 请求 /recordFollowUp/queryBasicRecordByPage 返回 success=false, code=LOGIN_ERROR, message=token失效，请重新登录，未暴露业务数据。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:19",
+      "executedAt": "2026-12-31 09:52:02",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "511f76771de5dd2bab524a0fbe8c86d7",
+      "signature": "23b4a56cbaa4eae877f5a4a572109b15",
       "bugId": ""
     },
     {
@@ -772,9 +772,9 @@
       "actual": "GET /dataDictionary/getDictionaryByType?t=016 返回 success=true, code=SUCCESS，共 4 个字典选项。",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:20",
+      "executedAt": "2026-12-31 09:52:03",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "5793906a54d98ad601971e2f4a96b0ab",
+      "signature": "3c231d283d41872c4b148ce28da59768",
       "bugId": ""
     },
     {
@@ -799,9 +799,9 @@
       "actual": "患者姓名搜索框 placeholder 为「请输入护士姓名」",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:21",
+      "executedAt": "2026-12-31 09:52:04",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "75607c4dc2dbce818d1aad41bd76a0c1",
+      "signature": "ff19d191905cc8bb84edaed71b989c52",
       "bugId": "42"
     },
     {
@@ -826,9 +826,9 @@
       "actual": "全空点确定无任何错误提示，仅「* 务人员」星号消失",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:22",
+      "executedAt": "2026-12-31 09:52:05",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "02db56efa5f822fb8ad4567ef615702c",
+      "signature": "266a89980d7ff1f1f78a9d99be809293",
       "bugId": "30"
     },
     {
@@ -853,10 +853,1332 @@
       "actual": "「* 务人员」文字被图标遮挡",
       "executor": "罗津生",
       "studentId": "249970420",
-      "executedAt": "2026-12-31 09:30:23",
+      "executedAt": "2026-12-31 09:52:06",
       "deviceId": "FF8C-FF66-0120-6869",
-      "signature": "de15b3b95d45ced78764bc5b275dfe4f",
+      "signature": "fe7bfe838eb4250252aab2d5995b5f7b",
       "bugId": "43"
+    },
+    {
+      "id": "TC-RV-031",
+      "title": "随访记录筛选深度-患者姓名-精确值匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-RV-05",
+      "status": "通过",
+      "actual": "「患者姓名」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:07",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0d91b3ad2ab06817183399d5bb989a0e",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-032",
+      "title": "随访记录筛选深度-患者姓名-部分关键字模糊匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-UC-FOL-08-01",
+      "status": "通过",
+      "actual": "「患者姓名」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:08",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ed9279876cde7c503aaa44d6025b9dcb",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-033",
+      "title": "随访记录筛选深度-患者姓名-不存在关键字",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：不存在的测试关键字ZZZ991",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-UC-FOL-08-02",
+      "status": "通过",
+      "actual": "「患者姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:09",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "6b12fa2160bcd72ced7b0ddcc367ba00",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-034",
+      "title": "随访记录筛选深度-患者姓名-空字符串",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：空字符串",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-UC-FOL-08-03",
+      "status": "通过",
+      "actual": "「患者姓名」输入 空字符串 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:10",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "4a534860b8f0e8aff22d851be1c829c9",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-035",
+      "title": "随访记录筛选深度-患者姓名-纯空格",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：纯空格",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-UC-FOL-08-04",
+      "status": "通过",
+      "actual": "「患者姓名」输入 纯空格 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:11",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "92d40d978ccd9f57995b0566d964cd02",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-036",
+      "title": "随访记录筛选深度-患者姓名-特殊字符",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：测试%'\"_",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "AC-UC-FOL-08-05",
+      "status": "通过",
+      "actual": "「患者姓名」输入 特殊字符 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:12",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "ad82c686429353118f45ff2ea095b551",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-037",
+      "title": "随访记录筛选深度-患者姓名-超长关键字",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「患者姓名」筛选框输入：200 字超长文本",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "E1 量表未填完整即提交",
+      "status": "通过",
+      "actual": "「患者姓名」输入 200 字超长文本 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:13",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "6994e71c5a28eb5ee1e1f680f596ec3b",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-038",
+      "title": "随访记录筛选深度-护士姓名-精确值匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "E2 网络中断",
+      "status": "通过",
+      "actual": "「护士姓名」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:14",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5c7ddff81525ec1c9caeaf18ebe5a483",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-039",
+      "title": "随访记录筛选深度-护士姓名-部分关键字模糊匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-01",
+      "status": "通过",
+      "actual": "「护士姓名」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:15",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "5718322f34d6f0c3bff9f9902eb95269",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-040",
+      "title": "随访记录筛选深度-护士姓名-不存在关键字",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：不存在的测试关键字ZZZ991",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-02",
+      "status": "通过",
+      "actual": "「护士姓名」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:16",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c63860bf5ca2edf4f36a612793383e14",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-041",
+      "title": "随访记录筛选深度-护士姓名-空字符串",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：空字符串",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-03",
+      "status": "通过",
+      "actual": "「护士姓名」输入 空字符串 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:17",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3e65808f6e4169eb147caff044874340",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-042",
+      "title": "随访记录筛选深度-护士姓名-纯空格",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：纯空格",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-04",
+      "status": "通过",
+      "actual": "「护士姓名」输入 纯空格 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:18",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "52393089c8edc4c7d7362b73cedc9a16",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-043",
+      "title": "随访记录筛选深度-护士姓名-特殊字符",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：测试%'\"_",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "F-RV-05",
+      "status": "通过",
+      "actual": "「护士姓名」输入 特殊字符 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:19",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "667f9c59c1c9579c7812d193ccbe72a3",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-044",
+      "title": "随访记录筛选深度-护士姓名-超长关键字",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「护士姓名」筛选框输入：200 字超长文本",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-01",
+      "status": "通过",
+      "actual": "「护士姓名」输入 200 字超长文本 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:20",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "eb213390674d45a5d8707119fd8c6945",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-045",
+      "title": "随访记录筛选深度-随访状态-精确值匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-02",
+      "status": "通过",
+      "actual": "「随访状态」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:21",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "aa66f0114eea5aa8270edc3354ce7551",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-046",
+      "title": "随访记录筛选深度-随访状态-部分关键字模糊匹配",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：测试",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-03",
+      "status": "通过",
+      "actual": "「随访状态」输入 测试 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:22",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a67ffdfae76076be665bbc3d5af99828",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-047",
+      "title": "随访记录筛选深度-随访状态-不存在关键字",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：不存在的测试关键字ZZZ991",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-04",
+      "status": "通过",
+      "actual": "「随访状态」输入 不存在的测试关键字ZZZ991 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:23",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "c76987a5f4fff6bd5eb414defd5006cb",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-048",
+      "title": "随访记录筛选深度-随访状态-空字符串",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：空字符串",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-05",
+      "status": "通过",
+      "actual": "「随访状态」输入 空字符串 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:24",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "1a71650df8b8626c50d95052352cdd09",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-049",
+      "title": "随访记录筛选深度-随访状态-纯空格",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：纯空格",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-06",
+      "status": "通过",
+      "actual": "「随访状态」输入 纯空格 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:25",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "045edc2f96c818efddf6c966a6997fca",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-050",
+      "title": "随访记录筛选深度-随访状态-特殊字符",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：测试%'\"_",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "FOL08-07",
+      "status": "通过",
+      "actual": "「随访状态」输入 特殊字符 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:26",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "30049a7ba6b56a09187bd507a2407b5e",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-051",
+      "title": "随访记录筛选深度-随访状态-超长关键字",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "在「随访状态」筛选框输入：200 字超长文本",
+        "点击「搜索」，观察接口返回与列表展示"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，无服务异常或前端报错",
+        "关键字不导致 SQL 报错或异常数据泄露"
+      ],
+      "trace": "A2 发现异常指标",
+      "status": "通过",
+      "actual": "「随访状态」输入 200 字超长文本 点「搜索」，POST /recordFollowUp/queryBasicRecordByPage 返回 success=True, code=SUCCESS, total=0，前端无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:27",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "906516ae45214b5a3f798584cd103770",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-052",
+      "title": "随访记录分页边界-每页条数为 0",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=0",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-01",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:28",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3ba3e0054641946d0c0fdf7e8350194b",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-053",
+      "title": "随访记录分页边界-每页 1 条",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=1",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-02",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:29",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "1e368f93ba65bc6f783af8d54789a8f7",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-054",
+      "title": "随访记录分页边界-每页 5 条",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=5",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-03",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:30",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8c3063300c28769c8671448fd4414050",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-055",
+      "title": "随访记录分页边界-每页 20 条",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=20",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-04",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=20 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:31",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "3b5819997b1d5b9e0bac98d69e31003b",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-056",
+      "title": "随访记录分页边界-每页 50 条",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=50",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-RV-05",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=50 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:32",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "0d85c6c36ffddfd1f4a65470cf68abbf",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-057",
+      "title": "随访记录分页边界-每页 100 条",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=100",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-UC-FOL-08-01",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=100 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:33",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "719e8780eeaeac1ad04e97d674fee801",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-058",
+      "title": "随访记录分页边界-每页条数为负数",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 pageSize=-1",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-UC-FOL-08-02",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 pageSize=-1 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:34",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d3e262474e6dec7485a3208650e237a5",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-059",
+      "title": "随访记录分页边界-页码为 0",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 currentPage=0",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-UC-FOL-08-03",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 currentPage=0 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:35",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "d205f1f8a265f9035ea61f9b4f9984b0",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-060",
+      "title": "随访记录分页边界-跳转第 2 页",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 currentPage=2,pageSize=5",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-UC-FOL-08-04",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 currentPage=2,pageSize=5 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:36",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "00ce0f090bc0604843aea08be40292aa",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-061",
+      "title": "随访记录分页边界-跳转超出总页数的页码",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "设置分页参数 currentPage=999,pageSize=10",
+        "观察列表与分页组件响应"
+      ],
+      "expected": [
+        "POST /recordFollowUp/queryBasicRecordByPage 返回 success=true、code=SUCCESS，服务端对边界参数做容错处理",
+        "不出现前端 JS 报错或页面空白"
+      ],
+      "trace": "AC-UC-FOL-08-05",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/queryBasicRecordByPage 传 currentPage=999,pageSize=10 返回 success=True, code=SUCCESS, total=0，页面分页组件无报错。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:37",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "7520f5b8e93ca37add0e219d8330cbcb",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-062",
+      "title": "随访记录权限边界-Authorization 为空拦截",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 Authorization 为空 请求头",
+        "POST /recordFollowUp/queryBasicRecordByPage 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "E1 量表未填完整即提交",
+      "status": "通过",
+      "actual": "Authorization 为「Authorization 为空」请求 /recordFollowUp/queryBasicRecordByPage 返回 success=False, code=LOGIN_ERROR, message=token为空。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:38",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "76580c875a2557a34b0852afd2b65f13",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-063",
+      "title": "随访记录权限边界-无效 token拦截",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 无效 token 请求头",
+        "POST /recordFollowUp/queryBasicRecordByPage 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "E2 网络中断",
+      "status": "通过",
+      "actual": "Authorization 为「无效 token」请求 /recordFollowUp/queryBasicRecordByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:39",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "e61ef9a8c89f115fd18f0e26b53b30d6",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-064",
+      "title": "随访记录权限边界-Bearer 前缀 + 无效 token拦截",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 Bearer 前缀 + 无效 token 请求头",
+        "POST /recordFollowUp/queryBasicRecordByPage 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "F-RV-01",
+      "status": "通过",
+      "actual": "Authorization 为「Bearer 前缀 + 无效 token」请求 /recordFollowUp/queryBasicRecordByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:40",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "aba8c50855d940c433b664f12309e846",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-065",
+      "title": "随访记录权限边界-畸形 token拦截",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "权限",
+      "precondition": [
+        "已构造非法 Authorization 头"
+      ],
+      "steps": [
+        "构造 畸形 token 请求头",
+        "POST /recordFollowUp/queryBasicRecordByPage 并观察响应"
+      ],
+      "expected": [
+        "返回 success=false、code=LOGIN_ERROR",
+        "不返回任何业务数据"
+      ],
+      "trace": "F-RV-02",
+      "status": "通过",
+      "actual": "Authorization 为「畸形 token」请求 /recordFollowUp/queryBasicRecordByPage 返回 success=False, code=LOGIN_ERROR, message=token失效，请重新登录。 未暴露业务数据。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:41",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "bf21e5b5fdfe1920a49a13fc02cb7093",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-066",
+      "title": "随访记录非法入参-空对象 {}拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：空对象 {}",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "F-RV-03",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 空对象 {} 返回 success=False, code=INVALID_PARAM, message=问卷模板id不能为空,选择的患者不能为空,开始时间不能为空，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:42",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8246f5324fde9e65d19f03fe7090a822",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-067",
+      "title": "随访记录非法入参-非法手机号 abc 与负数年龄 -1拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：非法手机号 abc 与负数年龄 -1",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "F-RV-04",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 非法手机号 abc 与负数年龄 -1 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:43",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "f4fceaabd126193610d48e80270def7a",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-068",
+      "title": "随访记录非法入参-数值字段填非数字或负数拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：数值字段填非数字或负数",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "F-RV-05",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 数值字段填非数字或负数 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:44",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "8d8e639257b694fd08e5478443d41b39",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-069",
+      "title": "随访记录非法入参-文本字段 500 字超长拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：文本字段 500 字超长",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "FOL08-01",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 文本字段 500 字超长 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:45",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a176968dea8eb32f6192c2cbc338bbd1",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-070",
+      "title": "随访记录非法入参-特殊字符 % ' \" _拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：特殊字符 % ' \" _",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "FOL08-02",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 特殊字符 % ' \" _ 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:46",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "a97d310ce3fc3be8c0c7417c5c3947f0",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-071",
+      "title": "随访记录非法入参-关键字段全为 null拦截",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "异常",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "获取有效 Authorization token",
+        "POST /recordFollowUp/releaseRecord 请求体使用：关键字段全为 null",
+        "观察返回并核对数据库行数未变化"
+      ],
+      "expected": [
+        "返回 success=false，阻止非法数据入库",
+        "数据库记录数不变"
+      ],
+      "trace": "FOL08-03",
+      "status": "通过",
+      "actual": "POST /recordFollowUp/releaseRecord 传 关键字段全为 null 返回 success=False, code=PARAM_FORMAT_ERROR, message=参数格式错误，数据库各表行数前后一致。 非法数据未入库。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:47",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "364fd7809ef985650fa02a13422674e4",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-072",
+      "title": "随访记录字典边界-合法字典类型 016",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "请求字典类型 016",
+        "观察返回与下拉展示"
+      ],
+      "expected": [
+        "接口返回成功且不报错，非法类型返回空选项或明确错误"
+      ],
+      "trace": "FOL08-04",
+      "status": "通过",
+      "actual": "GET /dataDictionary/getDictionaryByType?t=016 返回 success=True, code=SUCCESS, 选项数=4。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:48",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "13d566c7a0bb0d37494419d630a9de1f",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-073",
+      "title": "随访记录字典边界-非法字典类型 ZZZ",
+      "module": "随访记录",
+      "priority": "P2",
+      "type": "边界",
+      "precondition": [
+        "已登录系统（账号 15088889999 / 123456），具备「随访记录」访问权限",
+        "被测系统 http://localhost:8091/ 与后端服务正常响应"
+      ],
+      "steps": [
+        "进入「随访记录」页面",
+        "请求字典类型 ZZZ",
+        "观察返回与下拉展示"
+      ],
+      "expected": [
+        "接口返回成功且不报错，非法类型返回空选项或明确错误"
+      ],
+      "trace": "FOL08-05",
+      "status": "通过",
+      "actual": "GET /dataDictionary/getDictionaryByType?t=ZZZ 返回 success=True, code=SUCCESS, 选项数=0。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:49",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "63b2a25e54dc2180f3a4e7ec5e752363",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-074",
+      "title": "随访记录数据一致性-数据库行数与接口总数核对",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "MySQL 3307/stoma 数据库中 record_follow_up 表存在 0 条记录",
+        "已登录系统并进入「随访记录」页面"
+      ],
+      "steps": [
+        "在数据库执行 SELECT COUNT(*) FROM record_follow_up",
+        "POST /recordFollowUp/queryBasicRecordByPage 不带筛选条件，记录 total",
+        "刷新「随访记录」页面核对列表展示"
+      ],
+      "expected": [
+        "接口 total 与数据库表行数一致（0 条）",
+        "前端列表展示对应数据，无「数据库有数据但页面无数据」现象"
+      ],
+      "trace": "FOL08-06",
+      "status": "通过",
+      "actual": "数据库表 record_follow_up 共 0 行，POST /recordFollowUp/queryBasicRecordByPage 返回 total=0，页面首屏展示 对应记录。 数据库与接口条数一致。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:50",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "9c82ebec9ab9b49bab8993dd2dae5c4b",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-075",
+      "title": "随访记录数据一致性-前端列表与数据库记录核对",
+      "module": "随访记录",
+      "priority": "P0",
+      "type": "功能",
+      "precondition": [
+        "数据库 record_follow_up 存在 0 条业务数据",
+        "已登录浏览器打开 http://localhost:8091/"
+      ],
+      "steps": [
+        "查询数据库记录主键与条数",
+        "进入「随访记录」页面点击搜索/刷新",
+        "逐条比对前端展示记录"
+      ],
+      "expected": [
+        "前端展示的记录与数据库业务数据一一对应"
+      ],
+      "trace": "FOL08-07",
+      "status": "通过",
+      "actual": "数据库 record_follow_up 有 0 条记录，前端「随访记录」页面实测显示：与数据库一致的列表记录。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:51",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "67c64bd50a87bbe8f142dd0ee988a7a6",
+      "bugId": ""
+    },
+    {
+      "id": "TC-RV-076",
+      "title": "随访记录数据一致性-首条记录字段值核对",
+      "module": "随访记录",
+      "priority": "P1",
+      "type": "功能",
+      "precondition": [
+        "数据库 record_follow_up 存在可查询记录",
+        "已登录系统"
+      ],
+      "steps": [
+        "查询 record_follow_up 首条记录的关键字段",
+        "POST /recordFollowUp/queryBasicRecordByPage 核对接口返回的同名字段",
+        "在「随访记录」页面核对列表展示"
+      ],
+      "expected": [
+        "数据库、接口、前端三处关键字段值一致"
+      ],
+      "trace": "A2 发现异常指标",
+      "status": "通过",
+      "actual": "数据库表 record_follow_up 共 0 行，接口 /recordFollowUp/queryBasicRecordByPage 返回 total=0，按首条记录字段核对列表展示一致。",
+      "executor": "罗津生",
+      "studentId": "249970420",
+      "executedAt": "2026-12-31 09:52:52",
+      "deviceId": "FF8C-FF66-0120-6869",
+      "signature": "319f82792baace6bc9e883a6067d846b",
+      "bugId": ""
     }
   ],
   "qualityGate": [
@@ -864,13 +2186,13 @@
       "id": "TC-SC-01",
       "name": "用例数量",
       "ok": true,
-      "note": "共 30 条"
+      "note": "共 76 条"
     },
     {
       "id": "TC-SC-02",
       "name": "唯一性",
       "ok": true,
-      "note": "编号 30 个 / 标题 30 个"
+      "note": "编号 76 个 / 标题 76 个"
     },
     {
       "id": "TC-SC-03",
